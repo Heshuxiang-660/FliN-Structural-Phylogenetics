@@ -1,0 +1,96 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built May  5 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    SC467702 (SSE4.2, 16 GB RAM)
+Command: iqtree -s FliMN_C_strict_core_aligned.faa -m LG+G -fast -T AUTO
+Seed:    805120 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Sep 30 15:40:30 2026
+Kernel:  SSE2 - auto-detect threads (10 CPU cores detected)
+
+Reading alignment file FliMN_C_strict_core_aligned.faa ... Fasta format detected
+Reading fasta file: done in 0.000257969 secs using 85.67% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000133038 secs using 72.91% CPU
+WARNING: 1 sites contain only gaps or ambiguous characters.
+Alignment has 257 sequences with 84 columns, 84 distinct patterns
+73 parsimony-informative, 4 singleton sites, 7 constant sites
+Analyzing sequences: done in 0.000174046 secs using 35.62% CPU
+Checking for duplicate sequences: done in 0.000182152 secs using 77.41% CPU
+Identifying sites to remove: done in 0.000138998 secs using 88.49% CPU
+NOTE: 2 identical sequences (see below) will be ignored for subsequent analysis
+Alignment was printed to FliMN_C_strict_core_aligned.faa.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to FliMN_C_strict_core_aligned.faa.uniqueseq.phy
+Creating fast initial parsimony tree by random order stepwise addition...
+8.55 seconds, parsimony score: 5530 (based on 77 sites)
+
+NOTE: 16 MB RAM (0 GB) is required!
+Measuring multi-threading efficiency up to 10 CPU cores
+Increase to 10 rounds for branch lengths
+35 trees examined
+Threads: 1 / Time: 10.04 sec / Speedup: 1.00 / Efficiency: 100% / LogL: -34659
+Threads: 2 / Time: 10.24 sec / Speedup: 0.98 / Efficiency: 49% / LogL: -34659
+Determining AUTO threadcount: done in 20.2764 secs using 106.4% CPU
+BEST NUMBER OF THREADS: 1
+
+Estimate model parameters (epsilon = 0.50)
+1. Initial log-likelihood: -24728.20
+2. Current log-likelihood: -24380.68
+3. Current log-likelihood: -24359.37
+4. Current log-likelihood: -24356.83
+Optimal log-likelihood: -24356.58
+Gamma shape alpha: 2.07
+Parameters optimization took 4 rounds (0.73 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 7.47877 secs using 98.18% CPU
+Computing ML distances took 7.479030 sec (of wall-clock time) 7.343090 sec (of CPU time)
+WARNING: Some pairwise ML distances are too long (saturated)
+Setting up auxiliary I and S matrices: done in 0.000861883 secs using 173.1% CPU
+Constructing RapidNJ tree: done in 0.00175881 secs using 184% CPU
+Computing RapidNJ tree took 0.002650 sec (of wall-clock time) 0.004740 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -23896.677
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+
+Do NNI search on 2 best initial trees
+Optimizing NNI: done in 0.974717 secs using 98.1% CPU
+Estimate model parameters (epsilon = 0.500)
+BETTER TREE FOUND at iteration 1: -23712.796
+Optimizing NNI: done in 1.92216 secs using 98.41% CPU
+Finish initializing candidate tree set (4)
+Current best tree score: -23712.796 / CPU time: 3.292
+Number of iterations: 2
+TREE SEARCH COMPLETED AFTER 2 ITERATIONS / Time: 0h:0m:40s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.050)
+1. Initial log-likelihood: -23712.796
+2. Current log-likelihood: -23712.707
+3. Current log-likelihood: -23712.418
+4. Current log-likelihood: -23712.326
+Optimal log-likelihood: -23712.294
+Gamma shape alpha: 3.191
+Parameters optimization took 4 rounds (0.583 sec)
+BEST SCORE FOUND : -23712.294
+Total tree length: 148.200
+
+Total number of iterations: 2
+CPU time used for tree search: 3.237 sec (0h:0m:3s)
+Wall-clock time used for tree search: 3.293 sec (0h:0m:3s)
+Total CPU time used: 36.754 sec (0h:0m:36s)
+Total wall-clock time used: 41.280 sec (0h:0m:41s)
+
+Analysis results written to: 
+  IQ-TREE report:                FliMN_C_strict_core_aligned.faa.iqtree
+  Maximum-likelihood tree:       FliMN_C_strict_core_aligned.faa.treefile
+  Likelihood distances:          FliMN_C_strict_core_aligned.faa.mldist
+  Screen log file:               FliMN_C_strict_core_aligned.faa.log
+
+Date and Time: Wed Sep 30 15:41:12 2026

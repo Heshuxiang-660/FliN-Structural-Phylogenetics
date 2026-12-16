@@ -1,0 +1,1009 @@
+IQ-TREE 3.0.1 built May  5 2025
+
+Partition file name: partitions_v1.raxml
+Input file name: FliN_AA3Di_trim05.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 965747
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 216 taxa with 2 partitions and 932 total sites (0% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	AA	216	466	466	463	0	0	part1
+   2	AA	216	466	465	450	4	4	part2
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: EX_EHO+R6:part1,GH_AF_3DI+F+R6:part2
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  EX_EHO+R6        -98962.252  197956.503 +        0  197957.715 + 4.15e-314  198022.810 + 3.01e-314
+   2  GH_AF_3DI+F+R6   -46635.314   93330.628 +        0   93334.904 + 4.15e-314   93454.953 + 3.01e-314
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  EX_EHO+R6      1.6116  MIX{BUR_EXT:1:0.0674191,BUR_HEL:1:0.110841,BUR_OTH:1:0.054879,EXP_EXT:1:0.102942,EXP_HEL:1:0.138478,EXP_OTH:1:0.525441}+R6{0.00544383,0.127226,0.0501875,0.256996,0.187761,0.44573,0.26915,0.702904,0.244386,1.15627,0.243072,1.77295}
+   2  GH_AF_3DI+F+R6 0.3884  GH_AF_3DI+F+R6{0.0256604,0.0835086,0.116711,0.228326,0.0944349,0.496097,0.17395,0.724159,0.391666,1.15192,0.197578,1.75741}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -145089.5648 (s.e. 3341.2480)
+Unconstrained log-likelihood (without tree): -5724.9947
+Number of free parameters (#branches + #model parameters): 474
+Akaike information criterion (AIC) score: 291127.1296
+Corrected Akaike information criterion (AICc) score: 292112.4687
+Bayesian information criterion (BIC) score: 293420.0253
+
+Mixture-based log-likelihood of the tree: -145728.8748
+Marginal Akaike information criterion (mAIC) score: 292405.7495
+
+Total tree length (sum of branch lengths): 159.1296
+Sum of internal branch lengths: 52.2679 (32.8461% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'AAC07248.1__HYP__Aquifex_aeolicus_VF5__Aquif_alphafold.cif' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-----------AAC07248.1__HYP__Aquifex_aeolicus_VF5__Aquif_alphafold.cif
+|
+|                                               +--------AAC07462.1__FliN__Aquifex_aeolicus_VF5__Aquif_alphafold.cif
+|                                            +--| (45)
+|                                            |  |        +---ABA03863.1__SpoA__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA_alphafold.cif
+|                                            |  |     +--| (29)
+|                                            |  |     |  |  +--ACL94418.1__FliN__Caulobacter_vibrioides_NA1000__Ps_ALPHA_alphafold.cif
+|                                            |  |     |  +--| (23)
+|                                            |  |     |     |  +--AEO47026.1__flag__Rhodospirillum_rubrum_F11__Ps_ALPHA_alphafold.cif
+|                                            |  |     |     +--| (39)
+|                                            |  |     |        +--CDL00843.1__FliN__Magnetospirillum_gryphiswaldense_MSR-1_v2__Ps_ALPHA_alphafold.cif
+|                                            |  |  +--| (73)
+|                                            |  |  |  +--ADL02117.1__FliN__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA_alphafold.cif
+|                                            |  +--| (98)
+|                                            |     +---AIK96525.1__FliN__Odyssella_acanthamoebae__Ps_ALPHA_alphafold.cif
+|                                         +--| (65)
+|                                         |  |             +------ABA04991.1__SpoA__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA_alphafold.cif
+|                                         |  |     +-------| (100)
+|                                         |  |     |       |          +--ACL95722.1__FssF__Caulobacter_vibrioides_NA1000__Ps_ALPHA_alphafold.cif
+|                                         |  |     |       |  +-------| (100)
+|                                         |  |     |       |  |       +--ADL01705.1__SpoA__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA_alphafold.cif
+|                                         |  |     |       +--| (70)
+|                                         |  |     |          +--AIQ92109.1__SpoA__Methylobacterium_oryzae_CBMB20__Ps_ALPHA_alphafold.cif
+|                                         |  |  +--| (81)
+|                                         |  |  |  +---AEO49710.1__SpoA__Rhodospirillum_rubrum_F11__Ps_ALPHA_alphafold.cif
+|                                         |  +--| (65)
+|                                         |     +----AEI88718.1__FliN__Midichloria_mitochondrii_IricVA__Ps_ALPHA_alphafold.cif
+|                                      +--| (72)
+|                                      |  |   +--ABQ62634.1__FliN__Brucella_ovis_ATCC_25840__Ps_ALPHA_alphafold.cif
+|                                      |  +---| (100)
+|                                      |      +----AIQ89866.1__FliN__Methylobacterium_oryzae_CBMB20__Ps_ALPHA_alphafold.cif
+|                                   +--| (20)
+|                                   |  |        +-----AAM67644.1__FliN__Buchnera_aphidicola_str._Sg__Ps_GAMMA_alphafold.cif
+|                                   |  |     +--| (81)
+|                                   |  |     |  +----BAB12801.1__FliN__Buchnera_aphidicola_str._APS__Ps_GAMMA_alphafold.cif
+|                                   |  |  +--| (72)
+|                                   |  |  |  +--------QTD52433.1__FliN__Sulfidibacter_corallicola__Acido_alphafold.cif
+|                                   |  +--| (63)
+|                                   |     +--------------EKT87018.1__flag__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto_alphafold.cif
+|                                +--| (33)
+|                                |  |           +-------ACO33687.1__FliN__Acidobacterium_capsulatum_ATCC_51196__Acido_alphafold.cif
+|                                |  |        +--| (87)
+|                                |  |        |  +--AFL88137.1__T3SS__Terriglobus_roseus_DSM_18391__Acido_alphafold.cif
+|                                |  |     +--| (66)
+|                                |  |     |  +-------QOY88857.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif
+|                                |  |  +--| (74)
+|                                |  |  |  +----------ATU64008.1__FliN__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+|                                |  +--| (64)
+|                                |     |        +--AMW03982.1__GEMMAAP_02315__Gemmatimonas_phototrophica__Gemmat_alphafold.cif
+|                                |     |     +--| (76)
+|                                |     |     |  +--QJR36459.1__FliN__Gemmatimonas_groenlandica__Gemmat_alphafold.cif
+|                                |     +-----| (100)
+|                                |           +--BAH37362.1__FliN__Gemmatimonas_aurantiaca_T-27__Gemmat_alphafold.cif
+|                             +--| (81)
+|                             |  |             +--ACB73701.1__FliN__Opitutus_terrae_PB90-1__Verruc_Opit_alphafold.cif
+|                             |  |        +----| (100)
+|                             |  |        |    +--ATC63664.1__FliN__Nibricoccus_aquaticus__Verruc_Opit_alphafold.cif
+|                             |  |     +--| (72)
+|                             |  |     |  +-------SCA58685.1__FliN__Chlamydiales_bacterium_SCGC_AB-751-O23__Chlamy_Chlamy_alphafold.cif
+|                             |  |  +--| (36)
+|                             |  |  |  +-----APC07904.1__FliN__Neomoorella_thermoacetica__Bacil_Clost_alphafold.cif
+|                             |  +--| (40)
+|                             |     |            +--ADB19000.1__FliN__Pirellula_staleyi_DSM_6068__Plancto_alphafold.cif
+|                             |     |         +--| (85)
+|                             |     |         |  +--QDU29152.1__FliN__Anatilimnocola_aggregata__Plancto_alphafold.cif
+|                             |     |      +--| (68)
+|                             |     |      |  +--QDU97596.1__FliN__Lignipirellula_cremea__Plancto_alphafold.cif
+|                             |     |  +---| (99)
+|                             |     |  |   |  +-------ADY60071.1__FliN__Rubinisphaera_brasiliensis_DSM_5305__Plancto_alphafold.cif
+|                             |     |  |   +--| (62)
+|                             |     |  |      +---CAD76172.1__flag__Rhodopirellula_baltica_SH_1__Plancto_alphafold.cif
+|                             |     +--| (29)
+|                             |        |  +---------BAD40998.1__HYP__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost_alphafold.cif
+|                             |        +--| (75)
+|                             |           +---BAD41976.1__flag__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost_alphafold.cif
+|                          +--| (37)
+|                          |  |                 +--AAO68578.1__FliN__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif
+|                          |  |              +--| (88)
+|                          |  |              |  +--QXB11711.1__FliN__Klebsiella_aerogenes__Ps_Entero_alphafold.cif
+|                          |  |           +--| (100)
+|                          |  |           |  |  +--AJJ31652.1__FliN__Yersinia_pestis__Ps_GAMMA_alphafold.cif
+|                          |  |           |  +--| (92)
+|                          |  |           |     +--AJJ55193.1__FliN__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif
+|                          |  |        +--| (76)
+|                          |  |        |  |  +--APW41632.1__FliN__Rhodoferax_saidenbachensis__Ps_BETA_alphafold.cif
+|                          |  |        |  +--| (99)
+|                          |  |        |     |  +--ATU66736.1__FliN__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+|                          |  |        |     +--| (81)
+|                          |  |        |        +--UBQ04390.1__FliN__Tepidimonas_taiwanensis__Ps_BETA_alphafold.cif
+|                          |  |     +--| (83)
+|                          |  |     |  +--QKS28383.1__FliN__Accumulibacter_similis__Ps_BETA_alphafold.cif
+|                          |  |  +--| (57)
+|                          |  |  |  |           +--ABC77212.1__flag__Syntrophus_aciditrophicus_SB__Thrmdslf_alphafold.cif
+|                          |  |  |  |        +--| (89)
+|                          |  |  |  |        |  +---AHZ83697.1__FliN__Bdellovibrio_bacteriovorus__Bdello_Bdello_alphafold.cif
+|                          |  |  |  |     +--| (49)
+|                          |  |  |  |     |  |     +---ACI21617.1__FliN__Thermodesulfovibrio_yellowstonii_DSM_11347__Nitro_alphafold.cif
+|                          |  |  |  |     |  |  +--| (100)
+|                          |  |  |  |     |  |  |  +--BCB96462.1__JZK55_13840__Dissulfurispira_thermophila__Nitro_alphafold.cif
+|                          |  |  |  |     |  +--| (81)
+|                          |  |  |  |     |     +------CAG37398.1__FliN__Desulfotalea_psychrophila_LSv54__Thrmdslf_alphafold.cif
+|                          |  |  |  |  +--| (72)
+|                          |  |  |  |  |  |  +--ALA58617.1__FliN__Nitrospira_moscoviensis__Nitro_alphafold.cif
+|                          |  |  |  |  |  +--| (56)
+|                          |  |  |  |  |     +---BAM06002.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro_alphafold.cif
+|                          |  |  |  +--| (42)
+|                          |  |  |     |        +**ABD81434.1__FliN__Saccharophagus_degradans_2-40__Ps_GAMMA_alphafold.cif
+|                          |  |  |     |     +--| (100)
+|                          |  |  |     |     |  +**MBU2985834.1__FliN__Saccharophagus_degradans__UNK_alphafold.cif
+|                          |  |  |     |  +--| (100)
+|                          |  |  |     |  |  +--QEI19396.1__FliN__Cellvibrio_japonicus__Ps_GAMMA_alphafold.cif
+|                          |  |  |     +--| (80)
+|                          |  |  |        |     +-----------ATU65935.1__FliN__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+|                          |  |  |        |  +--| (75)
+|                          |  |  |        |  |  +----QNQ09312.1__FliN__Sphingomonas_alpina__Ps_ALPHA_alphafold.cif
+|                          |  |  |        +--| (86)
+|                          |  |  |           +-----WP_002720209.1__FliN__Cereibacter__Ps_ALPHA_alphafold.cif
+|                          |  +--| (31)
+|                          |     |      +--ATX78570.1__FliN_FliY__Mariprofundus_aestuarium__Ps_Mariprof_alphafold.cif
+|                          |     +------| (100)
+|                          |            +--ATX82905.1__FliN_FliY__Mariprofundus_ferrinatatus__Ps_Mariprof_alphafold.cif
+|                       +--| (55)
+|                       |  |    +--ADC89140.1__FliN__Thermocrinis_albus_DSM_14484__Aquif_alphafold.cif
+|                       |  +----| (97)
+|                       |       +---AHE95310.1__FliN__Thermocrinis_ruber__Aquif_alphafold.cif
+|                    +--| (61)
+|                    |  |  +--ACL65926.1__FliN__Anaeromyxobacter_dehalogenans_2CP-1__Myxo_alphafold.cif
+|                    |  +--| (40)
+|                    |     +---------------BAS27511.1__LIP_1665__Limnochorda_pilosa__Bacil_Limno_alphafold.cif
+|                 +--| (41)
+|                 |  +------------------QOY87595.1__FliN__Paludibaculum_fermentans__Acido_alphafold.cif
+|              +--| (54)
+|              |  |                       +---ABY94898.1__CheC__Thermoanaerobacter_pseudethanolicus_ATCC_33223__Bacil_Clost_alphafold.cif
+|              |  |                    +--| (52)
+|              |  |                    |  +--ADL43208.1__CheC__Caldicellulosiruptor_obsidiansis_OB47__Bacil_alphafold.cif
+|              |  |                 +--| (85)
+|              |  |                 |  +------QAT61618.1__FliY__Acidilutibacter_cellobiosedens__Bacil_Tissi_alphafold.cif
+|              |  |              +--| (72)
+|              |  |              |  |     +----ACL22150.1__CheC__Desulfitobacterium_hafniense_DCB-2__Bacil_Clost_alphafold.cif
+|              |  |              |  |  +--| (99)
+|              |  |              |  |  |  +---APC07925.1__FliN__Neomoorella_thermoacetica__Bacil_Clost_alphafold.cif
+|              |  |              |  +--| (46)
+|              |  |              |     |  +---AJH79819.1__FliN__Heyndrickxia_coagulans_DSM_1___ATCC_7050__Bacil_Bacill_alphafold.cif
+|              |  |              |     +--| (99)
+|              |  |              |        +--CAB13505.1__flag__Bacillus_subtilis_subsp._subtilis_str._168__Bacil_Bacill_alphafold.cif
+|              |  |           +--| (83)
+|              |  |           |  +--------BAS28788.1__FliN__Limnochorda_pilosa__Bacil_Limno_alphafold.cif
+|              |  |        +--| (28)
+|              |  |        |  |             +--ADD67093.1__SpoA__Denitrovibrio_acetiphilus_DSM_12809__Deferri_alphafold.cif
+|              |  |        |  |          +--| (100)
+|              |  |        |  |          |  +--QAR32388.1__FliM_FliN__Geovibrio_thiophilus__Deferri_alphafold.cif
+|              |  |        |  |  +-------| (100)
+|              |  |        |  |  |       +--USF23673.1__FliN__Mucispirillum_schaedleri_ASF457__Deferri_alphafold.cif
+|              |  |        |  +--| (90)
+|              |  |        |     |  +--------ADG94148.1__SpoA__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON_alphafold.cif
+|              |  |        |     +--| (78)
+|              |  |        |        |    +------ADN09109.1__FliN__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON_alphafold.cif
+|              |  |        |        +----| (100)
+|              |  |        |             +--ALF48181.1__flag__Campylobacter_concisus__Campylo_EPSILON_alphafold.cif
+|              |  |     +--| (41)
+|              |  |     |  |        +---AEM21093.1__flag__Brachyspira_intermedia_PWS_A__Spiro_Spiro_alphafold.cif
+|              |  |     |  |     +--| (90)
+|              |  |     |  |     |  +---AEM21094.1__flag__Brachyspira_intermedia_PWS_A__Spiro_Spiro_alphafold.cif
+|              |  |     |  |  +--| (63)
+|              |  |     |  |  |  +------EKT88256.1__flag__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto_alphafold.cif
+|              |  |     |  +--| (92)
+|              |  |     |     |        +**AWG41582.1__FliY__Treponema_pallidum_subsp._pertenue__Spiro_Spiro_alphafold.cif
+|              |  |     |     +--------| (100)
+|              |  |     |              +**UOY13871.1__FliN__Treponema_pallidum_subsp._pallidum__Spiro_Spiro_alphafold.cif
+|              |  |  +--| (40)
+|              |  |  |  |              +----ADD69601.1__FliN__Denitrovibrio_acetiphilus_DSM_12809__Deferri_alphafold.cif
+|              |  |  |  |           +--| (100)
+|              |  |  |  |           |  +---QAR34345.1__FliN__Geovibrio_thiophilus__Deferri_alphafold.cif
+|              |  |  |  |     +-----| (100)
+|              |  |  |  |     |     +-------USF24449.1__N508_001535__Mucispirillum_schaedleri_ASF457__Deferri_alphafold.cif
+|              |  |  |  |  +--| (67)
+|              |  |  |  |  |  |    +----------ADG94141.1__SpoA__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON_alphafold.cif
+|              |  |  |  |  |  +----| (100)
+|              |  |  |  |  |       |      +---ADN08767.1__FliN__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON_alphafold.cif
+|              |  |  |  |  |       |   +--| (73)
+|              |  |  |  |  |       |   |  |  +--ALF47232.1__flag__Campylobacter_concisus__Campylo_EPSILON_alphafold.cif
+|              |  |  |  |  |       |   |  +--| (100)
+|              |  |  |  |  |       |   |     +---CAL34233.1__flag__Campylobacter_jejuni_subsp._jejuni_NCTC_11168___ATCC_700819__Campylo_EPSILON_alphafold.cif
+|              |  |  |  |  |       +---| (100)
+|              |  |  |  |  |           +---AOO64180.1__FliY__Sulfurospirillum_halorespirans_DSM_13726__Campylo_EPSILON_alphafold.cif
+|              |  |  |  +--| (91)
+|              |  |  |     +-------QTD52423.1__FliN__Sulfidibacter_corallicola__Acido_alphafold.cif
+|              |  +--| (50)
+|              |     |  +---------ARU41581.1__FliN__Armatimonadetes_bacterium_Uphvl-Ar1__Armati_alphafold.cif
+|              |     +--| (66)
+|              |        +------CCW34441.1__FliN__Chthonomonas_calidirosea_T49__Armati_alphafold.cif
+|           +--| (28)
+|           |  |                                 +--BAC62692.1__Spa33__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA_alphafold.cif
+|           |  |             +-------------------| (100)
+|           |  |             |                   +--QEO41090.1__FliM_FliN__Vibrio_cholerae__Ps_GAMMA_alphafold.cif
+|           |  |          +--| (57)
+|           |  |          |  +--------UPH48268.1__FliN__Listeria_innocua__Bacil_Bacill_alphafold.cif
+|           |  |     +----| (76)
+|           |  |     |    +---------------QOY88842.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif
+|           |  |  +--| (64)
+|           |  |  |  +-------------UPH50144.1__FliN__Listeria_innocua__Bacil_Bacill_alphafold.cif
+|           |  +--| (46)
+|           |     +--------QOY87588.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif
+|        +--| (67)
+|        |  |                    +-----ADB16908.1__SpoA__Pirellula_staleyi_DSM_6068__Plancto_alphafold.cif
+|        |  |                 +--| (95)
+|        |  |                 |  +------QDU26324.1__FliN__Anatilimnocola_aggregata__Plancto_alphafold.cif
+|        |  |              +--| (88)
+|        |  |              |  +------QDU93382.1__FliN__Lignipirellula_cremea__Plancto_alphafold.cif
+|        |  |           +--| (58)
+|        |  |           |  +-----------ADY58475.1__SpoA__Rubinisphaera_brasiliensis_DSM_5305__Plancto_alphafold.cif
+|        |  +-----------| (100)
+|        |              +------CAD77538.1__flag__Rhodopirellula_baltica_SH_1__Plancto_alphafold.cif
+|     +--| (60)
+|     |  |                                        +--AAC68267.1__Domain_YscQ__Chlamydia_trachomatis_D_UW-3_CX__Chlamy_Chlamy_alphafold.cif
+|     |  |                                    +---| (100)
+|     |  |                                    |   +--AVM87855.1__YscQ_HrcQ__Chlamydia_muridarum_str._Nigg__Chlamy_Chlamy_alphafold.cif
+|     |  |                      +-------------| (100)
+|     |  |                      |             +--AAP98660.1__flag__Chlamydia_pneumoniae_TW-183__Chlamy_Chlamy_alphafold.cif
+|     |  |     +----------------| (100)
+|     |  |     |                |    +-----------CCB85519.1__secr__Parachlamydia_acanthamoebae_UV-7__Chlamy_Chlamy_alphafold.cif
+|     |  |     |                +----| (68)
+|     |  |     |                     +---------SCA63247.1__SCG7086_AN_00020__Chlamydiales_bacterium_SCGC_AG-110-P3__Chlamy_Chlamy_alphafold.cif
+|     |  |  +--| (61)
+|     |  |  |  +----------------ACL64096.1__YscQ_HrcQ__Anaeromyxobacter_dehalogenans_2CP-1__Myxo_alphafold.cif
+|     |  +--| (72)
+|     |     |                                 +----AAG05083.1__secr__Pseudomonas_aeruginosa_PAO1__Ps_GAMMA_alphafold.cif
+|     |     |                           +-----| (100)
+|     |     |                           |     |     +**AJJ29758.1__secr__Yersinia_pestis__Ps_GAMMA_alphafold.cif
+|     |     |                           |     +-----| (100)
+|     |     |                           |           +**AJJ53141.1__secr__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif
+|     |     |                       +---| (91)
+|     |     |                       |   +---------BAC59934.1__secr__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA_alphafold.cif
+|     |     |              +--------| (100)
+|     |     |              |        |         +-------------AAO68938.1__secr__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif
+|     |     |              |        +---------| (100)
+|     |     |              |                  +-------AJJ31565.1__YscQ_HrcQ__Yersinia_pestis__Ps_GAMMA_alphafold.cif
+|     |     |         +----| (90)
+|     |     |         |    +-----------------------AAO70354.1__SpaO__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif
+|     |     |     +---| (41)
+|     |     |     |   |       +----------------------------------AKF24641.1__YH65_04000__Sulfurovum_lithotrophicum__Campylo_EPSILON_alphafold.cif
+|     |     |     |   |  +----| (40)
+|     |     |     |   |  |    +---------------------ALJ56897.1__SpaO__Xiphinematobacter_sp._Idaho_Grape__Verruc_Sparto_alphafold.cif
+|     |     |     |   +--| (18)
+|     |     |     |      +------------------------ATU65464.1__YscQ_HrcQ__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+|     |     |  +--| (87)
+|     |     |  |  |                  +**ABF92730.1__YscQ_HrcQ__Myxococcus_xanthus_DK_1622__Myxo_alphafold.cif
+|     |     |  |  |               +--| (100)
+|     |     |  |  |               |  +**UEO06731.1__SctQ__Myxococcus_xanthus_DZ2__Myxo_alphafold.cif
+|     |     |  |  |            +--| (45)
+|     |     |  |  |            |  +---AFE06768.1__YscQ_HrcQ__Corallococcus_coralloides_DSM_2259__Myxo_alphafold.cif
+|     |     |  |  |  +---------| (100)
+|     |     |  |  |  |         +--ADO74087.1__YscQ_HrcQ__Allostigmatella_aurantiaca_DW4_3-1__Myxo_alphafold.cif
+|     |     |  |  +--| (57)
+|     |     |  |     |         +---ADO70836.1__YscQ_HrcQ__Allostigmatella_aurantiaca_DW4_3-1__Myxo_alphafold.cif
+|     |     |  |     |  +------| (100)
+|     |     |  |     |  |      +--AFE08795.1__YscQ_HrcQ__Corallococcus_coralloides_DSM_2259__Myxo_alphafold.cif
+|     |     |  |     +--| (99)
+|     |     |  |        +-------------QUV79992.1__SctQ__Chloracidobacterium_thermophilum__Acido_alphafold.cif
+|     |     +--| (95)
+|     |        +---------------------AWV88153.1__YscQ_HrcQ__Bradymonas_sediminis__DELTA_alphafold.cif
+|  +--| (52)
+|  |  |         +-------ACO33596.1__flag__Acidobacterium_capsulatum_ATCC_51196__Acido_alphafold.cif
+|  |  +---------| (100)
+|  |            +------AFL88128.1__T3SS__Terriglobus_roseus_DSM_18391__Acido_alphafold.cif
++--| (36)
+|  +-----------------QOY88864.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif
+|
+|                                      +--AAC75012.1__FliM__Escherichia_coli_str._K-12_substr._MG1655__Ps_Entero_alphafold.cif
+|                                   +--| (77)
+|                                   |  +--AAO68579.1__FliM__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif
+|                                +--| (100)
+|                                |  |     +--AJJ33197.1__FliM__Yersinia_pestis__Ps_GAMMA_alphafold.cif
+|                                |  |  +--| (100)
+|                                |  |  |  +--AJJ53289.1__FliM__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif
+|                                |  +--| (100)
+|                                |     +--QXB11712.1__FliM__Klebsiella_aerogenes__Ps_Entero_alphafold.cif
+|                             +--| (63)
+|                             |  |            +---------AAM67643.1__FliM__Buchnera_aphidicola_str._Sg__Ps_GAMMA_alphafold.cif
+|                             |  +------------| (99)
+|                             |               +----------BAB12800.1__FliM__Buchnera_aphidicola_str._APS__Ps_GAMMA_alphafold.cif
+|                          +--| (77)
+|                          |  |        +--APW41631.1__FliM__Rhodoferax_saidenbachensis__Ps_BETA_alphafold.cif
+|                          |  |     +--| (50)
+|                          |  |     |  +--ATU66737.1__FliM__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+|                          |  |  +--| (100)
+|                          |  |  |  +--UBQ04389.1__FliM__Tepidimonas_taiwanensis__Ps_BETA_alphafold.cif
+|                          |  +--| (66)
+|                          |     +--QKS28384.1__FliM__Accumulibacter_similis__Ps_BETA_alphafold.cif
+|                       +--| (82)
+|                       |  |     +--AAG04832.1__FliM__Pseudomonas_aeruginosa_PAO1__Ps_GAMMA_alphafold.cif
+|                       |  |  +--| (98)
+|                       |  |  |  |     +**ABD81435.1__FliM__Saccharophagus_degradans_2-40__Ps_GAMMA_alphafold.cif
+|                       |  |  |  |  +--| (100)
+|                       |  |  |  |  |  +**MBU2985835.1__FliM__Saccharophagus_degradans__UNK_alphafold.cif
+|                       |  |  |  +--| (99)
+|                       |  |  |     +--QEI19395.1__FliM__Cellvibrio_japonicus__Ps_GAMMA_alphafold.cif
+|                       |  +--| (100)
+|                       |     +----QEO40735.1__FliM__Vibrio_cholerae__Ps_GAMMA_alphafold.cif
+|                    +--| (34)
+|                    |  |     +----ABC77211.1__flag__Syntrophus_aciditrophicus_SB__Thrmdslf_alphafold.cif
+|                    |  |  +--| (73)
+|                    |  |  |  |  +----ALA58618.1__FliM__Nitrospira_moscoviensis__Nitro_alphafold.cif
+|                    |  |  |  +--| (67)
+|                    |  |  |     |   +--BAM06245.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro_alphafold.cif
+|                    |  |  |     +---| (100)
+|                    |  |  |         +--BAM07744.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro_alphafold.cif
+|                    |  +--| (45)
+|                    |     |  +--ACI21123.1__FliM__Thermodesulfovibrio_yellowstonii_DSM_11347__Nitro_alphafold.cif
+|                    |     +--| (100)
+|                    |        +--BCB96463.1__FliM__Dissulfurispira_thermophila__Nitro_alphafold.cif
+|                 +--| (54)
+|                 |  +-----AHZ83698.1__FliM__Bdellovibrio_bacteriovorus__Bdello_Bdello_alphafold.cif
+|              +--| (45)
+|              |  |       +--ADC89288.1__FliM__Thermocrinis_albus_DSM_14484__Aquif_alphafold.cif
+|              |  +-------| (100)
+|              |          +---AHE96783.1__THERU_03390__Thermocrinis_ruber__Aquif_alphafold.cif
+|           +--| (61)
+|           |  |     +-----AAR33753.1__FliM__Geobacter_sulfurreducens_PCA__Thrmdslf_alphafold.cif
+|           |  |  +--| (94)
+|           |  |  |  +----------CAG37397.1__FliM__Desulfotalea_psychrophila_LSv54__Thrmdslf_alphafold.cif
+|           |  +--| (65)
+|           |     |              +---ABA04386.1__FliM__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA_alphafold.cif
+|           |     |           +--| (75)
+|           |     |           |  |  +--ACL95605.1__FliM__Caulobacter_vibrioides_NA1000__Ps_ALPHA_alphafold.cif
+|           |     |           |  +--| (95)
+|           |     |           |     +--ADL02153.1__FliM__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA_alphafold.cif
+|           |     |     +-----| (99)
+|           |     |     |     |     +--AEO49375.1__FliM__Rhodospirillum_rubrum_F11__Ps_ALPHA_alphafold.cif
+|           |     |     |     |  +--| (50)
+|           |     |     |     |  |  +-----AIK96921.1__FliM__Odyssella_acanthamoebae__Ps_ALPHA_alphafold.cif
+|           |     |     |     +--| (66)
+|           |     |     |        +--CDL00928.1__FliM__Magnetospirillum_gryphiswaldense_MSR-1_v2__Ps_ALPHA_alphafold.cif
+|           |     |  +--| (90)
+|           |     |  |  +------------AIQ89864.1__FliM__Methylobacterium_oryzae_CBMB20__Ps_ALPHA_alphafold.cif
+|           |     +--| (93)
+|           |        +-------------AEI89033.1__FliM__Midichloria_mitochondrii_IricVA__Ps_ALPHA_alphafold.cif
+|        +--| (37)
+|        |  +------------ACL65925.1__FliM__Anaeromyxobacter_dehalogenans_2CP-1__Myxo_alphafold.cif
+|     +--| (66)
+|     |  |               +--ATX78569.1__FliM__Mariprofundus_aestuarium__Ps_Mariprof_alphafold.cif
+|     |  |  +------------| (100)
+|     |  |  |            +--ATX82904.1__FliM__Mariprofundus_ferrinatatus__Ps_Mariprof_alphafold.cif
+|     |  +--| (39)
+|     |     +----------------QNQ09313.1__FliM__Sphingomonas_alpina__Ps_ALPHA_alphafold.cif
+|  +--| (79)
+|  |  |                 +--ACB73702.1__FliM__Opitutus_terrae_PB90-1__Verruc_Opit_alphafold.cif
+|  |  |     +-----------| (100)
+|  |  |     |           +--ATC63665.1__FliM__Nibricoccus_aquaticus__Verruc_Opit_alphafold.cif
+|  |  |  +--| (35)
+|  |  |  |  |        +------ACO33304.1__FliM__Acidobacterium_capsulatum_ATCC_51196__Acido_alphafold.cif
+|  |  |  |  |  +-----| (100)
+|  |  |  |  |  |     +---------AFL88136.1__flag__Terriglobus_roseus_DSM_18391__Acido_alphafold.cif
+|  |  |  |  +--| (34)
+|  |  |  |     |                 +--AMW03983.1__GEMMAAP_02320__Gemmatimonas_phototrophica__Gemmat_alphafold.cif
+|  |  |  |     |              +--| (56)
+|  |  |  |     |              |  +--QJR36458.1__HKW67_13565__Gemmatimonas_groenlandica__Gemmat_alphafold.cif
+|  |  |  |     |  +-----------| (100)
+|  |  |  |     |  |           +--BAH37363.1__FliM__Gemmatimonas_aurantiaca_T-27__Gemmat_alphafold.cif
+|  |  |  |     +--| (53)
+|  |  |  |        +--------BAS28789.1__FliM__Limnochorda_pilosa__Bacil_Limno_alphafold.cif
+|  |  +--| (57)
+|  |     |                    +----ACL22151.1__FliM__Desulfitobacterium_hafniense_DCB-2__Bacil_Clost_alphafold.cif
+|  |     |                 +--| (59)
+|  |     |                 |  |  +--AJH79608.1__FliM__Heyndrickxia_coagulans_DSM_1___ATCC_7050__Bacil_Bacill_alphafold.cif
+|  |     |                 |  +--| (100)
+|  |     |                 |     +--CAB13504.1__flag__Bacillus_subtilis_subsp._subtilis_str._168__Bacil_Bacill_alphafold.cif
+|  |     |              +--| (41)
+|  |     |              |  +------ALU37387.1__FliM__Clostridium_autoethanogenum_DSM_10061__Bacil_Clost_alphafold.cif
+|  |     |           +--| (61)
+|  |     |           |  |  +---ADL43209.1__FliM__Caldicellulosiruptor_obsidiansis_OB47__Bacil_alphafold.cif
+|  |     |           |  +--| (87)
+|  |     |           |     +---QAT61617.1__FliM__Acidilutibacter_cellobiosedens__Bacil_Tissi_alphafold.cif
+|  |     |        +--| (63)
+|  |     |        |  |  +----APC07924.1__FliM__Neomoorella_thermoacetica__Bacil_Clost_alphafold.cif
+|  |     |        |  +--| (48)
+|  |     |        |     +-------BAD41992.1__flag__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost_alphafold.cif
+|  |     |     +--| (97)
+|  |     |     |  |        +--AEM21092.1__FliM__Brachyspira_intermedia_PWS_A__Spiro_Spiro_alphafold.cif
+|  |     |     |  |     +--| (100)
+|  |     |     |  |     |  +--CCG55944.1__FliM__Brachyspira_pilosicoli_WesB__Spiro_Spiro_alphafold.cif
+|  |     |     |  |  +--| (78)
+|  |     |     |  |  |  |  +--AWG41583.1__FliM__Treponema_pallidum_subsp._pertenue__Spiro_Spiro_alphafold.cif
+|  |     |     |  |  |  +--| (100)
+|  |     |     |  |  |     +--UOY13872.1__FliM__Treponema_pallidum_subsp._pallidum__Spiro_Spiro_alphafold.cif
+|  |     |     |  +--| (100)
+|  |     |     |     +--EKT87028.1__FliM__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto_alphafold.cif
+|  |     |  +--| (96)
+|  |     |  |  |  +---ARU41582.1__FliM__Armatimonadetes_bacterium_Uphvl-Ar1__Armati_alphafold.cif
+|  |     |  |  +--| (100)
+|  |     |  |     +---CCW34442.1__FliM__Chthonomonas_calidirosea_T49__Armati_alphafold.cif
+|  |     +--| (86)
+|  |        |              +--ADB18431.1__FliM__Pirellula_staleyi_DSM_6068__Plancto_alphafold.cif
+|  |        |           +--| (86)
+|  |        |           |  |  +--QDU30999.1__FliM__Anatilimnocola_aggregata__Plancto_alphafold.cif
+|  |        |           |  +--| (51)
+|  |        |           |     +--QDU99156.1__FliM__Lignipirellula_cremea__Plancto_alphafold.cif
+|  |        |        +--| (87)
+|  |        |        |  +-----CAD75314.1__FliM__Rhodopirellula_baltica_SH_1__Plancto_alphafold.cif
+|  |        |     +--| (100)
+|  |        |     |  +----ADY60121.1__FliM__Rubinisphaera_brasiliensis_DSM_5305__Plancto_alphafold.cif
+|  |        |  +--| (59)
+|  |        |  |  +---------SCA58684.1__FliM__Chlamydiales_bacterium_SCGC_AB-751-O23__Chlamy_Chlamy_alphafold.cif
+|  |        +--| (68)
+|  |           |           +--ADD69600.1__FliM__Denitrovibrio_acetiphilus_DSM_12809__Deferri_alphafold.cif
+|  |           |        +--| (66)
+|  |           |        |  +--QAR34346.1__FliM__Geovibrio_thiophilus__Deferri_alphafold.cif
+|  |           |     +--| (100)
+|  |           |     |  +--USF24448.1__FliM__Mucispirillum_schaedleri_ASF457__Deferri_alphafold.cif
+|  |           |  +--| (56)
+|  |           |  |  |  +-------QOY89031.1__FliM__Paludibaculum_fermentans__Acido_alphafold.cif
+|  |           |  |  +--| (97)
+|  |           |  |     +---QTD52424.1__FliM__Sulfidibacter_corallicola__Acido_alphafold.cif
+|  |           +--| (98)
+|  |              |  +-------ADG94530.1__FliM__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON_alphafold.cif
+|  |              +--| (100)
+|  |                 |  +--ADN08766.1__FliM__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON_alphafold.cif
+|  |                 +--| (64)
+|  |                    |  +--ALF47231.1__flag__Campylobacter_concisus__Campylo_EPSILON_alphafold.cif
+|  |                    +--| (97)
+|  |                       +--AOO64179.1__FliM__Sulfurospirillum_halorespirans_DSM_13726__Campylo_EPSILON_alphafold.cif
++--| (57)
+   |                    +------------AJJ55156.1__SpoA__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif
+   |           +--------| (100)
+   |           |        +----------ATU65936.1__CPZ87_15930__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+   |   +-------| (99)
+   |   |       +-----------BAC62883.1__flag__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA_alphafold.cif
+   +---| (87)
+       |  +---------------------------------ATU64007.1__CPZ87_05210__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+       +--| (55)
+          +-------------BAS27510.1__LIP_1664__Limnochorda_pilosa__Bacil_Limno_alphafold.cif
+
+Tree in newick format:
+
+(AAC07248.1__HYP__Aquifex_aeolicus_VF5__Aquif_alphafold.cif:1.0485139047,((((((((((((((((AAC07462.1__FliN__Aquifex_aeolicus_VF5__Aquif_alphafold.cif:0.7498751235,(((ABA03863.1__SpoA__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA_alphafold.cif:0.3710750970,(ACL94418.1__FliN__Caulobacter_vibrioides_NA1000__Ps_ALPHA_alphafold.cif:0.3161102644,(AEO47026.1__flag__Rhodospirillum_rubrum_F11__Ps_ALPHA_alphafold.cif:0.2574071349,CDL00843.1__FliN__Magnetospirillum_gryphiswaldense_MSR-1_v2__Ps_ALPHA_alphafold.cif:0.1431210830)39:0.1136703372)23:0.0725660004)29:0.0645688751,ADL02117.1__FliN__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA_alphafold.cif:0.2001184653)73:0.0667490666,AIK96525.1__FliN__Odyssella_acanthamoebae__Ps_ALPHA_alphafold.cif:0.3755554683)98:0.1686489864)45:0.0458827147,(((ABA04991.1__SpoA__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA_alphafold.cif:0.6124959117,((ACL95722.1__FssF__Caulobacter_vibrioides_NA1000__Ps_ALPHA_alphafold.cif:0.2569107204,ADL01705.1__SpoA__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA_alphafold.cif:0.2364373663)100:0.6679117837,AIQ92109.1__SpoA__Methylobacterium_oryzae_CBMB20__Ps_ALPHA_alphafold.cif:0.2230855155)70:0.0791640882)100:0.6786705160,AEO49710.1__SpoA__Rhodospirillum_rubrum_F11__Ps_ALPHA_alphafold.cif:0.3542825860)81:0.1384065751,AEI88718.1__FliN__Midichloria_mitochondrii_IricVA__Ps_ALPHA_alphafold.cif:0.4651036299)65:0.1061724520)65:0.1095527444,(ABQ62634.1__FliN__Brucella_ovis_ATCC_25840__Ps_ALPHA_alphafold.cif:0.3209576676,AIQ89866.1__FliN__Methylobacterium_oryzae_CBMB20__Ps_ALPHA_alphafold.cif:0.4954448347)100:0.3764509405)72:0.1066037293,(((AAM67644.1__FliN__Buchnera_aphidicola_str._Sg__Ps_GAMMA_alphafold.cif:0.5636921482,BAB12801.1__FliN__Buchnera_aphidicola_str._APS__Ps_GAMMA_alphafold.cif:0.4887645159)81:0.2417568855,QTD52433.1__FliN__Sulfidibacter_corallicola__Acido_alphafold.cif:0.8203355725)72:0.1027458075,EKT87018.1__flag__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto_alphafold.cif:1.2974362718)63:0.3313448851)20:0.0146806429,((((ACO33687.1__FliN__Acidobacterium_capsulatum_ATCC_51196__Acido_alphafold.cif:0.6732489522,AFL88137.1__T3SS__Terriglobus_roseus_DSM_18391__Acido_alphafold.cif:0.2397616636)87:0.2992281505,QOY88857.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif:0.6838120346)66:0.1233429594,ATU64008.1__FliN__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:0.9340480095)74:0.2160698519,((AMW03982.1__GEMMAAP_02315__Gemmatimonas_phototrophica__Gemmat_alphafold.cif:0.2115576999,QJR36459.1__FliN__Gemmatimonas_groenlandica__Gemmat_alphafold.cif:0.1658839736)76:0.0680139627,BAH37362.1__FliN__Gemmatimonas_aurantiaca_T-27__Gemmat_alphafold.cif:0.0759153101)100:0.5528845266)64:0.1822373353)33:0.0750376213,((((ACB73701.1__FliN__Opitutus_terrae_PB90-1__Verruc_Opit_alphafold.cif:0.0796609377,ATC63664.1__FliN__Nibricoccus_aquaticus__Verruc_Opit_alphafold.cif:0.1179139122)100:0.4267131536,SCA58685.1__FliN__Chlamydiales_bacterium_SCGC_AB-751-O23__Chlamy_Chlamy_alphafold.cif:0.7216572436)72:0.2020535368,APC07904.1__FliN__Neomoorella_thermoacetica__Bacil_Clost_alphafold.cif:0.5157671779)36:0.1185305971,((((ADB19000.1__FliN__Pirellula_staleyi_DSM_6068__Plancto_alphafold.cif:0.1615594722,QDU29152.1__FliN__Anatilimnocola_aggregata__Plancto_alphafold.cif:0.1842282043)85:0.1128081687,QDU97596.1__FliN__Lignipirellula_cremea__Plancto_alphafold.cif:0.2775129965)68:0.1673055944,(ADY60071.1__FliN__Rubinisphaera_brasiliensis_DSM_5305__Plancto_alphafold.cif:0.7181881965,CAD76172.1__flag__Rhodopirellula_baltica_SH_1__Plancto_alphafold.cif:0.4071652625)62:0.1161756146)99:0.3482387927,(BAD40998.1__HYP__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost_alphafold.cif:0.8911124566,BAD41976.1__flag__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost_alphafold.cif:0.3658714754)75:0.1809989544)29:0.0776838236)40:0.1731272632)81:0.2182481492,((((((AAO68578.1__FliN__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif:0.2869082049,QXB11711.1__FliN__Klebsiella_aerogenes__Ps_Entero_alphafold.cif:0.0818514107)88:0.1027602705,(AJJ31652.1__FliN__Yersinia_pestis__Ps_GAMMA_alphafold.cif:0.0190578875,AJJ55193.1__FliN__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif:0.0183473950)92:0.0195938202)100:0.2079120146,(APW41632.1__FliN__Rhodoferax_saidenbachensis__Ps_BETA_alphafold.cif:0.2862901581,(ATU66736.1__FliN__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:0.2437884445,UBQ04390.1__FliN__Tepidimonas_taiwanensis__Ps_BETA_alphafold.cif:0.2365560064)81:0.0514169444)99:0.1490451426)76:0.0606928470,QKS28383.1__FliN__Accumulibacter_similis__Ps_BETA_alphafold.cif:0.3324158676)83:0.1129332362,((((ABC77212.1__flag__Syntrophus_aciditrophicus_SB__Thrmdslf_alphafold.cif:0.3282024260,AHZ83697.1__FliN__Bdellovibrio_bacteriovorus__Bdello_Bdello_alphafold.cif:0.3582204278)89:0.1357004680,((ACI21617.1__FliN__Thermodesulfovibrio_yellowstonii_DSM_11347__Nitro_alphafold.cif:0.3852809791,BCB96462.1__JZK55_13840__Dissulfurispira_thermophila__Nitro_alphafold.cif:0.1057785462)100:0.2967519464,CAG37398.1__FliN__Desulfotalea_psychrophila_LSv54__Thrmdslf_alphafold.cif:0.6091379803)81:0.1693189742)49:0.0177936331,(ALA58617.1__FliN__Nitrospira_moscoviensis__Nitro_alphafold.cif:0.2802935090,BAM06002.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro_alphafold.cif:0.3538344694)56:0.0695699031)72:0.0758854173,(((ABD81434.1__FliN__Saccharophagus_degradans_2-40__Ps_GAMMA_alphafold.cif:0.0000010006,MBU2985834.1__FliN__Saccharophagus_degradans__UNK_alphafold.cif:0.0000010006)100:0.1030953800,QEI19396.1__FliN__Cellvibrio_japonicus__Ps_GAMMA_alphafold.cif:0.1431964164)100:0.2543091174,((ATU65935.1__FliN__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:1.0026105228,QNQ09312.1__FliN__Sphingomonas_alpina__Ps_ALPHA_alphafold.cif:0.4416303575)75:0.1403751343,WP_002720209.1__FliN__Cereibacter__Ps_ALPHA_alphafold.cif:0.5322727585)86:0.1361384363)80:0.1033699968)42:0.0536078867)57:0.0626184522,(ATX78570.1__FliN_FliY__Mariprofundus_aestuarium__Ps_Mariprof_alphafold.cif:0.1171778313,ATX82905.1__FliN_FliY__Mariprofundus_ferrinatatus__Ps_Mariprof_alphafold.cif:0.0445626906)100:0.6375472191)31:0.0208477408)37:0.0328377312,(ADC89140.1__FliN__Thermocrinis_albus_DSM_14484__Aquif_alphafold.cif:0.2554899269,AHE95310.1__FliN__Thermocrinis_ruber__Aquif_alphafold.cif:0.3573323518)97:0.4930440878)55:0.2931623328,(ACL65926.1__FliN__Anaeromyxobacter_dehalogenans_2CP-1__Myxo_alphafold.cif:0.1432374270,BAS27511.1__LIP_1665__Limnochorda_pilosa__Bacil_Limno_alphafold.cif:1.3990376187)40:0.1796574585)61:0.3002914081,QOY87595.1__FliN__Paludibaculum_fermentans__Acido_alphafold.cif:1.5834228889)41:0.1739297893,((((((((ABY94898.1__CheC__Thermoanaerobacter_pseudethanolicus_ATCC_33223__Bacil_Clost_alphafold.cif:0.3669055006,ADL43208.1__CheC__Caldicellulosiruptor_obsidiansis_OB47__Bacil_alphafold.cif:0.3080657149)52:0.0921172410,QAT61618.1__FliY__Acidilutibacter_cellobiosedens__Bacil_Tissi_alphafold.cif:0.5907128836)85:0.1094898748,((ACL22150.1__CheC__Desulfitobacterium_hafniense_DCB-2__Bacil_Clost_alphafold.cif:0.4843584142,APC07925.1__FliN__Neomoorella_thermoacetica__Bacil_Clost_alphafold.cif:0.3884272707)99:0.1481753678,(AJH79819.1__FliN__Heyndrickxia_coagulans_DSM_1___ATCC_7050__Bacil_Bacill_alphafold.cif:0.3677471698,CAB13505.1__flag__Bacillus_subtilis_subsp._subtilis_str._168__Bacil_Bacill_alphafold.cif:0.2589000007)99:0.1766867455)46:0.0258351648)72:0.1016974113,BAS28788.1__FliN__Limnochorda_pilosa__Bacil_Limno_alphafold.cif:0.7969284111)83:0.0490958212,(((ADD67093.1__SpoA__Denitrovibrio_acetiphilus_DSM_12809__Deferri_alphafold.cif:0.2015450334,QAR32388.1__FliM_FliN__Geovibrio_thiophilus__Deferri_alphafold.cif:0.0799127174)100:0.2412889993,USF23673.1__FliN__Mucispirillum_schaedleri_ASF457__Deferri_alphafold.cif:0.1469045435)100:0.7388139892,(ADG94148.1__SpoA__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON_alphafold.cif:0.8258824648,(ADN09109.1__FliN__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON_alphafold.cif:0.6013100767,ALF48181.1__flag__Campylobacter_concisus__Campylo_EPSILON_alphafold.cif:0.2202478844)100:0.4224092597)78:0.2246487627)90:0.2683975774)28:0.1385287838,(((AEM21093.1__flag__Brachyspira_intermedia_PWS_A__Spiro_Spiro_alphafold.cif:0.3646481581,AEM21094.1__flag__Brachyspira_intermedia_PWS_A__Spiro_Spiro_alphafold.cif:0.3459012166)90:0.2789675360,EKT88256.1__flag__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto_alphafold.cif:0.6376631495)63:0.1333379250,(AWG41582.1__FliY__Treponema_pallidum_subsp._pertenue__Spiro_Spiro_alphafold.cif:0.0000023476,UOY13871.1__FliN__Treponema_pallidum_subsp._pallidum__Spiro_Spiro_alphafold.cif:0.0000010006)100:0.7640495785)92:0.1897168672)41:0.1435929050,((((ADD69601.1__FliN__Denitrovibrio_acetiphilus_DSM_12809__Deferri_alphafold.cif:0.4588348819,QAR34345.1__FliN__Geovibrio_thiophilus__Deferri_alphafold.cif:0.3562780459)100:0.2552513266,USF24449.1__N508_001535__Mucispirillum_schaedleri_ASF457__Deferri_alphafold.cif:0.6686191972)100:0.5546020849,(ADG94141.1__SpoA__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON_alphafold.cif:0.9699182024,((ADN08767.1__FliN__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON_alphafold.cif:0.3900368853,(ALF47232.1__flag__Campylobacter_concisus__Campylo_EPSILON_alphafold.cif:0.2623997598,CAL34233.1__flag__Campylobacter_jejuni_subsp._jejuni_NCTC_11168___ATCC_700819__Campylo_EPSILON_alphafold.cif:0.4081426418)100:0.2275901391)73:0.1370298645,AOO64180.1__FliY__Sulfurospirillum_halorespirans_DSM_13726__Campylo_EPSILON_alphafold.cif:0.3519542260)100:0.3798299532)100:0.4490480114)67:0.1920123215,QTD52423.1__FliN__Sulfidibacter_corallicola__Acido_alphafold.cif:0.7449989437)91:0.2195339676)40:0.1389985413,(ARU41581.1__FliN__Armatimonadetes_bacterium_Uphvl-Ar1__Armati_alphafold.cif:0.8785746526,CCW34441.1__FliN__Chthonomonas_calidirosea_T49__Armati_alphafold.cif:0.5963494977)66:0.3097935326)50:0.0991632572)54:0.2002474866,(((((BAC62692.1__Spa33__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA_alphafold.cif:0.1082586417,QEO41090.1__FliM_FliN__Vibrio_cholerae__Ps_GAMMA_alphafold.cif:0.0338315862)100:1.6839743770,UPH48268.1__FliN__Listeria_innocua__Bacil_Bacill_alphafold.cif:0.8275975873)57:0.2706356593,QOY88842.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif:1.3309096748)76:0.4861027728,UPH50144.1__FliN__Listeria_innocua__Bacil_Bacill_alphafold.cif:1.2302783535)64:0.2837753685,QOY87588.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif:0.7723351646)46:0.1315980875)28:0.0486754939,((((ADB16908.1__SpoA__Pirellula_staleyi_DSM_6068__Plancto_alphafold.cif:0.5446420705,QDU26324.1__FliN__Anatilimnocola_aggregata__Plancto_alphafold.cif:0.6596790093)95:0.1913905852,QDU93382.1__FliN__Lignipirellula_cremea__Plancto_alphafold.cif:0.6438566061)88:0.3188482532,ADY58475.1__SpoA__Rubinisphaera_brasiliensis_DSM_5305__Plancto_alphafold.cif:1.0595977978)58:0.2095758903,CAD77538.1__flag__Rhodopirellula_baltica_SH_1__Plancto_alphafold.cif:0.6133766337)100:1.0327950690)67:0.3132674035,(((((AAC68267.1__Domain_YscQ__Chlamydia_trachomatis_D_UW-3_CX__Chlamy_Chlamy_alphafold.cif:0.1190853515,AVM87855.1__YscQ_HrcQ__Chlamydia_muridarum_str._Nigg__Chlamy_Chlamy_alphafold.cif:0.0783401143)100:0.3830944118,AAP98660.1__flag__Chlamydia_pneumoniae_TW-183__Chlamy_Chlamy_alphafold.cif:0.2930929446)100:1.2169006820,(CCB85519.1__secr__Parachlamydia_acanthamoebae_UV-7__Chlamy_Chlamy_alphafold.cif:1.0408355713,SCA63247.1__SCG7086_AN_00020__Chlamydiales_bacterium_SCGC_AG-110-P3__Chlamy_Chlamy_alphafold.cif:0.8778564273)68:0.4159747579)100:1.4348123900,ACL64096.1__YscQ_HrcQ__Anaeromyxobacter_dehalogenans_2CP-1__Myxo_alphafold.cif:1.4284427701)61:0.0753105366,(((((((AAG05083.1__secr__Pseudomonas_aeruginosa_PAO1__Ps_GAMMA_alphafold.cif:0.4833386009,(AJJ29758.1__secr__Yersinia_pestis__Ps_GAMMA_alphafold.cif:0.0000010006,AJJ53141.1__secr__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif:0.0000010006)100:0.5777295219)100:0.5658814375,BAC59934.1__secr__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA_alphafold.cif:0.8784745262)91:0.4075212585,(AAO68938.1__secr__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif:1.2034737058,AJJ31565.1__YscQ_HrcQ__Yersinia_pestis__Ps_GAMMA_alphafold.cif:0.6796146797)100:0.8591053237)100:0.8112532805,AAO70354.1__SpaO__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif:2.0333071213)90:0.4463181932,((AKF24641.1__YH65_04000__Sulfurovum_lithotrophicum__Campylo_EPSILON_alphafold.cif:2.9911805261,ALJ56897.1__SpaO__Xiphinematobacter_sp._Idaho_Grape__Verruc_Sparto_alphafold.cif:1.8533076197)40:0.4538434950,ATU65464.1__YscQ_HrcQ__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:2.1597322708)18:0.1516432440)41:0.3676250540,((((ABF92730.1__YscQ_HrcQ__Myxococcus_xanthus_DK_1622__Myxo_alphafold.cif:0.0000023086,UEO06731.1__SctQ__Myxococcus_xanthus_DZ2__Myxo_alphafold.cif:0.0000010006)100:0.2285251813,AFE06768.1__YscQ_HrcQ__Corallococcus_coralloides_DSM_2259__Myxo_alphafold.cif:0.3503329465)45:0.0994260027,ADO74087.1__YscQ_HrcQ__Allostigmatella_aurantiaca_DW4_3-1__Myxo_alphafold.cif:0.2559307532)100:0.8908698478,((ADO70836.1__YscQ_HrcQ__Allostigmatella_aurantiaca_DW4_3-1__Myxo_alphafold.cif:0.3411517378,AFE08795.1__YscQ_HrcQ__Corallococcus_coralloides_DSM_2259__Myxo_alphafold.cif:0.2974584790)100:0.6245509515,QUV79992.1__SctQ__Chloracidobacterium_thermophilum__Acido_alphafold.cif:1.2339737162)99:0.3323406428)57:0.1797924747)87:0.3312489807,AWV88153.1__YscQ_HrcQ__Bradymonas_sediminis__DELTA_alphafold.cif:1.8882152337)95:0.2178515233)72:0.2158621354)60:0.1149535897,(ACO33596.1__flag__Acidobacterium_capsulatum_ATCC_51196__Acido_alphafold.cif:0.7202532735,AFL88128.1__T3SS__Terriglobus_roseus_DSM_18391__Acido_alphafold.cif:0.6376969627)100:0.8761836238)52:0.0903645534,QOY88864.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif:1.5524919158)36:0.0528153864,(((((((((((((AAC75012.1__FliM__Escherichia_coli_str._K-12_substr._MG1655__Ps_Entero_alphafold.cif:0.0342729899,AAO68579.1__FliM__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif:0.0309905975)77:0.0491550333,((AJJ33197.1__FliM__Yersinia_pestis__Ps_GAMMA_alphafold.cif:0.0190780012,AJJ53289.1__FliM__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif:0.0125087407)100:0.0889810383,QXB11712.1__FliM__Klebsiella_aerogenes__Ps_Entero_alphafold.cif:0.0668633996)100:0.0763431909)100:0.3238162736,(AAM67643.1__FliM__Buchnera_aphidicola_str._Sg__Ps_GAMMA_alphafold.cif:0.8453596005,BAB12800.1__FliM__Buchnera_aphidicola_str._APS__Ps_GAMMA_alphafold.cif:0.9491115795)99:1.1200359220)63:0.1502699041,(((APW41631.1__FliM__Rhodoferax_saidenbachensis__Ps_BETA_alphafold.cif:0.1757689800,ATU66737.1__FliM__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:0.1991279558)50:0.0455619417,UBQ04389.1__FliM__Tepidimonas_taiwanensis__Ps_BETA_alphafold.cif:0.1203917674)100:0.2862100191,QKS28384.1__FliM__Accumulibacter_similis__Ps_BETA_alphafold.cif:0.2282578798)66:0.0727122428)77:0.3234667396,((AAG04832.1__FliM__Pseudomonas_aeruginosa_PAO1__Ps_GAMMA_alphafold.cif:0.1355400592,((ABD81435.1__FliM__Saccharophagus_degradans_2-40__Ps_GAMMA_alphafold.cif:0.0000010006,MBU2985835.1__FliM__Saccharophagus_degradans__UNK_alphafold.cif:0.0000010006)100:0.0911076021,QEI19395.1__FliM__Cellvibrio_japonicus__Ps_GAMMA_alphafold.cif:0.0993603944)99:0.0977256560)98:0.1394099331,QEO40735.1__FliM__Vibrio_cholerae__Ps_GAMMA_alphafold.cif:0.4522394335)100:0.2184361110)82:0.2213287286,((ABC77211.1__flag__Syntrophus_aciditrophicus_SB__Thrmdslf_alphafold.cif:0.4944716237,(ALA58618.1__FliM__Nitrospira_moscoviensis__Nitro_alphafold.cif:0.4481024508,(BAM06245.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro_alphafold.cif:0.1218739391,BAM07744.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro_alphafold.cif:0.0815051485)100:0.3538832938)67:0.0947203058)73:0.0757044638,(ACI21123.1__FliM__Thermodesulfovibrio_yellowstonii_DSM_11347__Nitro_alphafold.cif:0.2514453063,BCB96463.1__FliM__Dissulfurispira_thermophila__Nitro_alphafold.cif:0.1721004909)100:0.3065416681)45:0.0541822344)34:0.0805949325,AHZ83698.1__FliM__Bdellovibrio_bacteriovorus__Bdello_Bdello_alphafold.cif:0.5140834843)54:0.0773818810,(ADC89288.1__FliM__Thermocrinis_albus_DSM_14484__Aquif_alphafold.cif:0.3195425291,AHE96783.1__THERU_03390__Thermocrinis_ruber__Aquif_alphafold.cif:0.3741124639)100:0.7124366454)45:0.0740895132,((AAR33753.1__FliM__Geobacter_sulfurreducens_PCA__Thrmdslf_alphafold.cif:0.5554302769,CAG37397.1__FliM__Desulfotalea_psychrophila_LSv54__Thrmdslf_alphafold.cif:0.9960592413)94:0.2295858909,((((ABA04386.1__FliM__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA_alphafold.cif:0.3751580741,(ACL95605.1__FliM__Caulobacter_vibrioides_NA1000__Ps_ALPHA_alphafold.cif:0.1522196130,ADL02153.1__FliM__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA_alphafold.cif:0.1477448719)95:0.0810182332)75:0.0615860562,((AEO49375.1__FliM__Rhodospirillum_rubrum_F11__Ps_ALPHA_alphafold.cif:0.1292118252,AIK96921.1__FliM__Odyssella_acanthamoebae__Ps_ALPHA_alphafold.cif:0.5237110676)50:0.0595818700,CDL00928.1__FliM__Magnetospirillum_gryphiswaldense_MSR-1_v2__Ps_ALPHA_alphafold.cif:0.1340846580)66:0.0990263432)99:0.5237782190,AIQ89864.1__FliM__Methylobacterium_oryzae_CBMB20__Ps_ALPHA_alphafold.cif:1.1034312324)90:0.2849314020,AEI89033.1__FliM__Midichloria_mitochondrii_IricVA__Ps_ALPHA_alphafold.cif:1.2094200830)93:0.2635178833)65:0.1343749524)61:0.1104583128,ACL65925.1__FliM__Anaeromyxobacter_dehalogenans_2CP-1__Myxo_alphafold.cif:1.1190181688)37:0.0791848251,((ATX78569.1__FliM__Mariprofundus_aestuarium__Ps_Mariprof_alphafold.cif:0.0962407244,ATX82904.1__FliM__Mariprofundus_ferrinatatus__Ps_Mariprof_alphafold.cif:0.0854508950)100:1.1595902600,QNQ09313.1__FliM__Sphingomonas_alpina__Ps_ALPHA_alphafold.cif:1.4235728752)39:0.1811278812)66:0.1048667213,(((ACB73702.1__FliM__Opitutus_terrae_PB90-1__Verruc_Opit_alphafold.cif:0.1053617821,ATC63665.1__FliM__Nibricoccus_aquaticus__Verruc_Opit_alphafold.cif:0.2903512054)100:1.0009433850,((ACO33304.1__FliM__Acidobacterium_capsulatum_ATCC_51196__Acido_alphafold.cif:0.5995502930,AFL88136.1__flag__Terriglobus_roseus_DSM_18391__Acido_alphafold.cif:0.8942485677)100:0.5477079642,(((AMW03983.1__GEMMAAP_02320__Gemmatimonas_phototrophica__Gemmat_alphafold.cif:0.1127219362,QJR36458.1__HKW67_13565__Gemmatimonas_groenlandica__Gemmat_alphafold.cif:0.0932593351)56:0.0605423044,BAH37363.1__FliM__Gemmatimonas_aurantiaca_T-27__Gemmat_alphafold.cif:0.0410095187)100:1.0469639280,BAS28789.1__FliM__Limnochorda_pilosa__Bacil_Limno_alphafold.cif:0.8150757557)53:0.0897905436)34:0.0603635922)35:0.0709773185,(((((((ACL22151.1__FliM__Desulfitobacterium_hafniense_DCB-2__Bacil_Clost_alphafold.cif:0.4401249627,(AJH79608.1__FliM__Heyndrickxia_coagulans_DSM_1___ATCC_7050__Bacil_Bacill_alphafold.cif:0.2145535110,CAB13504.1__flag__Bacillus_subtilis_subsp._subtilis_str._168__Bacil_Bacill_alphafold.cif:0.2722577494)100:0.2649423953)59:0.0708402394,ALU37387.1__FliM__Clostridium_autoethanogenum_DSM_10061__Bacil_Clost_alphafold.cif:0.6037343884)41:0.0488181489,(ADL43209.1__FliM__Caldicellulosiruptor_obsidiansis_OB47__Bacil_alphafold.cif:0.3605529575,QAT61617.1__FliM__Acidilutibacter_cellobiosedens__Bacil_Tissi_alphafold.cif:0.4103421299)87:0.1051627582)61:0.0723057803,(APC07924.1__FliM__Neomoorella_thermoacetica__Bacil_Clost_alphafold.cif:0.4388240156,BAD41992.1__flag__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost_alphafold.cif:0.6887128100)48:0.0710706448)63:0.0652437793,(((AEM21092.1__FliM__Brachyspira_intermedia_PWS_A__Spiro_Spiro_alphafold.cif:0.0254613090,CCG55944.1__FliM__Brachyspira_pilosicoli_WesB__Spiro_Spiro_alphafold.cif:0.0377844956)100:0.1800082220,(AWG41583.1__FliM__Treponema_pallidum_subsp._pertenue__Spiro_Spiro_alphafold.cif:0.0273792096,UOY13872.1__FliM__Treponema_pallidum_subsp._pallidum__Spiro_Spiro_alphafold.cif:0.0392785770)100:0.2306608555)78:0.0742885695,EKT87028.1__FliM__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto_alphafold.cif:0.2296871182)100:0.2271450508)97:0.1111598634,(ARU41582.1__FliM__Armatimonadetes_bacterium_Uphvl-Ar1__Armati_alphafold.cif:0.4059888492,CCW34442.1__FliM__Chthonomonas_calidirosea_T49__Armati_alphafold.cif:0.3537103616)100:0.2818913960)96:0.0792746204,(((((ADB18431.1__FliM__Pirellula_staleyi_DSM_6068__Plancto_alphafold.cif:0.0978566977,(QDU30999.1__FliM__Anatilimnocola_aggregata__Plancto_alphafold.cif:0.1298634092,QDU99156.1__FliM__Lignipirellula_cremea__Plancto_alphafold.cif:0.1731004689)51:0.0324819902)86:0.0895342169,CAD75314.1__FliM__Rhodopirellula_baltica_SH_1__Plancto_alphafold.cif:0.5053529530)87:0.1064135667,ADY60121.1__FliM__Rubinisphaera_brasiliensis_DSM_5305__Plancto_alphafold.cif:0.4475982605)100:0.3306923013,SCA58684.1__FliM__Chlamydiales_bacterium_SCGC_AB-751-O23__Chlamy_Chlamy_alphafold.cif:0.8579168695)59:0.0369082775,((((ADD69600.1__FliM__Denitrovibrio_acetiphilus_DSM_12809__Deferri_alphafold.cif:0.1384895701,QAR34346.1__FliM__Geovibrio_thiophilus__Deferri_alphafold.cif:0.1221988553)66:0.0540865759,USF24448.1__FliM__Mucispirillum_schaedleri_ASF457__Deferri_alphafold.cif:0.1813439741)100:0.2331465994,(QOY89031.1__FliM__Paludibaculum_fermentans__Acido_alphafold.cif:0.7160522068,QTD52424.1__FliM__Sulfidibacter_corallicola__Acido_alphafold.cif:0.3668735351)97:0.1482768866)56:0.0825242113,(ADG94530.1__FliM__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON_alphafold.cif:0.7226532060,(ADN08766.1__FliM__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON_alphafold.cif:0.1922004094,(ALF47231.1__flag__Campylobacter_concisus__Campylo_EPSILON_alphafold.cif:0.1201177065,AOO64179.1__FliM__Sulfurospirillum_halorespirans_DSM_13726__Campylo_EPSILON_alphafold.cif:0.0943132243)97:0.1506084360)64:0.1379569566)100:0.3098812214)98:0.1600838778)68:0.0529100447)86:0.1203683957)57:0.0862153258)79:0.2679347691,(((AJJ55156.1__SpoA__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif:1.1352588298,ATU65936.1__CPZ87_15930__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:0.9472919947)100:0.7586517174,BAC62883.1__flag__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA_alphafold.cif:1.0793740333)99:0.6878501475,(ATU64007.1__CPZ87_05210__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:2.9068800833,BAS27510.1__LIP_1664__Limnochorda_pilosa__Bacil_Limno_alphafold.cif:1.2040113601)55:0.0768161342)87:0.3400994421)57:0.1012976264);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -145090.175231
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-----------AAC07248.1__HYP__Aquifex_aeolicus_VF5__Aquif_alphafold.cif
+|
+|                                               +--------AAC07462.1__FliN__Aquifex_aeolicus_VF5__Aquif_alphafold.cif
+|                                            +--| (45)
+|                                            |  |           +---ABA03863.1__SpoA__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA_alphafold.cif
+|                                            |  |        +--| (46)
+|                                            |  |        |  |  +--ACL94418.1__FliN__Caulobacter_vibrioides_NA1000__Ps_ALPHA_alphafold.cif
+|                                            |  |        |  +--| (43)
+|                                            |  |        |     +--ADL02117.1__FliN__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA_alphafold.cif
+|                                            |  |     +--| (43)
+|                                            |  |     |  +--CDL00843.1__FliN__Magnetospirillum_gryphiswaldense_MSR-1_v2__Ps_ALPHA_alphafold.cif
+|                                            |  |  +--| (73)
+|                                            |  |  |  +--AEO47026.1__flag__Rhodospirillum_rubrum_F11__Ps_ALPHA_alphafold.cif
+|                                            |  +--| (98)
+|                                            |     +---AIK96525.1__FliN__Odyssella_acanthamoebae__Ps_ALPHA_alphafold.cif
+|                                         +--| (65)
+|                                         |  |             +------ABA04991.1__SpoA__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA_alphafold.cif
+|                                         |  |     +-------| (100)
+|                                         |  |     |       |          +--ACL95722.1__FssF__Caulobacter_vibrioides_NA1000__Ps_ALPHA_alphafold.cif
+|                                         |  |     |       |  +-------| (100)
+|                                         |  |     |       |  |       +--ADL01705.1__SpoA__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA_alphafold.cif
+|                                         |  |     |       +--| (70)
+|                                         |  |     |          +--AIQ92109.1__SpoA__Methylobacterium_oryzae_CBMB20__Ps_ALPHA_alphafold.cif
+|                                         |  |  +--| (81)
+|                                         |  |  |  +---AEO49710.1__SpoA__Rhodospirillum_rubrum_F11__Ps_ALPHA_alphafold.cif
+|                                         |  +--| (65)
+|                                         |     +----AEI88718.1__FliN__Midichloria_mitochondrii_IricVA__Ps_ALPHA_alphafold.cif
+|                                      +--| (72)
+|                                      |  |   +---ABQ62634.1__FliN__Brucella_ovis_ATCC_25840__Ps_ALPHA_alphafold.cif
+|                                      |  +---| (100)
+|                                      |      +-----AIQ89866.1__FliN__Methylobacterium_oryzae_CBMB20__Ps_ALPHA_alphafold.cif
+|                                   +--| (20)
+|                                   |  |         +-----AAM67644.1__FliN__Buchnera_aphidicola_str._Sg__Ps_GAMMA_alphafold.cif
+|                                   |  |      +--| (81)
+|                                   |  |      |  +-----BAB12801.1__FliN__Buchnera_aphidicola_str._APS__Ps_GAMMA_alphafold.cif
+|                                   |  |   +--| (72)
+|                                   |  |   |  +---------QTD52433.1__FliN__Sulfidibacter_corallicola__Acido_alphafold.cif
+|                                   |  +---| (63)
+|                                   |      +--------------EKT87018.1__flag__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto_alphafold.cif
+|                                +--| (33)
+|                                |  |           +-------ACO33687.1__FliN__Acidobacterium_capsulatum_ATCC_51196__Acido_alphafold.cif
+|                                |  |        +--| (87)
+|                                |  |        |  +--AFL88137.1__T3SS__Terriglobus_roseus_DSM_18391__Acido_alphafold.cif
+|                                |  |     +--| (66)
+|                                |  |     |  +-------QOY88857.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif
+|                                |  |  +--| (74)
+|                                |  |  |  +----------ATU64008.1__FliN__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+|                                |  +--| (64)
+|                                |     |        +--AMW03982.1__GEMMAAP_02315__Gemmatimonas_phototrophica__Gemmat_alphafold.cif
+|                                |     |     +--| (76)
+|                                |     |     |  +--QJR36459.1__FliN__Gemmatimonas_groenlandica__Gemmat_alphafold.cif
+|                                |     +-----| (100)
+|                                |           +--BAH37362.1__FliN__Gemmatimonas_aurantiaca_T-27__Gemmat_alphafold.cif
+|                             +--| (81)
+|                             |  |             +--ACB73701.1__FliN__Opitutus_terrae_PB90-1__Verruc_Opit_alphafold.cif
+|                             |  |        +----| (100)
+|                             |  |        |    +--ATC63664.1__FliN__Nibricoccus_aquaticus__Verruc_Opit_alphafold.cif
+|                             |  |     +--| (72)
+|                             |  |     |  +-------SCA58685.1__FliN__Chlamydiales_bacterium_SCGC_AB-751-O23__Chlamy_Chlamy_alphafold.cif
+|                             |  |  +--| (36)
+|                             |  |  |  +-----APC07904.1__FliN__Neomoorella_thermoacetica__Bacil_Clost_alphafold.cif
+|                             |  +--| (40)
+|                             |     |            +--ADB19000.1__FliN__Pirellula_staleyi_DSM_6068__Plancto_alphafold.cif
+|                             |     |         +--| (85)
+|                             |     |         |  +--QDU29152.1__FliN__Anatilimnocola_aggregata__Plancto_alphafold.cif
+|                             |     |      +--| (68)
+|                             |     |      |  +--QDU97596.1__FliN__Lignipirellula_cremea__Plancto_alphafold.cif
+|                             |     |  +---| (99)
+|                             |     |  |   |  +-------ADY60071.1__FliN__Rubinisphaera_brasiliensis_DSM_5305__Plancto_alphafold.cif
+|                             |     |  |   +--| (62)
+|                             |     |  |      +----CAD76172.1__flag__Rhodopirellula_baltica_SH_1__Plancto_alphafold.cif
+|                             |     +--| (29)
+|                             |        |  +----------BAD40998.1__HYP__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost_alphafold.cif
+|                             |        +--| (75)
+|                             |           +---BAD41976.1__flag__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost_alphafold.cif
+|                          +--| (37)
+|                          |  |                 +--AAO68578.1__FliN__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif
+|                          |  |              +--| (88)
+|                          |  |              |  +--QXB11711.1__FliN__Klebsiella_aerogenes__Ps_Entero_alphafold.cif
+|                          |  |           +--| (100)
+|                          |  |           |  |  +--AJJ31652.1__FliN__Yersinia_pestis__Ps_GAMMA_alphafold.cif
+|                          |  |           |  +--| (92)
+|                          |  |           |     +--AJJ55193.1__FliN__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif
+|                          |  |        +--| (76)
+|                          |  |        |  |  +--APW41632.1__FliN__Rhodoferax_saidenbachensis__Ps_BETA_alphafold.cif
+|                          |  |        |  +--| (99)
+|                          |  |        |     |  +--ATU66736.1__FliN__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+|                          |  |        |     +--| (81)
+|                          |  |        |        +--UBQ04390.1__FliN__Tepidimonas_taiwanensis__Ps_BETA_alphafold.cif
+|                          |  |     +--| (83)
+|                          |  |     |  +---QKS28383.1__FliN__Accumulibacter_similis__Ps_BETA_alphafold.cif
+|                          |  |  +--| (57)
+|                          |  |  |  |           +---ABC77212.1__flag__Syntrophus_aciditrophicus_SB__Thrmdslf_alphafold.cif
+|                          |  |  |  |        +--| (89)
+|                          |  |  |  |        |  +---AHZ83697.1__FliN__Bdellovibrio_bacteriovorus__Bdello_Bdello_alphafold.cif
+|                          |  |  |  |     +--| (49)
+|                          |  |  |  |     |  |     +---ACI21617.1__FliN__Thermodesulfovibrio_yellowstonii_DSM_11347__Nitro_alphafold.cif
+|                          |  |  |  |     |  |  +--| (100)
+|                          |  |  |  |     |  |  |  +--BCB96462.1__JZK55_13840__Dissulfurispira_thermophila__Nitro_alphafold.cif
+|                          |  |  |  |     |  +--| (81)
+|                          |  |  |  |     |     +------CAG37398.1__FliN__Desulfotalea_psychrophila_LSv54__Thrmdslf_alphafold.cif
+|                          |  |  |  |  +--| (72)
+|                          |  |  |  |  |  |  +--ALA58617.1__FliN__Nitrospira_moscoviensis__Nitro_alphafold.cif
+|                          |  |  |  |  |  +--| (56)
+|                          |  |  |  |  |     +---BAM06002.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro_alphafold.cif
+|                          |  |  |  +--| (42)
+|                          |  |  |     |        +--ABD81434.1__FliN__Saccharophagus_degradans_2-40__Ps_GAMMA_alphafold.cif
+|                          |  |  |     |     +--| (100)
+|                          |  |  |     |     |  +--MBU2985834.1__FliN__Saccharophagus_degradans__UNK_alphafold.cif
+|                          |  |  |     |  +--| (100)
+|                          |  |  |     |  |  +--QEI19396.1__FliN__Cellvibrio_japonicus__Ps_GAMMA_alphafold.cif
+|                          |  |  |     +--| (80)
+|                          |  |  |        |     +-----------ATU65935.1__FliN__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+|                          |  |  |        |  +--| (75)
+|                          |  |  |        |  |  +----QNQ09312.1__FliN__Sphingomonas_alpina__Ps_ALPHA_alphafold.cif
+|                          |  |  |        +--| (86)
+|                          |  |  |           +-----WP_002720209.1__FliN__Cereibacter__Ps_ALPHA_alphafold.cif
+|                          |  +--| (31)
+|                          |     |      +--ATX78570.1__FliN_FliY__Mariprofundus_aestuarium__Ps_Mariprof_alphafold.cif
+|                          |     +------| (100)
+|                          |            +--ATX82905.1__FliN_FliY__Mariprofundus_ferrinatatus__Ps_Mariprof_alphafold.cif
+|                       +--| (55)
+|                       |  |     +--ADC89140.1__FliN__Thermocrinis_albus_DSM_14484__Aquif_alphafold.cif
+|                       |  +-----| (97)
+|                       |        +---AHE95310.1__FliN__Thermocrinis_ruber__Aquif_alphafold.cif
+|                    +--| (61)
+|                    |  |  +--ACL65926.1__FliN__Anaeromyxobacter_dehalogenans_2CP-1__Myxo_alphafold.cif
+|                    |  +--| (40)
+|                    |     +----------------BAS27511.1__LIP_1665__Limnochorda_pilosa__Bacil_Limno_alphafold.cif
+|                 +--| (41)
+|                 |  +------------------QOY87595.1__FliN__Paludibaculum_fermentans__Acido_alphafold.cif
+|              +--| (54)
+|              |  |                       +---ABY94898.1__CheC__Thermoanaerobacter_pseudethanolicus_ATCC_33223__Bacil_Clost_alphafold.cif
+|              |  |                    +--| (52)
+|              |  |                    |  +--ADL43208.1__CheC__Caldicellulosiruptor_obsidiansis_OB47__Bacil_alphafold.cif
+|              |  |                 +--| (85)
+|              |  |                 |  +------QAT61618.1__FliY__Acidilutibacter_cellobiosedens__Bacil_Tissi_alphafold.cif
+|              |  |              +--| (72)
+|              |  |              |  |     +----ACL22150.1__CheC__Desulfitobacterium_hafniense_DCB-2__Bacil_Clost_alphafold.cif
+|              |  |              |  |  +--| (99)
+|              |  |              |  |  |  +---APC07925.1__FliN__Neomoorella_thermoacetica__Bacil_Clost_alphafold.cif
+|              |  |              |  +--| (46)
+|              |  |              |     |  +---AJH79819.1__FliN__Heyndrickxia_coagulans_DSM_1___ATCC_7050__Bacil_Bacill_alphafold.cif
+|              |  |              |     +--| (99)
+|              |  |              |        +--CAB13505.1__flag__Bacillus_subtilis_subsp._subtilis_str._168__Bacil_Bacill_alphafold.cif
+|              |  |           +--| (83)
+|              |  |           |  +--------BAS28788.1__FliN__Limnochorda_pilosa__Bacil_Limno_alphafold.cif
+|              |  |        +--| (40)
+|              |  |        |  |        +---AEM21093.1__flag__Brachyspira_intermedia_PWS_A__Spiro_Spiro_alphafold.cif
+|              |  |        |  |     +--| (90)
+|              |  |        |  |     |  +---AEM21094.1__flag__Brachyspira_intermedia_PWS_A__Spiro_Spiro_alphafold.cif
+|              |  |        |  |  +--| (63)
+|              |  |        |  |  |  +------EKT88256.1__flag__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto_alphafold.cif
+|              |  |        |  +--| (92)
+|              |  |        |     |        +--AWG41582.1__FliY__Treponema_pallidum_subsp._pertenue__Spiro_Spiro_alphafold.cif
+|              |  |        |     +--------| (100)
+|              |  |        |              +--UOY13871.1__FliN__Treponema_pallidum_subsp._pallidum__Spiro_Spiro_alphafold.cif
+|              |  |     +--| (41)
+|              |  |     |  |              +--ADD67093.1__SpoA__Denitrovibrio_acetiphilus_DSM_12809__Deferri_alphafold.cif
+|              |  |     |  |           +--| (100)
+|              |  |     |  |           |  +--QAR32388.1__FliM_FliN__Geovibrio_thiophilus__Deferri_alphafold.cif
+|              |  |     |  |  +--------| (100)
+|              |  |     |  |  |        +--USF23673.1__FliN__Mucispirillum_schaedleri_ASF457__Deferri_alphafold.cif
+|              |  |     |  +--| (90)
+|              |  |     |     |  +---------ADG94148.1__SpoA__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON_alphafold.cif
+|              |  |     |     +--| (78)
+|              |  |     |        |    +------ADN09109.1__FliN__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON_alphafold.cif
+|              |  |     |        +----| (100)
+|              |  |     |             +--ALF48181.1__flag__Campylobacter_concisus__Campylo_EPSILON_alphafold.cif
+|              |  |  +--| (40)
+|              |  |  |  |              +----ADD69601.1__FliN__Denitrovibrio_acetiphilus_DSM_12809__Deferri_alphafold.cif
+|              |  |  |  |           +--| (100)
+|              |  |  |  |           |  +---QAR34345.1__FliN__Geovibrio_thiophilus__Deferri_alphafold.cif
+|              |  |  |  |     +-----| (100)
+|              |  |  |  |     |     +-------USF24449.1__N508_001535__Mucispirillum_schaedleri_ASF457__Deferri_alphafold.cif
+|              |  |  |  |  +--| (67)
+|              |  |  |  |  |  |    +----------ADG94141.1__SpoA__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON_alphafold.cif
+|              |  |  |  |  |  +----| (100)
+|              |  |  |  |  |       |      +---ADN08767.1__FliN__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON_alphafold.cif
+|              |  |  |  |  |       |   +--| (73)
+|              |  |  |  |  |       |   |  |  +--ALF47232.1__flag__Campylobacter_concisus__Campylo_EPSILON_alphafold.cif
+|              |  |  |  |  |       |   |  +--| (100)
+|              |  |  |  |  |       |   |     +----CAL34233.1__flag__Campylobacter_jejuni_subsp._jejuni_NCTC_11168___ATCC_700819__Campylo_EPSILON_alphafold.cif
+|              |  |  |  |  |       +---| (100)
+|              |  |  |  |  |           +---AOO64180.1__FliY__Sulfurospirillum_halorespirans_DSM_13726__Campylo_EPSILON_alphafold.cif
+|              |  |  |  +--| (91)
+|              |  |  |     +--------QTD52423.1__FliN__Sulfidibacter_corallicola__Acido_alphafold.cif
+|              |  +--| (50)
+|              |     |  +---------ARU41581.1__FliN__Armatimonadetes_bacterium_Uphvl-Ar1__Armati_alphafold.cif
+|              |     +--| (66)
+|              |        +------CCW34441.1__FliN__Chthonomonas_calidirosea_T49__Armati_alphafold.cif
+|           +--| (39)
+|           |  |                    +-----ADB16908.1__SpoA__Pirellula_staleyi_DSM_6068__Plancto_alphafold.cif
+|           |  |                 +--| (95)
+|           |  |                 |  +-------QDU26324.1__FliN__Anatilimnocola_aggregata__Plancto_alphafold.cif
+|           |  |              +--| (88)
+|           |  |              |  +------QDU93382.1__FliN__Lignipirellula_cremea__Plancto_alphafold.cif
+|           |  |           +--| (58)
+|           |  |           |  +------------ADY58475.1__SpoA__Rubinisphaera_brasiliensis_DSM_5305__Plancto_alphafold.cif
+|           |  +-----------| (100)
+|           |              +------CAD77538.1__flag__Rhodopirellula_baltica_SH_1__Plancto_alphafold.cif
+|        +--| (67)
+|        |  |                                 +--BAC62692.1__Spa33__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA_alphafold.cif
+|        |  |             +-------------------| (100)
+|        |  |             |                   +--QEO41090.1__FliM_FliN__Vibrio_cholerae__Ps_GAMMA_alphafold.cif
+|        |  |          +--| (57)
+|        |  |          |  +---------UPH48268.1__FliN__Listeria_innocua__Bacil_Bacill_alphafold.cif
+|        |  |     +----| (76)
+|        |  |     |    +---------------QOY88842.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif
+|        |  |  +--| (64)
+|        |  |  |  +--------------UPH50144.1__FliN__Listeria_innocua__Bacil_Bacill_alphafold.cif
+|        |  +--| (46)
+|        |     +--------QOY87588.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif
+|     +--| (60)
+|     |  |                                         +--AAC68267.1__Domain_YscQ__Chlamydia_trachomatis_D_UW-3_CX__Chlamy_Chlamy_alphafold.cif
+|     |  |                                     +---| (100)
+|     |  |                                     |   +--AVM87855.1__YscQ_HrcQ__Chlamydia_muridarum_str._Nigg__Chlamy_Chlamy_alphafold.cif
+|     |  |                      +--------------| (100)
+|     |  |                      |              +--AAP98660.1__flag__Chlamydia_pneumoniae_TW-183__Chlamy_Chlamy_alphafold.cif
+|     |  |     +----------------| (100)
+|     |  |     |                |    +-----------CCB85519.1__secr__Parachlamydia_acanthamoebae_UV-7__Chlamy_Chlamy_alphafold.cif
+|     |  |     |                +----| (68)
+|     |  |     |                     +---------SCA63247.1__SCG7086_AN_00020__Chlamydiales_bacterium_SCGC_AG-110-P3__Chlamy_Chlamy_alphafold.cif
+|     |  |  +--| (61)
+|     |  |  |  +----------------ACL64096.1__YscQ_HrcQ__Anaeromyxobacter_dehalogenans_2CP-1__Myxo_alphafold.cif
+|     |  +--| (72)
+|     |     |                                    +-----AAG05083.1__secr__Pseudomonas_aeruginosa_PAO1__Ps_GAMMA_alphafold.cif
+|     |     |                             +------| (100)
+|     |     |                             |      |      +--AJJ29758.1__secr__Yersinia_pestis__Ps_GAMMA_alphafold.cif
+|     |     |                             |      +------| (100)
+|     |     |                             |             +--AJJ53141.1__secr__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif
+|     |     |                         +---| (91)
+|     |     |                         |   +---------BAC59934.1__secr__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA_alphafold.cif
+|     |     |                +--------| (100)
+|     |     |                |        |         +-------------AAO68938.1__secr__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif
+|     |     |                |        +---------| (100)
+|     |     |                |                  +-------AJJ31565.1__YscQ_HrcQ__Yersinia_pestis__Ps_GAMMA_alphafold.cif
+|     |     |           +----| (90)
+|     |     |           |    +------------------------AAO70354.1__SpaO__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif
+|     |     |        +--| (50)
+|     |     |        |  +-------------------------ATU65464.1__YscQ_HrcQ__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+|     |     |     +--| (41)
+|     |     |     |  |     +------------------------------------AKF24641.1__YH65_04000__Sulfurovum_lithotrophicum__Campylo_EPSILON_alphafold.cif
+|     |     |     |  +-----| (40)
+|     |     |     |        +---------------------ALJ56897.1__SpaO__Xiphinematobacter_sp._Idaho_Grape__Verruc_Sparto_alphafold.cif
+|     |     |  +--| (87)
+|     |     |  |  |                  +--ABF92730.1__YscQ_HrcQ__Myxococcus_xanthus_DK_1622__Myxo_alphafold.cif
+|     |     |  |  |               +--| (100)
+|     |     |  |  |               |  +--UEO06731.1__SctQ__Myxococcus_xanthus_DZ2__Myxo_alphafold.cif
+|     |     |  |  |            +--| (52)
+|     |     |  |  |            |  +---ADO74087.1__YscQ_HrcQ__Allostigmatella_aurantiaca_DW4_3-1__Myxo_alphafold.cif
+|     |     |  |  |  +---------| (100)
+|     |     |  |  |  |         +--AFE06768.1__YscQ_HrcQ__Corallococcus_coralloides_DSM_2259__Myxo_alphafold.cif
+|     |     |  |  +--| (57)
+|     |     |  |     |          +---ADO70836.1__YscQ_HrcQ__Allostigmatella_aurantiaca_DW4_3-1__Myxo_alphafold.cif
+|     |     |  |     |   +------| (100)
+|     |     |  |     |   |      +--AFE08795.1__YscQ_HrcQ__Corallococcus_coralloides_DSM_2259__Myxo_alphafold.cif
+|     |     |  |     +---| (99)
+|     |     |  |         +--------------QUV79992.1__SctQ__Chloracidobacterium_thermophilum__Acido_alphafold.cif
+|     |     +--| (95)
+|     |        +----------------------AWV88153.1__YscQ_HrcQ__Bradymonas_sediminis__DELTA_alphafold.cif
+|  +--| (52)
+|  |  |         +-------ACO33596.1__flag__Acidobacterium_capsulatum_ATCC_51196__Acido_alphafold.cif
+|  |  +---------| (100)
+|  |            +------AFL88128.1__T3SS__Terriglobus_roseus_DSM_18391__Acido_alphafold.cif
++--| (36)
+|  +------------------QOY88864.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif
+|
+|                                       +--AAC75012.1__FliM__Escherichia_coli_str._K-12_substr._MG1655__Ps_Entero_alphafold.cif
+|                                    +--| (77)
+|                                    |  +--AAO68579.1__FliM__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif
+|                                +---| (100)
+|                                |   |     +--AJJ33197.1__FliM__Yersinia_pestis__Ps_GAMMA_alphafold.cif
+|                                |   |  +--| (100)
+|                                |   |  |  +--AJJ53289.1__FliM__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif
+|                                |   +--| (100)
+|                                |      +--QXB11712.1__FliM__Klebsiella_aerogenes__Ps_Entero_alphafold.cif
+|                             +--| (63)
+|                             |  |            +---------AAM67643.1__FliM__Buchnera_aphidicola_str._Sg__Ps_GAMMA_alphafold.cif
+|                             |  +------------| (99)
+|                             |               +----------BAB12800.1__FliM__Buchnera_aphidicola_str._APS__Ps_GAMMA_alphafold.cif
+|                          +--| (77)
+|                          |  |        +--APW41631.1__FliM__Rhodoferax_saidenbachensis__Ps_BETA_alphafold.cif
+|                          |  |     +--| (50)
+|                          |  |     |  +--ATU66737.1__FliM__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+|                          |  |  +--| (100)
+|                          |  |  |  +--UBQ04389.1__FliM__Tepidimonas_taiwanensis__Ps_BETA_alphafold.cif
+|                          |  +--| (66)
+|                          |     +--QKS28384.1__FliM__Accumulibacter_similis__Ps_BETA_alphafold.cif
+|                       +--| (82)
+|                       |  |     +--AAG04832.1__FliM__Pseudomonas_aeruginosa_PAO1__Ps_GAMMA_alphafold.cif
+|                       |  |  +--| (98)
+|                       |  |  |  |     +--ABD81435.1__FliM__Saccharophagus_degradans_2-40__Ps_GAMMA_alphafold.cif
+|                       |  |  |  |  +--| (100)
+|                       |  |  |  |  |  +--MBU2985835.1__FliM__Saccharophagus_degradans__UNK_alphafold.cif
+|                       |  |  |  +--| (99)
+|                       |  |  |     +--QEI19395.1__FliM__Cellvibrio_japonicus__Ps_GAMMA_alphafold.cif
+|                       |  +--| (100)
+|                       |     +----QEO40735.1__FliM__Vibrio_cholerae__Ps_GAMMA_alphafold.cif
+|                    +--| (34)
+|                    |  |     +-----ABC77211.1__flag__Syntrophus_aciditrophicus_SB__Thrmdslf_alphafold.cif
+|                    |  |  +--| (73)
+|                    |  |  |  |  +----ALA58618.1__FliM__Nitrospira_moscoviensis__Nitro_alphafold.cif
+|                    |  |  |  +--| (67)
+|                    |  |  |     |   +--BAM06245.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro_alphafold.cif
+|                    |  |  |     +---| (100)
+|                    |  |  |         +--BAM07744.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro_alphafold.cif
+|                    |  +--| (45)
+|                    |     |  +--ACI21123.1__FliM__Thermodesulfovibrio_yellowstonii_DSM_11347__Nitro_alphafold.cif
+|                    |     +--| (100)
+|                    |        +--BCB96463.1__FliM__Dissulfurispira_thermophila__Nitro_alphafold.cif
+|                 +--| (54)
+|                 |  +-----AHZ83698.1__FliM__Bdellovibrio_bacteriovorus__Bdello_Bdello_alphafold.cif
+|              +--| (45)
+|              |  |       +--ADC89288.1__FliM__Thermocrinis_albus_DSM_14484__Aquif_alphafold.cif
+|              |  +-------| (100)
+|              |          +---AHE96783.1__THERU_03390__Thermocrinis_ruber__Aquif_alphafold.cif
+|           +--| (61)
+|           |  |     +-----AAR33753.1__FliM__Geobacter_sulfurreducens_PCA__Thrmdslf_alphafold.cif
+|           |  |  +--| (94)
+|           |  |  |  +-----------CAG37397.1__FliM__Desulfotalea_psychrophila_LSv54__Thrmdslf_alphafold.cif
+|           |  +--| (65)
+|           |     |              +---ABA04386.1__FliM__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA_alphafold.cif
+|           |     |           +--| (75)
+|           |     |           |  |  +--ACL95605.1__FliM__Caulobacter_vibrioides_NA1000__Ps_ALPHA_alphafold.cif
+|           |     |           |  +--| (95)
+|           |     |           |     +--ADL02153.1__FliM__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA_alphafold.cif
+|           |     |     +-----| (99)
+|           |     |     |     |     +--AEO49375.1__FliM__Rhodospirillum_rubrum_F11__Ps_ALPHA_alphafold.cif
+|           |     |     |     |  +--| (50)
+|           |     |     |     |  |  +-----AIK96921.1__FliM__Odyssella_acanthamoebae__Ps_ALPHA_alphafold.cif
+|           |     |     |     +--| (66)
+|           |     |     |        +--CDL00928.1__FliM__Magnetospirillum_gryphiswaldense_MSR-1_v2__Ps_ALPHA_alphafold.cif
+|           |     |  +--| (90)
+|           |     |  |  +------------AIQ89864.1__FliM__Methylobacterium_oryzae_CBMB20__Ps_ALPHA_alphafold.cif
+|           |     +--| (93)
+|           |        +-------------AEI89033.1__FliM__Midichloria_mitochondrii_IricVA__Ps_ALPHA_alphafold.cif
+|        +--| (37)
+|        |  +------------ACL65925.1__FliM__Anaeromyxobacter_dehalogenans_2CP-1__Myxo_alphafold.cif
+|     +--| (66)
+|     |  |                +--ATX78569.1__FliM__Mariprofundus_aestuarium__Ps_Mariprof_alphafold.cif
+|     |  |  +-------------| (100)
+|     |  |  |             +--ATX82904.1__FliM__Mariprofundus_ferrinatatus__Ps_Mariprof_alphafold.cif
+|     |  +--| (39)
+|     |     +----------------QNQ09313.1__FliM__Sphingomonas_alpina__Ps_ALPHA_alphafold.cif
+|  +--| (79)
+|  |  |                 +--ACB73702.1__FliM__Opitutus_terrae_PB90-1__Verruc_Opit_alphafold.cif
+|  |  |     +-----------| (100)
+|  |  |     |           +--ATC63665.1__FliM__Nibricoccus_aquaticus__Verruc_Opit_alphafold.cif
+|  |  |  +--| (35)
+|  |  |  |  |        +------ACO33304.1__FliM__Acidobacterium_capsulatum_ATCC_51196__Acido_alphafold.cif
+|  |  |  |  |  +-----| (100)
+|  |  |  |  |  |     +----------AFL88136.1__flag__Terriglobus_roseus_DSM_18391__Acido_alphafold.cif
+|  |  |  |  +--| (34)
+|  |  |  |     |                 +--AMW03983.1__GEMMAAP_02320__Gemmatimonas_phototrophica__Gemmat_alphafold.cif
+|  |  |  |     |              +--| (56)
+|  |  |  |     |              |  +--QJR36458.1__HKW67_13565__Gemmatimonas_groenlandica__Gemmat_alphafold.cif
+|  |  |  |     |  +-----------| (100)
+|  |  |  |     |  |           +--BAH37363.1__FliM__Gemmatimonas_aurantiaca_T-27__Gemmat_alphafold.cif
+|  |  |  |     +--| (53)
+|  |  |  |        +---------BAS28789.1__FliM__Limnochorda_pilosa__Bacil_Limno_alphafold.cif
+|  |  +--| (57)
+|  |     |                    +----ACL22151.1__FliM__Desulfitobacterium_hafniense_DCB-2__Bacil_Clost_alphafold.cif
+|  |     |                 +--| (59)
+|  |     |                 |  |  +--AJH79608.1__FliM__Heyndrickxia_coagulans_DSM_1___ATCC_7050__Bacil_Bacill_alphafold.cif
+|  |     |                 |  +--| (100)
+|  |     |                 |     +--CAB13504.1__flag__Bacillus_subtilis_subsp._subtilis_str._168__Bacil_Bacill_alphafold.cif
+|  |     |              +--| (41)
+|  |     |              |  +------ALU37387.1__FliM__Clostridium_autoethanogenum_DSM_10061__Bacil_Clost_alphafold.cif
+|  |     |           +--| (61)
+|  |     |           |  |  +---ADL43209.1__FliM__Caldicellulosiruptor_obsidiansis_OB47__Bacil_alphafold.cif
+|  |     |           |  +--| (87)
+|  |     |           |     +----QAT61617.1__FliM__Acidilutibacter_cellobiosedens__Bacil_Tissi_alphafold.cif
+|  |     |        +--| (63)
+|  |     |        |  |  +----APC07924.1__FliM__Neomoorella_thermoacetica__Bacil_Clost_alphafold.cif
+|  |     |        |  +--| (48)
+|  |     |        |     +-------BAD41992.1__flag__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost_alphafold.cif
+|  |     |     +--| (97)
+|  |     |     |  |        +--AEM21092.1__FliM__Brachyspira_intermedia_PWS_A__Spiro_Spiro_alphafold.cif
+|  |     |     |  |     +--| (100)
+|  |     |     |  |     |  +--CCG55944.1__FliM__Brachyspira_pilosicoli_WesB__Spiro_Spiro_alphafold.cif
+|  |     |     |  |  +--| (78)
+|  |     |     |  |  |  |  +--AWG41583.1__FliM__Treponema_pallidum_subsp._pertenue__Spiro_Spiro_alphafold.cif
+|  |     |     |  |  |  +--| (100)
+|  |     |     |  |  |     +--UOY13872.1__FliM__Treponema_pallidum_subsp._pallidum__Spiro_Spiro_alphafold.cif
+|  |     |     |  +--| (100)
+|  |     |     |     +--EKT87028.1__FliM__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto_alphafold.cif
+|  |     |  +--| (96)
+|  |     |  |  |  +----ARU41582.1__FliM__Armatimonadetes_bacterium_Uphvl-Ar1__Armati_alphafold.cif
+|  |     |  |  +--| (100)
+|  |     |  |     +---CCW34442.1__FliM__Chthonomonas_calidirosea_T49__Armati_alphafold.cif
+|  |     +--| (86)
+|  |        |               +--ADB18431.1__FliM__Pirellula_staleyi_DSM_6068__Plancto_alphafold.cif
+|  |        |            +--| (86)
+|  |        |            |  |  +--QDU30999.1__FliM__Anatilimnocola_aggregata__Plancto_alphafold.cif
+|  |        |            |  +--| (51)
+|  |        |            |     +--QDU99156.1__FliM__Lignipirellula_cremea__Plancto_alphafold.cif
+|  |        |         +--| (87)
+|  |        |         |  +-----CAD75314.1__FliM__Rhodopirellula_baltica_SH_1__Plancto_alphafold.cif
+|  |        |     +---| (100)
+|  |        |     |   +----ADY60121.1__FliM__Rubinisphaera_brasiliensis_DSM_5305__Plancto_alphafold.cif
+|  |        |  +--| (59)
+|  |        |  |  +---------SCA58684.1__FliM__Chlamydiales_bacterium_SCGC_AB-751-O23__Chlamy_Chlamy_alphafold.cif
+|  |        +--| (68)
+|  |           |           +--ADD69600.1__FliM__Denitrovibrio_acetiphilus_DSM_12809__Deferri_alphafold.cif
+|  |           |        +--| (66)
+|  |           |        |  +--QAR34346.1__FliM__Geovibrio_thiophilus__Deferri_alphafold.cif
+|  |           |     +--| (100)
+|  |           |     |  +--USF24448.1__FliM__Mucispirillum_schaedleri_ASF457__Deferri_alphafold.cif
+|  |           |  +--| (56)
+|  |           |  |  |  +-------QOY89031.1__FliM__Paludibaculum_fermentans__Acido_alphafold.cif
+|  |           |  |  +--| (97)
+|  |           |  |     +---QTD52424.1__FliM__Sulfidibacter_corallicola__Acido_alphafold.cif
+|  |           +--| (98)
+|  |              |  +-------ADG94530.1__FliM__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON_alphafold.cif
+|  |              +--| (100)
+|  |                 |  +--ADN08766.1__FliM__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON_alphafold.cif
+|  |                 +--| (64)
+|  |                    |  +--ALF47231.1__flag__Campylobacter_concisus__Campylo_EPSILON_alphafold.cif
+|  |                    +--| (97)
+|  |                       +--AOO64179.1__FliM__Sulfurospirillum_halorespirans_DSM_13726__Campylo_EPSILON_alphafold.cif
++--| (57)
+   |                    +------------AJJ55156.1__SpoA__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif
+   |           +--------| (100)
+   |           |        +----------ATU65936.1__CPZ87_15930__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+   |   +-------| (99)
+   |   |       +------------BAC62883.1__flag__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA_alphafold.cif
+   +---| (87)
+       |  +----------------------------------ATU64007.1__CPZ87_05210__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif
+       +--| (55)
+          +-------------BAS27510.1__LIP_1664__Limnochorda_pilosa__Bacil_Limno_alphafold.cif
+
+
+Consensus tree in newick format: 
+
+(AAC07248.1__HYP__Aquifex_aeolicus_VF5__Aquif_alphafold.cif:1.0458534410,((((((((((((((((AAC07462.1__FliN__Aquifex_aeolicus_VF5__Aquif_alphafold.cif:0.7734670400,((((ABA03863.1__SpoA__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA_alphafold.cif:0.3836590764,(ACL94418.1__FliN__Caulobacter_vibrioides_NA1000__Ps_ALPHA_alphafold.cif:0.3211049358,ADL02117.1__FliN__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA_alphafold.cif:0.2045093487)43:0.0937436446)46:0.0673860048,CDL00843.1__FliN__Magnetospirillum_gryphiswaldense_MSR-1_v2__Ps_ALPHA_alphafold.cif:0.1580040821)43:0.0908061153,AEO47026.1__flag__Rhodospirillum_rubrum_F11__Ps_ALPHA_alphafold.cif:0.2284035208)73:0.0753851998,AIK96525.1__FliN__Odyssella_acanthamoebae__Ps_ALPHA_alphafold.cif:0.3676471529)98:0.1649140075)45:0.0616310076,(((ABA04991.1__SpoA__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA_alphafold.cif:0.6140059607,((ACL95722.1__FssF__Caulobacter_vibrioides_NA1000__Ps_ALPHA_alphafold.cif:0.2563188854,ADL01705.1__SpoA__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA_alphafold.cif:0.2380411207)100:0.6716374680,AIQ92109.1__SpoA__Methylobacterium_oryzae_CBMB20__Ps_ALPHA_alphafold.cif:0.2237018104)70:0.0810427496)100:0.6861518074,AEO49710.1__SpoA__Rhodospirillum_rubrum_F11__Ps_ALPHA_alphafold.cif:0.3587028541)81:0.1367008568,AEI88718.1__FliN__Midichloria_mitochondrii_IricVA__Ps_ALPHA_alphafold.cif:0.4632490113)65:0.0902620282)65:0.1106872045,(ABQ62634.1__FliN__Brucella_ovis_ATCC_25840__Ps_ALPHA_alphafold.cif:0.3333854856,AIQ89866.1__FliN__Methylobacterium_oryzae_CBMB20__Ps_ALPHA_alphafold.cif:0.4902118178)100:0.3577273462)72:0.1300463984,(((AAM67644.1__FliN__Buchnera_aphidicola_str._Sg__Ps_GAMMA_alphafold.cif:0.5563578801,BAB12801.1__FliN__Buchnera_aphidicola_str._APS__Ps_GAMMA_alphafold.cif:0.4963578582)81:0.2427536655,QTD52433.1__FliN__Sulfidibacter_corallicola__Acido_alphafold.cif:0.8228093372)72:0.1092906863,EKT87018.1__flag__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto_alphafold.cif:1.2911885712)63:0.3369510247)20:0.0077027812,((((ACO33687.1__FliN__Acidobacterium_capsulatum_ATCC_51196__Acido_alphafold.cif:0.6795200674,AFL88137.1__T3SS__Terriglobus_roseus_DSM_18391__Acido_alphafold.cif:0.2385754406)87:0.3028226525,QOY88857.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif:0.6808605834)66:0.1178155946,ATU64008.1__FliN__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:0.9370297941)74:0.2141573643,((AMW03982.1__GEMMAAP_02315__Gemmatimonas_phototrophica__Gemmat_alphafold.cif:0.2121959702,QJR36459.1__FliN__Gemmatimonas_groenlandica__Gemmat_alphafold.cif:0.1659471638)76:0.0703207592,BAH37362.1__FliN__Gemmatimonas_aurantiaca_T-27__Gemmat_alphafold.cif:0.0735882464)100:0.5610597034)64:0.1703899733)33:0.0780751262,((((ACB73701.1__FliN__Opitutus_terrae_PB90-1__Verruc_Opit_alphafold.cif:0.0770617365,ATC63664.1__FliN__Nibricoccus_aquaticus__Verruc_Opit_alphafold.cif:0.1209135915)100:0.4290123400,SCA58685.1__FliN__Chlamydiales_bacterium_SCGC_AB-751-O23__Chlamy_Chlamy_alphafold.cif:0.7231879703)72:0.2024951381,APC07904.1__FliN__Neomoorella_thermoacetica__Bacil_Clost_alphafold.cif:0.5117978757)36:0.1184157759,((((ADB19000.1__FliN__Pirellula_staleyi_DSM_6068__Plancto_alphafold.cif:0.1613776531,QDU29152.1__FliN__Anatilimnocola_aggregata__Plancto_alphafold.cif:0.1846170989)85:0.1138937483,QDU97596.1__FliN__Lignipirellula_cremea__Plancto_alphafold.cif:0.2775001786)68:0.1649828510,(ADY60071.1__FliN__Rubinisphaera_brasiliensis_DSM_5305__Plancto_alphafold.cif:0.7183185409,CAD76172.1__flag__Rhodopirellula_baltica_SH_1__Plancto_alphafold.cif:0.4080915006)62:0.1177187508)99:0.3465194884,(BAD40998.1__HYP__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost_alphafold.cif:0.8922008864,BAD41976.1__flag__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost_alphafold.cif:0.3666958571)75:0.1849301458)29:0.0791682190)40:0.1803051420)81:0.2160040379,((((((AAO68578.1__FliN__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif:0.2871013121,QXB11711.1__FliN__Klebsiella_aerogenes__Ps_Entero_alphafold.cif:0.0819420451)88:0.1028012207,(AJJ31652.1__FliN__Yersinia_pestis__Ps_GAMMA_alphafold.cif:0.0190803761,AJJ55193.1__FliN__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif:0.0183779204)92:0.0197393496)100:0.2074010319,(APW41632.1__FliN__Rhodoferax_saidenbachensis__Ps_BETA_alphafold.cif:0.2866761884,(ATU66736.1__FliN__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:0.2445344595,UBQ04390.1__FliN__Tepidimonas_taiwanensis__Ps_BETA_alphafold.cif:0.2365405934)81:0.0513923074)99:0.1493928550)76:0.0590766167,QKS28383.1__FliN__Accumulibacter_similis__Ps_BETA_alphafold.cif:0.3345477953)83:0.1147047371,((((ABC77212.1__flag__Syntrophus_aciditrophicus_SB__Thrmdslf_alphafold.cif:0.3269171001,AHZ83697.1__FliN__Bdellovibrio_bacteriovorus__Bdello_Bdello_alphafold.cif:0.3592157467)89:0.1348961916,((ACI21617.1__FliN__Thermodesulfovibrio_yellowstonii_DSM_11347__Nitro_alphafold.cif:0.3869615182,BCB96462.1__JZK55_13840__Dissulfurispira_thermophila__Nitro_alphafold.cif:0.1044630829)100:0.2979966932,CAG37398.1__FliN__Desulfotalea_psychrophila_LSv54__Thrmdslf_alphafold.cif:0.6098546855)81:0.1680273624)49:0.0176194061,(ALA58617.1__FliN__Nitrospira_moscoviensis__Nitro_alphafold.cif:0.2811644462,BAM06002.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro_alphafold.cif:0.3536562870)56:0.0712343089)72:0.0753462678,(((ABD81434.1__FliN__Saccharophagus_degradans_2-40__Ps_GAMMA_alphafold.cif:0.0000020498,MBU2985834.1__FliN__Saccharophagus_degradans__UNK_alphafold.cif:0.0000020498)100:0.1037390484,QEI19396.1__FliN__Cellvibrio_japonicus__Ps_GAMMA_alphafold.cif:0.1428149349)100:0.2573185899,((ATU65935.1__FliN__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:1.0006012025,QNQ09312.1__FliN__Sphingomonas_alpina__Ps_ALPHA_alphafold.cif:0.4433308121)75:0.1398992801,WP_002720209.1__FliN__Cereibacter__Ps_ALPHA_alphafold.cif:0.5320442333)86:0.1350640855)80:0.1045291024)42:0.0538055844)57:0.0632311699,(ATX78570.1__FliN_FliY__Mariprofundus_aestuarium__Ps_Mariprof_alphafold.cif:0.1164330709,ATX82905.1__FliN_FliY__Mariprofundus_ferrinatatus__Ps_Mariprof_alphafold.cif:0.0456462040)100:0.6376079085)31:0.0204678889)37:0.0335360164,(ADC89140.1__FliN__Thermocrinis_albus_DSM_14484__Aquif_alphafold.cif:0.2547153034,AHE95310.1__FliN__Thermocrinis_ruber__Aquif_alphafold.cif:0.3582522551)97:0.4922018720)55:0.2953623460,(ACL65926.1__FliN__Anaeromyxobacter_dehalogenans_2CP-1__Myxo_alphafold.cif:0.1427829786,BAS27511.1__LIP_1665__Limnochorda_pilosa__Bacil_Limno_alphafold.cif:1.3941618666)40:0.1817178723)61:0.3002321037,QOY87595.1__FliN__Paludibaculum_fermentans__Acido_alphafold.cif:1.5828809330)41:0.1711827325,((((((((ABY94898.1__CheC__Thermoanaerobacter_pseudethanolicus_ATCC_33223__Bacil_Clost_alphafold.cif:0.3659575693,ADL43208.1__CheC__Caldicellulosiruptor_obsidiansis_OB47__Bacil_alphafold.cif:0.3089041763)52:0.0921169046,QAT61618.1__FliY__Acidilutibacter_cellobiosedens__Bacil_Tissi_alphafold.cif:0.5918605088)85:0.1112414241,((ACL22150.1__CheC__Desulfitobacterium_hafniense_DCB-2__Bacil_Clost_alphafold.cif:0.4838977721,APC07925.1__FliN__Neomoorella_thermoacetica__Bacil_Clost_alphafold.cif:0.3885927815)99:0.1484065103,(AJH79819.1__FliN__Heyndrickxia_coagulans_DSM_1___ATCC_7050__Bacil_Bacill_alphafold.cif:0.3677491313,CAB13505.1__flag__Bacillus_subtilis_subsp._subtilis_str._168__Bacil_Bacill_alphafold.cif:0.2589244743)99:0.1770614129)46:0.0237629672)72:0.1014075399,BAS28788.1__FliN__Limnochorda_pilosa__Bacil_Limno_alphafold.cif:0.7959093362)83:0.1836159228,(((AEM21093.1__flag__Brachyspira_intermedia_PWS_A__Spiro_Spiro_alphafold.cif:0.3675671271,AEM21094.1__flag__Brachyspira_intermedia_PWS_A__Spiro_Spiro_alphafold.cif:0.3455696375)90:0.2752615030,EKT88256.1__flag__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto_alphafold.cif:0.6383000380)63:0.1325028997,(AWG41582.1__FliY__Treponema_pallidum_subsp._pertenue__Spiro_Spiro_alphafold.cif:0.0000020498,UOY13871.1__FliN__Treponema_pallidum_subsp._pallidum__Spiro_Spiro_alphafold.cif:0.0000020498)100:0.7663185060)92:0.1917193855)40:0.0000027986,(((ADD67093.1__SpoA__Denitrovibrio_acetiphilus_DSM_12809__Deferri_alphafold.cif:0.2013445300,QAR32388.1__FliM_FliN__Geovibrio_thiophilus__Deferri_alphafold.cif:0.0801936150)100:0.2484498208,USF23673.1__FliN__Mucispirillum_schaedleri_ASF457__Deferri_alphafold.cif:0.1398470734)100:0.7379934828,(ADG94148.1__SpoA__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON_alphafold.cif:0.8199139353,(ADN09109.1__FliN__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON_alphafold.cif:0.6067457975,ALF48181.1__flag__Campylobacter_concisus__Campylo_EPSILON_alphafold.cif:0.2154749819)100:0.4312932374)78:0.2325149038)90:0.2796203054)41:0.1476555961,((((ADD69601.1__FliN__Denitrovibrio_acetiphilus_DSM_12809__Deferri_alphafold.cif:0.4584297875,QAR34345.1__FliN__Geovibrio_thiophilus__Deferri_alphafold.cif:0.3574480510)100:0.2551007409,USF24449.1__N508_001535__Mucispirillum_schaedleri_ASF457__Deferri_alphafold.cif:0.6693884428)100:0.5556130188,(ADG94141.1__SpoA__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON_alphafold.cif:0.9705577206,((ADN08767.1__FliN__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON_alphafold.cif:0.3900549091,(ALF47232.1__flag__Campylobacter_concisus__Campylo_EPSILON_alphafold.cif:0.2626089062,CAL34233.1__flag__Campylobacter_jejuni_subsp._jejuni_NCTC_11168___ATCC_700819__Campylo_EPSILON_alphafold.cif:0.4083027942)100:0.2279890644)73:0.1367635114,AOO64180.1__FliY__Sulfurospirillum_halorespirans_DSM_13726__Campylo_EPSILON_alphafold.cif:0.3523786870)100:0.3802519340)100:0.4480071041)67:0.1919513057,QTD52423.1__FliN__Sulfidibacter_corallicola__Acido_alphafold.cif:0.7433956121)91:0.2195191723)40:0.1399287210,(ARU41581.1__FliN__Armatimonadetes_bacterium_Uphvl-Ar1__Armati_alphafold.cif:0.8768271047,CCW34441.1__FliN__Chthonomonas_calidirosea_T49__Armati_alphafold.cif:0.5970993178)66:0.3088154418)50:0.1033433748)54:0.1817142198,((((ADB16908.1__SpoA__Pirellula_staleyi_DSM_6068__Plancto_alphafold.cif:0.5460324783,QDU26324.1__FliN__Anatilimnocola_aggregata__Plancto_alphafold.cif:0.6584836224)95:0.1904884589,QDU93382.1__FliN__Lignipirellula_cremea__Plancto_alphafold.cif:0.6464488147)88:0.3166245861,ADY58475.1__SpoA__Rubinisphaera_brasiliensis_DSM_5305__Plancto_alphafold.cif:1.0629673120)58:0.1984595503,CAD77538.1__flag__Rhodopirellula_baltica_SH_1__Plancto_alphafold.cif:0.6176238410)100:1.0524480241)39:0.0915327302,(((((BAC62692.1__Spa33__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA_alphafold.cif:0.1084999878,QEO41090.1__FliM_FliN__Vibrio_cholerae__Ps_GAMMA_alphafold.cif:0.0340416642)100:1.6894066981,UPH48268.1__FliN__Listeria_innocua__Bacil_Bacill_alphafold.cif:0.8210702631)57:0.2898692834,QOY88842.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif:1.3079497934)76:0.4717033915,UPH50144.1__FliN__Listeria_innocua__Bacil_Bacill_alphafold.cif:1.2758564461)64:0.2472773546,QOY87588.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif:0.7776143959)46:0.1226908164)67:0.2802518543,(((((AAC68267.1__Domain_YscQ__Chlamydia_trachomatis_D_UW-3_CX__Chlamy_Chlamy_alphafold.cif:0.1193485577,AVM87855.1__YscQ_HrcQ__Chlamydia_muridarum_str._Nigg__Chlamy_Chlamy_alphafold.cif:0.0780541009)100:0.3777306407,AAP98660.1__flag__Chlamydia_pneumoniae_TW-183__Chlamy_Chlamy_alphafold.cif:0.2986423014)100:1.2260221607,(CCB85519.1__secr__Parachlamydia_acanthamoebae_UV-7__Chlamy_Chlamy_alphafold.cif:1.0366801276,SCA63247.1__SCG7086_AN_00020__Chlamydiales_bacterium_SCGC_AG-110-P3__Chlamy_Chlamy_alphafold.cif:0.8818992240)68:0.4063957131)100:1.4348550023,ACL64096.1__YscQ_HrcQ__Anaeromyxobacter_dehalogenans_2CP-1__Myxo_alphafold.cif:1.4293941160)61:0.0786703733,((((((((AAG05083.1__secr__Pseudomonas_aeruginosa_PAO1__Ps_GAMMA_alphafold.cif:0.4879483268,(AJJ29758.1__secr__Yersinia_pestis__Ps_GAMMA_alphafold.cif:0.0000020498,AJJ53141.1__secr__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif:0.0000020498)100:0.5737940914)100:0.5678720730,BAC59934.1__secr__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA_alphafold.cif:0.8769556603)91:0.3906543184,(AAO68938.1__secr__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif:1.2095148361,AJJ31565.1__YscQ_HrcQ__Yersinia_pestis__Ps_GAMMA_alphafold.cif:0.6736671107)100:0.8835727498)100:0.7842138273,AAO70354.1__SpaO__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif:2.0438683666)90:0.4135077572,ATU65464.1__YscQ_HrcQ__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:2.1822308501)50:0.1946267045,(AKF24641.1__YH65_04000__Sulfurovum_lithotrophicum__Campylo_EPSILON_alphafold.cif:3.0005850145,ALJ56897.1__SpaO__Xiphinematobacter_sp._Idaho_Grape__Verruc_Sparto_alphafold.cif:1.8613743173)40:0.5332105778)41:0.3091175427,((((ABF92730.1__YscQ_HrcQ__Myxococcus_xanthus_DK_1622__Myxo_alphafold.cif:0.0000020498,UEO06731.1__SctQ__Myxococcus_xanthus_DZ2__Myxo_alphafold.cif:0.0000020498)100:0.2306682677,ADO74087.1__YscQ_HrcQ__Allostigmatella_aurantiaca_DW4_3-1__Myxo_alphafold.cif:0.3396800957)52:0.0730755585,AFE06768.1__YscQ_HrcQ__Corallococcus_coralloides_DSM_2259__Myxo_alphafold.cif:0.2901488793)100:0.8901945351,((ADO70836.1__YscQ_HrcQ__Allostigmatella_aurantiaca_DW4_3-1__Myxo_alphafold.cif:0.3367011344,AFE08795.1__YscQ_HrcQ__Corallococcus_coralloides_DSM_2259__Myxo_alphafold.cif:0.3023436531)100:0.6315987635,QUV79992.1__SctQ__Chloracidobacterium_thermophilum__Acido_alphafold.cif:1.2349746284)99:0.3457084415)57:0.1769737572)87:0.3233989022,AWV88153.1__YscQ_HrcQ__Bradymonas_sediminis__DELTA_alphafold.cif:1.8740354220)95:0.2211872771)72:0.2134581210)60:0.1156621532,(ACO33596.1__flag__Acidobacterium_capsulatum_ATCC_51196__Acido_alphafold.cif:0.7138904403,AFL88128.1__T3SS__Terriglobus_roseus_DSM_18391__Acido_alphafold.cif:0.6433477494)100:0.8685196240)52:0.0919219618,QOY88864.1__FliM_FliN__Paludibaculum_fermentans__Acido_alphafold.cif:1.5556994695)36:0.0528332865,(((((((((((((AAC75012.1__FliM__Escherichia_coli_str._K-12_substr._MG1655__Ps_Entero_alphafold.cif:0.0342939219,AAO68579.1__FliM__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero_alphafold.cif:0.0309746272)77:0.0490664147,((AJJ33197.1__FliM__Yersinia_pestis__Ps_GAMMA_alphafold.cif:0.0190822733,AJJ53289.1__FliM__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif:0.0125108623)100:0.0890060591,QXB11712.1__FliM__Klebsiella_aerogenes__Ps_Entero_alphafold.cif:0.0668943055)100:0.0764317467)100:0.3242339809,(AAM67643.1__FliM__Buchnera_aphidicola_str._Sg__Ps_GAMMA_alphafold.cif:0.8463681602,BAB12800.1__FliM__Buchnera_aphidicola_str._APS__Ps_GAMMA_alphafold.cif:0.9495939223)99:1.1197299096)63:0.1498868583,(((APW41631.1__FliM__Rhodoferax_saidenbachensis__Ps_BETA_alphafold.cif:0.1757866251,ATU66737.1__FliM__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:0.1992479653)50:0.0455888873,UBQ04389.1__FliM__Tepidimonas_taiwanensis__Ps_BETA_alphafold.cif:0.1204558327)100:0.2864620741,QKS28384.1__FliM__Accumulibacter_similis__Ps_BETA_alphafold.cif:0.2282843440)66:0.0730257455)77:0.3234035915,((AAG04832.1__FliM__Pseudomonas_aeruginosa_PAO1__Ps_GAMMA_alphafold.cif:0.1357335735,((ABD81435.1__FliM__Saccharophagus_degradans_2-40__Ps_GAMMA_alphafold.cif:0.0000020498,MBU2985835.1__FliM__Saccharophagus_degradans__UNK_alphafold.cif:0.0000020498)100:0.0911062249,QEI19395.1__FliM__Cellvibrio_japonicus__Ps_GAMMA_alphafold.cif:0.0994874081)99:0.0976844124)98:0.1396869839,QEO40735.1__FliM__Vibrio_cholerae__Ps_GAMMA_alphafold.cif:0.4523064340)100:0.2183976969)82:0.2213410872,((ABC77211.1__flag__Syntrophus_aciditrophicus_SB__Thrmdslf_alphafold.cif:0.4946036503,(ALA58618.1__FliM__Nitrospira_moscoviensis__Nitro_alphafold.cif:0.4480147769,(BAM06245.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro_alphafold.cif:0.1218399242,BAM07744.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro_alphafold.cif:0.0816626325)100:0.3541713380)67:0.0948803498)73:0.0756517377,(ACI21123.1__FliM__Thermodesulfovibrio_yellowstonii_DSM_11347__Nitro_alphafold.cif:0.2515382277,BCB96463.1__FliM__Dissulfurispira_thermophila__Nitro_alphafold.cif:0.1720814998)100:0.3069340132)45:0.0541051324)34:0.0802986465,AHZ83698.1__FliM__Bdellovibrio_bacteriovorus__Bdello_Bdello_alphafold.cif:0.5147105326)54:0.0765571220,(ADC89288.1__FliM__Thermocrinis_albus_DSM_14484__Aquif_alphafold.cif:0.3200440956,AHE96783.1__THERU_03390__Thermocrinis_ruber__Aquif_alphafold.cif:0.3740378084)100:0.7139161974)45:0.0746365134,((AAR33753.1__FliM__Geobacter_sulfurreducens_PCA__Thrmdslf_alphafold.cif:0.5540264317,CAG37397.1__FliM__Desulfotalea_psychrophila_LSv54__Thrmdslf_alphafold.cif:0.9975529765)94:0.2302276337,((((ABA04386.1__FliM__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA_alphafold.cif:0.3752810268,(ACL95605.1__FliM__Caulobacter_vibrioides_NA1000__Ps_ALPHA_alphafold.cif:0.1522659438,ADL02153.1__FliM__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA_alphafold.cif:0.1478434789)95:0.0810799814)75:0.0616821557,((AEO49375.1__FliM__Rhodospirillum_rubrum_F11__Ps_ALPHA_alphafold.cif:0.1292590979,AIK96921.1__FliM__Odyssella_acanthamoebae__Ps_ALPHA_alphafold.cif:0.5237801001)50:0.0594991885,CDL00928.1__FliM__Magnetospirillum_gryphiswaldense_MSR-1_v2__Ps_ALPHA_alphafold.cif:0.1341652495)66:0.0990050720)99:0.5230751973,AIQ89864.1__FliM__Methylobacterium_oryzae_CBMB20__Ps_ALPHA_alphafold.cif:1.1040312578)90:0.2856377164,AEI89033.1__FliM__Midichloria_mitochondrii_IricVA__Ps_ALPHA_alphafold.cif:1.2090773896)93:0.2632116736)65:0.1342847171)61:0.1103575553,ACL65925.1__FliM__Anaeromyxobacter_dehalogenans_2CP-1__Myxo_alphafold.cif:1.1189034491)37:0.0781857598,((ATX78569.1__FliM__Mariprofundus_aestuarium__Ps_Mariprof_alphafold.cif:0.0963465451,ATX82904.1__FliM__Mariprofundus_ferrinatatus__Ps_Mariprof_alphafold.cif:0.0853869505)100:1.1579014648,QNQ09313.1__FliM__Sphingomonas_alpina__Ps_ALPHA_alphafold.cif:1.4247333327)39:0.1841152735)66:0.1050654680,(((ACB73702.1__FliM__Opitutus_terrae_PB90-1__Verruc_Opit_alphafold.cif:0.1052931144,ATC63665.1__FliM__Nibricoccus_aquaticus__Verruc_Opit_alphafold.cif:0.2906922621)100:1.0032264845,((ACO33304.1__FliM__Acidobacterium_capsulatum_ATCC_51196__Acido_alphafold.cif:0.6001762133,AFL88136.1__flag__Terriglobus_roseus_DSM_18391__Acido_alphafold.cif:0.8943092866)100:0.5476372546,(((AMW03983.1__GEMMAAP_02320__Gemmatimonas_phototrophica__Gemmat_alphafold.cif:0.1127693279,QJR36458.1__HKW67_13565__Gemmatimonas_groenlandica__Gemmat_alphafold.cif:0.0932751990)56:0.0607137669,BAH37363.1__FliM__Gemmatimonas_aurantiaca_T-27__Gemmat_alphafold.cif:0.0408830749)100:1.0477620223,BAS28789.1__FliM__Limnochorda_pilosa__Bacil_Limno_alphafold.cif:0.8147273526)53:0.0895093844)34:0.0612033214)35:0.0715413234,(((((((ACL22151.1__FliM__Desulfitobacterium_hafniense_DCB-2__Bacil_Clost_alphafold.cif:0.4402301166,(AJH79608.1__FliM__Heyndrickxia_coagulans_DSM_1___ATCC_7050__Bacil_Bacill_alphafold.cif:0.2144975545,CAB13504.1__flag__Bacillus_subtilis_subsp._subtilis_str._168__Bacil_Bacill_alphafold.cif:0.2723896233)100:0.2651040237)59:0.0709444679,ALU37387.1__FliM__Clostridium_autoethanogenum_DSM_10061__Bacil_Clost_alphafold.cif:0.6037078912)41:0.0488061717,(ADL43209.1__FliM__Caldicellulosiruptor_obsidiansis_OB47__Bacil_alphafold.cif:0.3606490813,QAT61617.1__FliM__Acidilutibacter_cellobiosedens__Bacil_Tissi_alphafold.cif:0.4101089720)87:0.1049039001)61:0.0722630367,(APC07924.1__FliM__Neomoorella_thermoacetica__Bacil_Clost_alphafold.cif:0.4391282874,BAD41992.1__flag__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost_alphafold.cif:0.6888665556)48:0.0711382549)63:0.0649973161,(((AEM21092.1__FliM__Brachyspira_intermedia_PWS_A__Spiro_Spiro_alphafold.cif:0.0254245020,CCG55944.1__FliM__Brachyspira_pilosicoli_WesB__Spiro_Spiro_alphafold.cif:0.0378416013)100:0.1800738854,(AWG41583.1__FliM__Treponema_pallidum_subsp._pertenue__Spiro_Spiro_alphafold.cif:0.0273868393,UOY13872.1__FliM__Treponema_pallidum_subsp._pallidum__Spiro_Spiro_alphafold.cif:0.0392735962)100:0.2306980634)78:0.0744373011,EKT87028.1__FliM__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto_alphafold.cif:0.2296016312)100:0.2272405587)97:0.1111336882,(ARU41582.1__FliM__Armatimonadetes_bacterium_Uphvl-Ar1__Armati_alphafold.cif:0.4063622953,CCW34442.1__FliM__Chthonomonas_calidirosea_T49__Armati_alphafold.cif:0.3538204893)100:0.2821813849)96:0.0799146042,(((((ADB18431.1__FliM__Pirellula_staleyi_DSM_6068__Plancto_alphafold.cif:0.0980660727,(QDU30999.1__FliM__Anatilimnocola_aggregata__Plancto_alphafold.cif:0.1298372531,QDU99156.1__FliM__Lignipirellula_cremea__Plancto_alphafold.cif:0.1730809355)51:0.0323144297)86:0.0896015086,CAD75314.1__FliM__Rhodopirellula_baltica_SH_1__Plancto_alphafold.cif:0.5053290164)87:0.1062785401,ADY60121.1__FliM__Rubinisphaera_brasiliensis_DSM_5305__Plancto_alphafold.cif:0.4478450013)100:0.3311568474,SCA58684.1__FliM__Chlamydiales_bacterium_SCGC_AB-751-O23__Chlamy_Chlamy_alphafold.cif:0.8577778614)59:0.0369931376,((((ADD69600.1__FliM__Denitrovibrio_acetiphilus_DSM_12809__Deferri_alphafold.cif:0.1385589622,QAR34346.1__FliM__Geovibrio_thiophilus__Deferri_alphafold.cif:0.1221542100)66:0.0540376670,USF24448.1__FliM__Mucispirillum_schaedleri_ASF457__Deferri_alphafold.cif:0.1814101466)100:0.2332529974,(QOY89031.1__FliM__Paludibaculum_fermentans__Acido_alphafold.cif:0.7164384137,QTD52424.1__FliM__Sulfidibacter_corallicola__Acido_alphafold.cif:0.3670954026)97:0.1483251840)56:0.0825413453,(ADG94530.1__FliM__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON_alphafold.cif:0.7226800918,(ADN08766.1__FliM__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON_alphafold.cif:0.1922801438,(ALF47231.1__flag__Campylobacter_concisus__Campylo_EPSILON_alphafold.cif:0.1201323715,AOO64179.1__FliM__Sulfurospirillum_halorespirans_DSM_13726__Campylo_EPSILON_alphafold.cif:0.0943354106)97:0.1505958019)64:0.1383092402)100:0.3097867784)98:0.1592172775)68:0.0529087136)86:0.1194241987)57:0.0853671498)79:0.2698078025,(((AJJ55156.1__SpoA__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA_alphafold.cif:1.1338576523,ATU65936.1__CPZ87_15930__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:0.9499550878)100:0.7610880669,BAC62883.1__flag__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA_alphafold.cif:1.0766914415)99:0.6882490309,(ATU64007.1__CPZ87_05210__Rhizobacter_gummiphilus__Ps_BETA_alphafold.cif:2.9034262691,BAS27510.1__LIP_1664__Limnochorda_pilosa__Bacil_Limno_alphafold.cif:1.2047907263)55:0.0775014925)87:0.3411748424)57:0.0995641710);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t partitions_v1.raxml.treefile -p partitions_v1.raxml.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s FliN_AA3Di_trim05.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s FliN_AA3Di_trim05.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec  5 05:02:06 2026
+Total CPU time used: 54363.04093 seconds (15h:6m:3s)
+Total wall-clock time used: 54603.24578 seconds (15h:10m:3s)
+

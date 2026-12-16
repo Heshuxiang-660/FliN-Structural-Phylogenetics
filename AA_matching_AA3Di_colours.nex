@@ -1,0 +1,322 @@
+#NEXUS
+begin taxa;
+	dimensions ntax=216;
+	taxlabels
+	'AAC07248.1__HYP__Aquifex_aeolicus_VF5__Aquif'[&!color=#333333,Hex_colour="#333333",Original_annotation="HYP",Protein_group="Other"]
+	'AAC07462.1__FliN__Aquifex_aeolicus_VF5__Aquif'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'AAC68267.1__Domain_YscQ__Chlamydia_trachomatis_D_UW-3_CX__Chlamy_Chlamy'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="Domain_YscQ",Protein_group="NF-T3SS"]
+	'AAC75012.1__FliM__Escherichia_coli_str._K-12_substr._MG1655__Ps_Entero'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AAG04832.1__FliM__Pseudomonas_aeruginosa_PAO1__Ps_GAMMA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AAG05083.1__secr__Pseudomonas_aeruginosa_PAO1__Ps_GAMMA'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="secr",Protein_group="NF-T3SS"]
+	'AAM67643.1__FliM__Buchnera_aphidicola_str._Sg__Ps_GAMMA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AAM67644.1__FliN__Buchnera_aphidicola_str._Sg__Ps_GAMMA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'AAO68578.1__FliN__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'AAO68579.1__FliM__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AAO68938.1__secr__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero'[&!color=#333333,Hex_colour="#333333",Original_annotation="secr",Protein_group="Other"]
+	'AAO70354.1__SpaO__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="SpaO",Protein_group="NF-T3SS"]
+	'AAP98660.1__flag__Chlamydia_pneumoniae_TW-183__Chlamy_Chlamy'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="flag",Protein_group="NF-T3SS"]
+	'AAR33753.1__FliM__Geobacter_sulfurreducens_PCA__Thrmdslf'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ABA03863.1__SpoA__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA'[&!color=#d6a000,Hex_colour="#D6A000",Original_annotation="SpoA",Protein_group="SpoA"]
+	'ABA04386.1__FliM__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ABA04991.1__SpoA__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA'[&!color=#d6a000,Hex_colour="#D6A000",Original_annotation="SpoA",Protein_group="SpoA"]
+	'ABC77211.1__flag__Syntrophus_aciditrophicus_SB__Thrmdslf'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'ABC77212.1__flag__Syntrophus_aciditrophicus_SB__Thrmdslf'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'ABD81434.1__FliN__Saccharophagus_degradans_2-40__Ps_GAMMA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ABD81435.1__FliM__Saccharophagus_degradans_2-40__Ps_GAMMA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ABF92730.1__YscQ_HrcQ__Myxococcus_xanthus_DK_1622__Myxo'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="YscQ_HrcQ",Protein_group="NF-T3SS"]
+	'ABQ62634.1__FliN__Brucella_ovis_ATCC_25840__Ps_ALPHA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ABY94898.1__CheC__Thermoanaerobacter_pseudethanolicus_ATCC_33223__Bacil_Clost'[&!color=#8000ff,Hex_colour="#8000FF",Original_annotation="CheC",Protein_group="CheC"]
+	'ACB73701.1__FliN__Opitutus_terrae_PB90-1__Verruc_Opit'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ACB73702.1__FliM__Opitutus_terrae_PB90-1__Verruc_Opit'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ACI21123.1__FliM__Thermodesulfovibrio_yellowstonii_DSM_11347__Nitro'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ACI21617.1__FliN__Thermodesulfovibrio_yellowstonii_DSM_11347__Nitro'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ACL22150.1__CheC__Desulfitobacterium_hafniense_DCB-2__Bacil_Clost'[&!color=#8000ff,Hex_colour="#8000FF",Original_annotation="CheC",Protein_group="CheC"]
+	'ACL22151.1__FliM__Desulfitobacterium_hafniense_DCB-2__Bacil_Clost'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ACL64096.1__YscQ_HrcQ__Anaeromyxobacter_dehalogenans_2CP-1__Myxo'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="YscQ_HrcQ",Protein_group="NF-T3SS"]
+	'ACL65925.1__FliM__Anaeromyxobacter_dehalogenans_2CP-1__Myxo'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ACL65926.1__FliN__Anaeromyxobacter_dehalogenans_2CP-1__Myxo'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ACL94418.1__FliN__Caulobacter_vibrioides_NA1000__Ps_ALPHA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ACL95605.1__FliM__Caulobacter_vibrioides_NA1000__Ps_ALPHA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ACL95722.1__FssF__Caulobacter_vibrioides_NA1000__Ps_ALPHA'[&!color=#333333,Hex_colour="#333333",Original_annotation="FssF",Protein_group="Other"]
+	'ACO33304.1__FliM__Acidobacterium_capsulatum_ATCC_51196__Acido'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ACO33596.1__flag__Acidobacterium_capsulatum_ATCC_51196__Acido'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'ACO33687.1__FliN__Acidobacterium_capsulatum_ATCC_51196__Acido'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ADB16908.1__SpoA__Pirellula_staleyi_DSM_6068__Plancto'[&!color=#d6a000,Hex_colour="#D6A000",Original_annotation="SpoA",Protein_group="SpoA"]
+	'ADB18431.1__FliM__Pirellula_staleyi_DSM_6068__Plancto'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ADB19000.1__FliN__Pirellula_staleyi_DSM_6068__Plancto'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ADC89140.1__FliN__Thermocrinis_albus_DSM_14484__Aquif'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ADC89288.1__FliM__Thermocrinis_albus_DSM_14484__Aquif'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ADD67093.1__SpoA__Denitrovibrio_acetiphilus_DSM_12809__Deferri'[&!color=#d6a000,Hex_colour="#D6A000",Original_annotation="SpoA",Protein_group="SpoA"]
+	'ADD69600.1__FliM__Denitrovibrio_acetiphilus_DSM_12809__Deferri'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ADD69601.1__FliN__Denitrovibrio_acetiphilus_DSM_12809__Deferri'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ADG94141.1__SpoA__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON'[&!color=#d6a000,Hex_colour="#D6A000",Original_annotation="SpoA",Protein_group="SpoA"]
+	'ADG94148.1__SpoA__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON'[&!color=#d6a000,Hex_colour="#D6A000",Original_annotation="SpoA",Protein_group="SpoA"]
+	'ADG94530.1__FliM__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ADL01705.1__SpoA__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA'[&!color=#d6a000,Hex_colour="#D6A000",Original_annotation="SpoA",Protein_group="SpoA"]
+	'ADL02117.1__FliN__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ADL02153.1__FliM__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ADL43208.1__CheC__Caldicellulosiruptor_obsidiansis_OB47__Bacil'[&!color=#8000ff,Hex_colour="#8000FF",Original_annotation="CheC",Protein_group="CheC"]
+	'ADL43209.1__FliM__Caldicellulosiruptor_obsidiansis_OB47__Bacil'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ADN08766.1__FliM__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ADN08767.1__FliN__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ADN09109.1__FliN__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ADO70836.1__YscQ_HrcQ__Allostigmatella_aurantiaca_DW4_3-1__Myxo'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="YscQ_HrcQ",Protein_group="NF-T3SS"]
+	'ADO74087.1__YscQ_HrcQ__Allostigmatella_aurantiaca_DW4_3-1__Myxo'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="YscQ_HrcQ",Protein_group="NF-T3SS"]
+	'ADY58475.1__SpoA__Rubinisphaera_brasiliensis_DSM_5305__Plancto'[&!color=#d6a000,Hex_colour="#D6A000",Original_annotation="SpoA",Protein_group="SpoA"]
+	'ADY60071.1__FliN__Rubinisphaera_brasiliensis_DSM_5305__Plancto'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ADY60121.1__FliM__Rubinisphaera_brasiliensis_DSM_5305__Plancto'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AEI88718.1__FliN__Midichloria_mitochondrii_IricVA__Ps_ALPHA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'AEI89033.1__FliM__Midichloria_mitochondrii_IricVA__Ps_ALPHA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AEM21092.1__FliM__Brachyspira_intermedia_PWS_A__Spiro_Spiro'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AEM21093.1__flag__Brachyspira_intermedia_PWS_A__Spiro_Spiro'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'AEM21094.1__flag__Brachyspira_intermedia_PWS_A__Spiro_Spiro'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'AEO47026.1__flag__Rhodospirillum_rubrum_F11__Ps_ALPHA'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'AEO49375.1__FliM__Rhodospirillum_rubrum_F11__Ps_ALPHA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AEO49710.1__SpoA__Rhodospirillum_rubrum_F11__Ps_ALPHA'[&!color=#d6a000,Hex_colour="#D6A000",Original_annotation="SpoA",Protein_group="SpoA"]
+	'AFE06768.1__YscQ_HrcQ__Corallococcus_coralloides_DSM_2259__Myxo'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="YscQ_HrcQ",Protein_group="NF-T3SS"]
+	'AFE08795.1__YscQ_HrcQ__Corallococcus_coralloides_DSM_2259__Myxo'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="YscQ_HrcQ",Protein_group="NF-T3SS"]
+	'AFL88128.1__T3SS__Terriglobus_roseus_DSM_18391__Acido'[&!color=#333333,Hex_colour="#333333",Original_annotation="T3SS",Protein_group="Other"]
+	'AFL88136.1__flag__Terriglobus_roseus_DSM_18391__Acido'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'AFL88137.1__T3SS__Terriglobus_roseus_DSM_18391__Acido'[&!color=#333333,Hex_colour="#333333",Original_annotation="T3SS",Protein_group="Other"]
+	'AHE95310.1__FliN__Thermocrinis_ruber__Aquif'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'AHE96783.1__THERU_03390__Thermocrinis_ruber__Aquif'[&!color=#333333,Hex_colour="#333333",Original_annotation="THERU_03390",Protein_group="Other"]
+	'AHZ83697.1__FliN__Bdellovibrio_bacteriovorus__Bdello_Bdello'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'AHZ83698.1__FliM__Bdellovibrio_bacteriovorus__Bdello_Bdello'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AIK96525.1__FliN__Odyssella_acanthamoebae__Ps_ALPHA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'AIK96921.1__FliM__Odyssella_acanthamoebae__Ps_ALPHA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AIQ89864.1__FliM__Methylobacterium_oryzae_CBMB20__Ps_ALPHA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AIQ89866.1__FliN__Methylobacterium_oryzae_CBMB20__Ps_ALPHA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'AIQ92109.1__SpoA__Methylobacterium_oryzae_CBMB20__Ps_ALPHA'[&!color=#d6a000,Hex_colour="#D6A000",Original_annotation="SpoA",Protein_group="SpoA"]
+	'AJH79608.1__FliM__Heyndrickxia_coagulans_DSM_1___ATCC_7050__Bacil_Bacill'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AJH79819.1__FliN__Heyndrickxia_coagulans_DSM_1___ATCC_7050__Bacil_Bacill'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'AJJ29758.1__secr__Yersinia_pestis__Ps_GAMMA'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="secr",Protein_group="NF-T3SS"]
+	'AJJ31565.1__YscQ_HrcQ__Yersinia_pestis__Ps_GAMMA'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="YscQ_HrcQ",Protein_group="NF-T3SS"]
+	'AJJ31652.1__FliN__Yersinia_pestis__Ps_GAMMA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'AJJ33197.1__FliM__Yersinia_pestis__Ps_GAMMA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AJJ53141.1__secr__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="secr",Protein_group="NF-T3SS"]
+	'AJJ53289.1__FliM__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AJJ55156.1__SpoA__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA'[&!color=#d6a000,Hex_colour="#D6A000",Original_annotation="SpoA",Protein_group="SpoA"]
+	'AJJ55193.1__FliN__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'AKF24641.1__YH65_04000__Sulfurovum_lithotrophicum__Campylo_EPSILON'[&!color=#333333,Hex_colour="#333333",Original_annotation="YH65_04000",Protein_group="Other"]
+	'ALA58617.1__FliN__Nitrospira_moscoviensis__Nitro'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ALA58618.1__FliM__Nitrospira_moscoviensis__Nitro'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ALF47231.1__flag__Campylobacter_concisus__Campylo_EPSILON'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'ALF47232.1__flag__Campylobacter_concisus__Campylo_EPSILON'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'ALF48181.1__flag__Campylobacter_concisus__Campylo_EPSILON'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'ALJ56897.1__SpaO__Xiphinematobacter_sp._Idaho_Grape__Verruc_Sparto'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="SpaO",Protein_group="NF-T3SS"]
+	'ALU37387.1__FliM__Clostridium_autoethanogenum_DSM_10061__Bacil_Clost'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AMW03982.1__GEMMAAP_02315__Gemmatimonas_phototrophica__Gemmat'[&!color=#333333,Hex_colour="#333333",Original_annotation="GEMMAAP_02315",Protein_group="Other"]
+	'AMW03983.1__GEMMAAP_02320__Gemmatimonas_phototrophica__Gemmat'[&!color=#333333,Hex_colour="#333333",Original_annotation="GEMMAAP_02320",Protein_group="Other"]
+	'AOO64179.1__FliM__Sulfurospirillum_halorespirans_DSM_13726__Campylo_EPSILON'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AOO64180.1__FliY__Sulfurospirillum_halorespirans_DSM_13726__Campylo_EPSILON'[&!color=#f000b8,Hex_colour="#F000B8",Original_annotation="FliY",Protein_group="FliY"]
+	'APC07904.1__FliN__Neomoorella_thermoacetica__Bacil_Clost'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'APC07924.1__FliM__Neomoorella_thermoacetica__Bacil_Clost'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'APC07925.1__FliN__Neomoorella_thermoacetica__Bacil_Clost'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'APW41631.1__FliM__Rhodoferax_saidenbachensis__Ps_BETA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'APW41632.1__FliN__Rhodoferax_saidenbachensis__Ps_BETA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ARU41581.1__FliN__Armatimonadetes_bacterium_Uphvl-Ar1__Armati'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ARU41582.1__FliM__Armatimonadetes_bacterium_Uphvl-Ar1__Armati'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ATC63664.1__FliN__Nibricoccus_aquaticus__Verruc_Opit'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ATC63665.1__FliM__Nibricoccus_aquaticus__Verruc_Opit'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ATU64007.1__CPZ87_05210__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#333333,Hex_colour="#333333",Original_annotation="CPZ87_05210",Protein_group="Other"]
+	'ATU64008.1__FliN__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ATU65464.1__YscQ_HrcQ__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="YscQ_HrcQ",Protein_group="NF-T3SS"]
+	'ATU65935.1__FliN__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ATU65936.1__CPZ87_15930__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#333333,Hex_colour="#333333",Original_annotation="CPZ87_15930",Protein_group="Other"]
+	'ATU66736.1__FliN__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'ATU66737.1__FliM__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ATX78569.1__FliM__Mariprofundus_aestuarium__Ps_Mariprof'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ATX78570.1__FliN_FliY__Mariprofundus_aestuarium__Ps_Mariprof'[&!color=#333333,Hex_colour="#333333",Original_annotation="FliN_FliY",Protein_group="Other"]
+	'ATX82904.1__FliM__Mariprofundus_ferrinatatus__Ps_Mariprof'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'ATX82905.1__FliN_FliY__Mariprofundus_ferrinatatus__Ps_Mariprof'[&!color=#333333,Hex_colour="#333333",Original_annotation="FliN_FliY",Protein_group="Other"]
+	'AVM87855.1__YscQ_HrcQ__Chlamydia_muridarum_str._Nigg__Chlamy_Chlamy'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="YscQ_HrcQ",Protein_group="NF-T3SS"]
+	'AWG41582.1__FliY__Treponema_pallidum_subsp._pertenue__Spiro_Spiro'[&!color=#f000b8,Hex_colour="#F000B8",Original_annotation="FliY",Protein_group="FliY"]
+	'AWG41583.1__FliM__Treponema_pallidum_subsp._pertenue__Spiro_Spiro'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'AWV88153.1__YscQ_HrcQ__Bradymonas_sediminis__DELTA'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="YscQ_HrcQ",Protein_group="NF-T3SS"]
+	'BAB12800.1__FliM__Buchnera_aphidicola_str._APS__Ps_GAMMA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'BAB12801.1__FliN__Buchnera_aphidicola_str._APS__Ps_GAMMA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'BAC59934.1__secr__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="secr",Protein_group="NF-T3SS"]
+	'BAC62692.1__Spa33__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA'[&!color=#333333,Hex_colour="#333333",Original_annotation="Spa33",Protein_group="Other"]
+	'BAC62883.1__flag__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'BAD40998.1__HYP__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost'[&!color=#333333,Hex_colour="#333333",Original_annotation="HYP",Protein_group="Other"]
+	'BAD41976.1__flag__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'BAD41992.1__flag__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'BAH37362.1__FliN__Gemmatimonas_aurantiaca_T-27__Gemmat'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'BAH37363.1__FliM__Gemmatimonas_aurantiaca_T-27__Gemmat'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'BAM06002.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'BAM06245.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'BAM07744.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'BAS27510.1__LIP_1664__Limnochorda_pilosa__Bacil_Limno'[&!color=#333333,Hex_colour="#333333",Original_annotation="LIP_1664",Protein_group="Other"]
+	'BAS27511.1__LIP_1665__Limnochorda_pilosa__Bacil_Limno'[&!color=#333333,Hex_colour="#333333",Original_annotation="LIP_1665",Protein_group="Other"]
+	'BAS28788.1__FliN__Limnochorda_pilosa__Bacil_Limno'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'BAS28789.1__FliM__Limnochorda_pilosa__Bacil_Limno'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'BCB96462.1__JZK55_13840__Dissulfurispira_thermophila__Nitro'[&!color=#333333,Hex_colour="#333333",Original_annotation="JZK55_13840",Protein_group="Other"]
+	'BCB96463.1__FliM__Dissulfurispira_thermophila__Nitro'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'CAB13504.1__flag__Bacillus_subtilis_subsp._subtilis_str._168__Bacil_Bacill'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'CAB13505.1__flag__Bacillus_subtilis_subsp._subtilis_str._168__Bacil_Bacill'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'CAD75314.1__FliM__Rhodopirellula_baltica_SH_1__Plancto'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'CAD76172.1__flag__Rhodopirellula_baltica_SH_1__Plancto'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'CAD77538.1__flag__Rhodopirellula_baltica_SH_1__Plancto'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'CAG37397.1__FliM__Desulfotalea_psychrophila_LSv54__Thrmdslf'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'CAG37398.1__FliN__Desulfotalea_psychrophila_LSv54__Thrmdslf'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'CAL34233.1__flag__Campylobacter_jejuni_subsp._jejuni_NCTC_11168___ATCC_700819__Campylo_EPSILON'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'CCB85519.1__secr__Parachlamydia_acanthamoebae_UV-7__Chlamy_Chlamy'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="secr",Protein_group="NF-T3SS"]
+	'CCG55944.1__FliM__Brachyspira_pilosicoli_WesB__Spiro_Spiro'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'CCW34441.1__FliN__Chthonomonas_calidirosea_T49__Armati'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'CCW34442.1__FliM__Chthonomonas_calidirosea_T49__Armati'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'CDL00843.1__FliN__Magnetospirillum_gryphiswaldense_MSR-1_v2__Ps_ALPHA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'CDL00928.1__FliM__Magnetospirillum_gryphiswaldense_MSR-1_v2__Ps_ALPHA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'EKT87018.1__flag__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'EKT87028.1__FliM__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'EKT88256.1__flag__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto'[&!color=#333333,Hex_colour="#333333",Original_annotation="flag",Protein_group="Other"]
+	'MBU2985834.1__FliN__Saccharophagus_degradans__UNK'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'MBU2985835.1__FliM__Saccharophagus_degradans__UNK'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'QAR32388.1__FliM_FliN__Geovibrio_thiophilus__Deferri'[&!color=#333333,Hex_colour="#333333",Original_annotation="FliM_FliN",Protein_group="Other"]
+	'QAR34345.1__FliN__Geovibrio_thiophilus__Deferri'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QAR34346.1__FliM__Geovibrio_thiophilus__Deferri'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'QAT61617.1__FliM__Acidilutibacter_cellobiosedens__Bacil_Tissi'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'QAT61618.1__FliY__Acidilutibacter_cellobiosedens__Bacil_Tissi'[&!color=#f000b8,Hex_colour="#F000B8",Original_annotation="FliY",Protein_group="FliY"]
+	'QDU26324.1__FliN__Anatilimnocola_aggregata__Plancto'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QDU29152.1__FliN__Anatilimnocola_aggregata__Plancto'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QDU30999.1__FliM__Anatilimnocola_aggregata__Plancto'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'QDU93382.1__FliN__Lignipirellula_cremea__Plancto'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QDU97596.1__FliN__Lignipirellula_cremea__Plancto'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QDU99156.1__FliM__Lignipirellula_cremea__Plancto'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'QEI19395.1__FliM__Cellvibrio_japonicus__Ps_GAMMA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'QEI19396.1__FliN__Cellvibrio_japonicus__Ps_GAMMA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QEO40735.1__FliM__Vibrio_cholerae__Ps_GAMMA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'QEO41090.1__FliM_FliN__Vibrio_cholerae__Ps_GAMMA'[&!color=#333333,Hex_colour="#333333",Original_annotation="FliM_FliN",Protein_group="Other"]
+	'QJR36458.1__HKW67_13565__Gemmatimonas_groenlandica__Gemmat'[&!color=#333333,Hex_colour="#333333",Original_annotation="HKW67_13565",Protein_group="Other"]
+	'QJR36459.1__FliN__Gemmatimonas_groenlandica__Gemmat'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QKS28383.1__FliN__Accumulibacter_similis__Ps_BETA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QKS28384.1__FliM__Accumulibacter_similis__Ps_BETA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'QNQ09312.1__FliN__Sphingomonas_alpina__Ps_ALPHA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QNQ09313.1__FliM__Sphingomonas_alpina__Ps_ALPHA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'QOY87588.1__FliM_FliN__Paludibaculum_fermentans__Acido'[&!color=#333333,Hex_colour="#333333",Original_annotation="FliM_FliN",Protein_group="Other"]
+	'QOY87595.1__FliN__Paludibaculum_fermentans__Acido'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QOY88842.1__FliM_FliN__Paludibaculum_fermentans__Acido'[&!color=#333333,Hex_colour="#333333",Original_annotation="FliM_FliN",Protein_group="Other"]
+	'QOY88857.1__FliM_FliN__Paludibaculum_fermentans__Acido'[&!color=#333333,Hex_colour="#333333",Original_annotation="FliM_FliN",Protein_group="Other"]
+	'QOY88864.1__FliM_FliN__Paludibaculum_fermentans__Acido'[&!color=#333333,Hex_colour="#333333",Original_annotation="FliM_FliN",Protein_group="Other"]
+	'QOY89031.1__FliM__Paludibaculum_fermentans__Acido'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'QTD52423.1__FliN__Sulfidibacter_corallicola__Acido'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QTD52424.1__FliM__Sulfidibacter_corallicola__Acido'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'QTD52433.1__FliN__Sulfidibacter_corallicola__Acido'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QUV79992.1__SctQ__Chloracidobacterium_thermophilum__Acido'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="SctQ",Protein_group="NF-T3SS"]
+	'QXB11711.1__FliN__Klebsiella_aerogenes__Ps_Entero'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'QXB11712.1__FliM__Klebsiella_aerogenes__Ps_Entero'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'SCA58684.1__FliM__Chlamydiales_bacterium_SCGC_AB-751-O23__Chlamy_Chlamy'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'SCA58685.1__FliN__Chlamydiales_bacterium_SCGC_AB-751-O23__Chlamy_Chlamy'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'SCA63247.1__SCG7086_AN_00020__Chlamydiales_bacterium_SCGC_AG-110-P3__Chlamy_Chlamy'[&!color=#333333,Hex_colour="#333333",Original_annotation="SCG7086_AN_00020",Protein_group="Other"]
+	'UBQ04389.1__FliM__Tepidimonas_taiwanensis__Ps_BETA'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'UBQ04390.1__FliN__Tepidimonas_taiwanensis__Ps_BETA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'UEO06731.1__SctQ__Myxococcus_xanthus_DZ2__Myxo'[&!color=#ff6500,Hex_colour="#FF6500",Original_annotation="SctQ",Protein_group="NF-T3SS"]
+	'UOY13871.1__FliN__Treponema_pallidum_subsp._pallidum__Spiro_Spiro'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'UOY13872.1__FliM__Treponema_pallidum_subsp._pallidum__Spiro_Spiro'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'UPH48268.1__FliN__Listeria_innocua__Bacil_Bacill'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'UPH50144.1__FliN__Listeria_innocua__Bacil_Bacill'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'USF23673.1__FliN__Mucispirillum_schaedleri_ASF457__Deferri'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+	'USF24448.1__FliM__Mucispirillum_schaedleri_ASF457__Deferri'[&!color=#0066ff,Hex_colour="#0066FF",Original_annotation="FliM",Protein_group="FliM"]
+	'USF24449.1__N508_001535__Mucispirillum_schaedleri_ASF457__Deferri'[&!color=#333333,Hex_colour="#333333",Original_annotation="N508_001535",Protein_group="Other"]
+	'WP_002720209.1__FliN__Cereibacter__Ps_ALPHA'[&!color=#00b83f,Hex_colour="#00B83F",Original_annotation="FliN",Protein_group="FliN"]
+;
+end;
+
+begin trees;
+	tree tree_1 = [&U] ('AAC07248.1__HYP__Aquifex_aeolicus_VF5__Aquif'[&!color=#333333,Protein_group="Other"]:3.08737,(((((((((('AAC07462.1__FliN__Aquifex_aeolicus_VF5__Aquif'[&!color=#00b83f,Protein_group="FliN"]:2.11660e-06,'AKF24641.1__YH65_04000__Sulfurovum_lithotrophicum__Campylo_EPSILON'[&!color=#333333,Protein_group="Other"]:8.23825)[&label=71]:1.41982,(((((((('AAG05083.1__secr__Pseudomonas_aeruginosa_PAO1__Ps_GAMMA'[&!color=#ff6500,Protein_group="NF-T3SS"]:0.851038,('AJJ29758.1__secr__Yersinia_pestis__Ps_GAMMA'[&!color=#ff6500,Protein_group="NF-T3SS"]:1.03500e-06,'AJJ53141.1__secr__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA'[&!color=#ff6500,Protein_group="NF-T3SS"]:1.03500e-06)[&label=100]:1.19780)[&label=100]:1.03215,'BAC59934.1__secr__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA'[&!color=#ff6500,Protein_group="NF-T3SS"]:1.38173)[&label=98]:1.55951,(('AAO68938.1__secr__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero'[&!color=#333333,Protein_group="Other"]:2.49637,'AJJ31565.1__YscQ_HrcQ__Yersinia_pestis__Ps_GAMMA'[&!color=#ff6500,Protein_group="NF-T3SS"]:1.68721)[&label=100]:1.70631,'AAO70354.1__SpaO__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero'[&!color=#ff6500,Protein_group="NF-T3SS"]:4.13550)[&label=55]:0.289383)[&label=85]:0.997345,'ATU65464.1__YscQ_HrcQ__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#ff6500,Protein_group="NF-T3SS"]:4.76730)[&label=84]:1.18081,('ADC89140.1__FliN__Thermocrinis_albus_DSM_14484__Aquif'[&!color=#00b83f,Protein_group="FliN"]:0.346093,('AHE95310.1__FliN__Thermocrinis_ruber__Aquif'[&!color=#00b83f,Protein_group="FliN"]:0.254832,('BAC62692.1__Spa33__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA'[&!color=#333333,Protein_group="Other"]:0.140908,'QEO41090.1__FliM_FliN__Vibrio_cholerae__Ps_GAMMA'[&!color=#333333,Protein_group="Other"]:2.20170e-06)[&label=100]:4.47977)[&label=51]:0.477775)[&label=49]:0.254285)[&label=60]:0.289057,('QOY87595.1__FliN__Paludibaculum_fermentans__Acido'[&!color=#00b83f,Protein_group="FliN"]:2.12325,'QOY88857.1__FliM_FliN__Paludibaculum_fermentans__Acido'[&!color=#333333,Protein_group="Other"]:1.72344)[&label=93]:1.44064)[&label=51]:0.416744,(((((((('AAM67644.1__FliN__Buchnera_aphidicola_str._Sg__Ps_GAMMA'[&!color=#00b83f,Protein_group="FliN"]:1.20977,'BAB12801.1__FliN__Buchnera_aphidicola_str._APS__Ps_GAMMA'[&!color=#00b83f,Protein_group="FliN"]:0.909365)[&label=99]:1.06600,('EKT87018.1__flag__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto'[&!color=#333333,Protein_group="Other"]:2.76830,'QTD52433.1__FliN__Sulfidibacter_corallicola__Acido'[&!color=#00b83f,Protein_group="FliN"]:1.65440)[&label=43]:0.108461)[&label=63]:0.421632,((('ADD67093.1__SpoA__Denitrovibrio_acetiphilus_DSM_12809__Deferri'[&!color=#d6a000,Protein_group="SpoA"]:0.351572,'QAR32388.1__FliM_FliN__Geovibrio_thiophilus__Deferri'[&!color=#333333,Protein_group="Other"]:0.0708451)[&label=97]:0.346978,'USF23673.1__FliN__Mucispirillum_schaedleri_ASF457__Deferri'[&!color=#00b83f,Protein_group="FliN"]:0.399976)[&label=100]:1.40404,('ADG94148.1__SpoA__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON'[&!color=#d6a000,Protein_group="SpoA"]:1.56791,('ADN09109.1__FliN__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON'[&!color=#00b83f,Protein_group="FliN"]:0.851711,'ALF48181.1__flag__Campylobacter_concisus__Campylo_EPSILON'[&!color=#333333,Protein_group="Other"]:0.433333)[&label=100]:1.07508)[&label=77]:0.589566)[&label=57]:0.195171)[&label=81]:0.685798,((((((((('ADB16908.1__SpoA__Pirellula_staleyi_DSM_6068__Plancto'[&!color=#d6a000,Protein_group="SpoA"]:1.01062,'QDU26324.1__FliN__Anatilimnocola_aggregata__Plancto'[&!color=#00b83f,Protein_group="FliN"]:1.09957)[&label=84]:0.303937,'QDU93382.1__FliN__Lignipirellula_cremea__Plancto'[&!color=#00b83f,Protein_group="FliN"]:1.22414)[&label=90]:0.915636,'CAD77538.1__flag__Rhodopirellula_baltica_SH_1__Plancto'[&!color=#333333,Protein_group="Other"]:1.51238)[&label=50]:0.397648,'ADY58475.1__SpoA__Rubinisphaera_brasiliensis_DSM_5305__Plancto'[&!color=#d6a000,Protein_group="SpoA"]:1.89434)[&label=100]:2.64863,('ATU65935.1__FliN__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#00b83f,Protein_group="FliN"]:2.23819,'BAD40998.1__HYP__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost'[&!color=#333333,Protein_group="Other"]:1.19486)[&label=69]:0.503419)[&label=65]:0.398081,'BAD41976.1__flag__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost'[&!color=#333333,Protein_group="Other"]:0.466002)[&label=61]:0.218689,('ATU64007.1__CPZ87_05210__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#333333,Protein_group="Other"]:5.37960,'ATU64008.1__FliN__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#00b83f,Protein_group="FliN"]:0.508737)[&label=97]:2.27995)[&label=66]:0.340323,((('ADB19000.1__FliN__Pirellula_staleyi_DSM_6068__Plancto'[&!color=#00b83f,Protein_group="FliN"]:0.298865,'QDU29152.1__FliN__Anatilimnocola_aggregata__Plancto'[&!color=#00b83f,Protein_group="FliN"]:0.332513)[&label=94]:0.231249,'QDU97596.1__FliN__Lignipirellula_cremea__Plancto'[&!color=#00b83f,Protein_group="FliN"]:0.475343)[&label=91]:0.524310,('ADY60071.1__FliN__Rubinisphaera_brasiliensis_DSM_5305__Plancto'[&!color=#00b83f,Protein_group="FliN"]:1.19559,'CAD76172.1__flag__Rhodopirellula_baltica_SH_1__Plancto'[&!color=#333333,Protein_group="Other"]:0.736966)[&label=75]:0.242029)[&label=100]:0.813088)[&label=59]:0.320667,(('AMW03982.1__GEMMAAP_02315__Gemmatimonas_phototrophica__Gemmat'[&!color=#333333,Protein_group="Other"]:0.317719,'QJR36459.1__FliN__Gemmatimonas_groenlandica__Gemmat'[&!color=#00b83f,Protein_group="FliN"]:0.268986)[&label=57]:0.0177390,'BAH37362.1__FliN__Gemmatimonas_aurantiaca_T-27__Gemmat'[&!color=#00b83f,Protein_group="FliN"]:0.194249)[&label=100]:1.26025)[&label=55]:0.213977)[&label=37]:0.0915184,(((((('ABA03863.1__SpoA__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA'[&!color=#d6a000,Protein_group="SpoA"]:0.621222,('ACL94418.1__FliN__Caulobacter_vibrioides_NA1000__Ps_ALPHA'[&!color=#00b83f,Protein_group="FliN"]:0.552004,'ADL02117.1__FliN__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA'[&!color=#00b83f,Protein_group="FliN"]:0.271554)[&label=82]:0.223530)[&label=85]:0.238285,'CDL00843.1__FliN__Magnetospirillum_gryphiswaldense_MSR-1_v2__Ps_ALPHA'[&!color=#00b83f,Protein_group="FliN"]:0.117589)[&label=93]:0.252927,'AEO47026.1__flag__Rhodospirillum_rubrum_F11__Ps_ALPHA'[&!color=#333333,Protein_group="Other"]:0.222261)[&label=92]:0.253178,'AIK96525.1__FliN__Odyssella_acanthamoebae__Ps_ALPHA'[&!color=#00b83f,Protein_group="FliN"]:0.594413)[&label=91]:0.281551,(((('ABA04991.1__SpoA__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA'[&!color=#d6a000,Protein_group="SpoA"]:1.68239,'AIQ92109.1__SpoA__Methylobacterium_oryzae_CBMB20__Ps_ALPHA'[&!color=#d6a000,Protein_group="SpoA"]:0.448027)[&label=79]:0.546850,('ACL95722.1__FssF__Caulobacter_vibrioides_NA1000__Ps_ALPHA'[&!color=#333333,Protein_group="Other"]:0.244198,'ADL01705.1__SpoA__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA'[&!color=#d6a000,Protein_group="SpoA"]:0.462893)[&label=99]:1.22795)[&label=100]:1.29061,'AEO49710.1__SpoA__Rhodospirillum_rubrum_F11__Ps_ALPHA'[&!color=#d6a000,Protein_group="SpoA"]:0.296549)[&label=93]:0.633536,'AEI88718.1__FliN__Midichloria_mitochondrii_IricVA__Ps_ALPHA'[&!color=#00b83f,Protein_group="FliN"]:0.989628)[&label=81]:0.157145)[&label=97]:0.539553,('ABQ62634.1__FliN__Brucella_ovis_ATCC_25840__Ps_ALPHA'[&!color=#00b83f,Protein_group="FliN"]:0.709139,'AIQ89866.1__FliN__Methylobacterium_oryzae_CBMB20__Ps_ALPHA'[&!color=#00b83f,Protein_group="FliN"]:0.737613)[&label=96]:0.699228)[&label=98]:0.698832)[&label=22]:0.0847769,('ATX78570.1__FliN_FliY__Mariprofundus_aestuarium__Ps_Mariprof'[&!color=#333333,Protein_group="Other"]:0.0935195,'ATX82905.1__FliN_FliY__Mariprofundus_ferrinatatus__Ps_Mariprof'[&!color=#333333,Protein_group="Other"]:0.0628171)[&label=100]:1.49055)[&label=24]:0.0752603,(((((('AAO68578.1__FliN__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero'[&!color=#00b83f,Protein_group="FliN"]:0.365047,(('AJJ31652.1__FliN__Yersinia_pestis__Ps_GAMMA'[&!color=#00b83f,Protein_group="FliN"]:0.0147798,'AJJ55193.1__FliN__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA'[&!color=#00b83f,Protein_group="FliN"]:2.46440e-06)[&label=100]:0.106499,'QXB11711.1__FliN__Klebsiella_aerogenes__Ps_Entero'[&!color=#00b83f,Protein_group="FliN"]:0.0227364)[&label=99]:0.246922)[&label=99]:0.262598,('APW41632.1__FliN__Rhodoferax_saidenbachensis__Ps_BETA'[&!color=#00b83f,Protein_group="FliN"]:0.427086,('ATU66736.1__FliN__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#00b83f,Protein_group="FliN"]:0.453865,'UBQ04390.1__FliN__Tepidimonas_taiwanensis__Ps_BETA'[&!color=#00b83f,Protein_group="FliN"]:0.454036)[&label=90]:0.168021)[&label=99]:0.261649)[&label=80]:0.0712525,'QKS28383.1__FliN__Accumulibacter_similis__Ps_BETA'[&!color=#00b83f,Protein_group="FliN"]:0.495729)[&label=97]:0.254992,((('ABD81434.1__FliN__Saccharophagus_degradans_2-40__Ps_GAMMA'[&!color=#00b83f,Protein_group="FliN"]:1.03500e-06,'MBU2985834.1__FliN__Saccharophagus_degradans__UNK'[&!color=#00b83f,Protein_group="FliN"]:1.03500e-06)[&label=100]:0.188838,'QEI19396.1__FliN__Cellvibrio_japonicus__Ps_GAMMA'[&!color=#00b83f,Protein_group="FliN"]:0.172439)[&label=100]:0.461261,('QNQ09312.1__FliN__Sphingomonas_alpina__Ps_ALPHA'[&!color=#00b83f,Protein_group="FliN"]:0.899648,'WP_002720209.1__FliN__Cereibacter__Ps_ALPHA'[&!color=#00b83f,Protein_group="FliN"]:0.846422)[&label=96]:0.470676)[&label=86]:0.266297)[&label=44]:0.0689463,((('ABC77212.1__flag__Syntrophus_aciditrophicus_SB__Thrmdslf'[&!color=#333333,Protein_group="Other"]:0.715622,'AHZ83697.1__FliN__Bdellovibrio_bacteriovorus__Bdello_Bdello'[&!color=#00b83f,Protein_group="FliN"]:0.648583)[&label=54]:0.150438,(('ACI21617.1__FliN__Thermodesulfovibrio_yellowstonii_DSM_11347__Nitro'[&!color=#00b83f,Protein_group="FliN"]:0.771336,'BCB96462.1__JZK55_13840__Dissulfurispira_thermophila__Nitro'[&!color=#333333,Protein_group="Other"]:0.0855243)[&label=100]:0.606712,'CAG37398.1__FliN__Desulfotalea_psychrophila_LSv54__Thrmdslf'[&!color=#00b83f,Protein_group="FliN"]:1.14538)[&label=67]:0.265256)[&label=45]:0.0948713,('ALA58617.1__FliN__Nitrospira_moscoviensis__Nitro'[&!color=#00b83f,Protein_group="FliN"]:0.468935,'BAM06002.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro'[&!color=#333333,Protein_group="Other"]:0.661670)[&label=60]:0.197523)[&label=69]:0.190245)[&label=60]:0.134929,'ACL65926.1__FliN__Anaeromyxobacter_dehalogenans_2CP-1__Myxo'[&!color=#00b83f,Protein_group="FliN"]:0.548478)[&label=31]:0.0421479)[&label=40]:0.109766,(((((('ABY94898.1__CheC__Thermoanaerobacter_pseudethanolicus_ATCC_33223__Bacil_Clost'[&!color=#8000ff,Protein_group="CheC"]:0.773891,'ADL43208.1__CheC__Caldicellulosiruptor_obsidiansis_OB47__Bacil'[&!color=#8000ff,Protein_group="CheC"]:0.436355)[&label=96]:0.299140,(('ACL22150.1__CheC__Desulfitobacterium_hafniense_DCB-2__Bacil_Clost'[&!color=#8000ff,Protein_group="CheC"]:0.858530,'APC07925.1__FliN__Neomoorella_thermoacetica__Bacil_Clost'[&!color=#00b83f,Protein_group="FliN"]:0.977649)[&label=77]:0.123274,'QAT61618.1__FliY__Acidilutibacter_cellobiosedens__Bacil_Tissi'[&!color=#f000b8,Protein_group="FliY"]:1.15810)[&label=73]:0.122294)[&label=69]:0.0767804,('AJH79819.1__FliN__Heyndrickxia_coagulans_DSM_1___ATCC_7050__Bacil_Bacill'[&!color=#00b83f,Protein_group="FliN"]:0.559717,'CAB13505.1__flag__Bacillus_subtilis_subsp._subtilis_str._168__Bacil_Bacill'[&!color=#333333,Protein_group="Other"]:0.574821)[&label=99]:0.261523)[&label=86]:0.163792,'BAS28788.1__FliN__Limnochorda_pilosa__Bacil_Limno'[&!color=#00b83f,Protein_group="FliN"]:1.58840)[&label=99]:0.487288,(((((((('ACB73701.1__FliN__Opitutus_terrae_PB90-1__Verruc_Opit'[&!color=#00b83f,Protein_group="FliN"]:0.268358,'ATC63664.1__FliN__Nibricoccus_aquaticus__Verruc_Opit'[&!color=#00b83f,Protein_group="FliN"]:0.0916596)[&label=100]:1.33515,'SCA58685.1__FliN__Chlamydiales_bacterium_SCGC_AB-751-O23__Chlamy_Chlamy'[&!color=#00b83f,Protein_group="FliN"]:1.09052)[&label=95]:0.717012,'AEM21094.1__flag__Brachyspira_intermedia_PWS_A__Spiro_Spiro'[&!color=#333333,Protein_group="Other"]:0.0113600)[&label=91]:0.491690,'AEM21093.1__flag__Brachyspira_intermedia_PWS_A__Spiro_Spiro'[&!color=#333333,Protein_group="Other"]:0.533568)[&label=86]:0.502181,('APC07904.1__FliN__Neomoorella_thermoacetica__Bacil_Clost'[&!color=#00b83f,Protein_group="FliN"]:0.735591,'BAS27511.1__LIP_1665__Limnochorda_pilosa__Bacil_Limno'[&!color=#333333,Protein_group="Other"]:1.61329)[&label=98]:1.46198)[&label=67]:0.221182,('AWG41582.1__FliY__Treponema_pallidum_subsp._pertenue__Spiro_Spiro'[&!color=#f000b8,Protein_group="FliY"]:2.90620e-06,'UOY13871.1__FliN__Treponema_pallidum_subsp._pallidum__Spiro_Spiro'[&!color=#00b83f,Protein_group="FliN"]:1.03500e-06)[&label=100]:1.35402)[&label=44]:0.148921,'EKT88256.1__flag__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto'[&!color=#333333,Protein_group="Other"]:1.33019)[&label=76]:0.398840,((('ACO33687.1__FliN__Acidobacterium_capsulatum_ATCC_51196__Acido'[&!color=#00b83f,Protein_group="FliN"]:1.07906,'AFL88137.1__T3SS__Terriglobus_roseus_DSM_18391__Acido'[&!color=#333333,Protein_group="Other"]:0.271532)[&label=100]:2.63781,'QTD52423.1__FliN__Sulfidibacter_corallicola__Acido'[&!color=#00b83f,Protein_group="FliN"]:1.51838)[&label=48]:0.100430,((('ADD69601.1__FliN__Denitrovibrio_acetiphilus_DSM_12809__Deferri'[&!color=#00b83f,Protein_group="FliN"]:0.666751,'QAR34345.1__FliN__Geovibrio_thiophilus__Deferri'[&!color=#00b83f,Protein_group="FliN"]:0.591215)[&label=97]:0.361314,'USF24449.1__N508_001535__Mucispirillum_schaedleri_ASF457__Deferri'[&!color=#333333,Protein_group="Other"]:1.10088)[&label=100]:1.21765,('ADG94141.1__SpoA__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON'[&!color=#d6a000,Protein_group="SpoA"]:2.05369,(('ADN08767.1__FliN__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON'[&!color=#00b83f,Protein_group="FliN"]:0.933254,('ALF47232.1__flag__Campylobacter_concisus__Campylo_EPSILON'[&!color=#333333,Protein_group="Other"]:0.422488,'CAL34233.1__flag__Campylobacter_jejuni_subsp._jejuni_NCTC_11168___ATCC_700819__Campylo_EPSILON'[&!color=#333333,Protein_group="Other"]:0.628684)[&label=100]:0.361243)[&label=66]:0.286693,'AOO64180.1__FliY__Sulfurospirillum_halorespirans_DSM_13726__Campylo_EPSILON'[&!color=#f000b8,Protein_group="FliY"]:0.655805)[&label=98]:0.629962)[&label=100]:0.804365)[&label=91]:0.620374)[&label=85]:0.495894)[&label=50]:0.147837)[&label=79]:0.279451,('ARU41581.1__FliN__Armatimonadetes_bacterium_Uphvl-Ar1__Armati'[&!color=#00b83f,Protein_group="FliN"]:1.81881,'CCW34441.1__FliN__Chthonomonas_calidirosea_T49__Armati'[&!color=#00b83f,Protein_group="FliN"]:1.40846)[&label=90]:0.541349)[&label=76]:0.217772)[&label=66]:0.670893)[&label=73]:0.622782,(((((('ABF92730.1__YscQ_HrcQ__Myxococcus_xanthus_DK_1622__Myxo'[&!color=#ff6500,Protein_group="NF-T3SS"]:1.03500e-06,'UEO06731.1__SctQ__Myxococcus_xanthus_DZ2__Myxo'[&!color=#ff6500,Protein_group="NF-T3SS"]:2.39150e-06)[&label=100]:0.273395,('ADO74087.1__YscQ_HrcQ__Allostigmatella_aurantiaca_DW4_3-1__Myxo'[&!color=#ff6500,Protein_group="NF-T3SS"]:0.573965,'AFE06768.1__YscQ_HrcQ__Corallococcus_coralloides_DSM_2259__Myxo'[&!color=#ff6500,Protein_group="NF-T3SS"]:0.633901)[&label=86]:0.149282)[&label=99]:1.13408,'ACL64096.1__YscQ_HrcQ__Anaeromyxobacter_dehalogenans_2CP-1__Myxo'[&!color=#ff6500,Protein_group="NF-T3SS"]:2.08876)[&label=98]:0.669385,'QOY88842.1__FliM_FliN__Paludibaculum_fermentans__Acido'[&!color=#333333,Protein_group="Other"]:3.57410)[&label=59]:0.186531,(('ADO70836.1__YscQ_HrcQ__Allostigmatella_aurantiaca_DW4_3-1__Myxo'[&!color=#ff6500,Protein_group="NF-T3SS"]:0.572850,'AFE08795.1__YscQ_HrcQ__Corallococcus_coralloides_DSM_2259__Myxo'[&!color=#ff6500,Protein_group="NF-T3SS"]:0.456343)[&label=100]:1.25625,'QUV79992.1__SctQ__Chloracidobacterium_thermophilum__Acido'[&!color=#ff6500,Protein_group="NF-T3SS"]:3.13865)[&label=78]:0.421617)[&label=87]:1.28605,(((('ACO33596.1__flag__Acidobacterium_capsulatum_ATCC_51196__Acido'[&!color=#333333,Protein_group="Other"]:2.18471,'AFL88128.1__T3SS__Terriglobus_roseus_DSM_18391__Acido'[&!color=#333333,Protein_group="Other"]:1.28084)[&label=99]:2.36311,'QOY87588.1__FliM_FliN__Paludibaculum_fermentans__Acido'[&!color=#333333,Protein_group="Other"]:0.929644)[&label=44]:0.255155,'UPH48268.1__FliN__Listeria_innocua__Bacil_Bacill'[&!color=#00b83f,Protein_group="FliN"]:3.50489)[&label=36]:0.0751695,(('ALJ56897.1__SpaO__Xiphinematobacter_sp._Idaho_Grape__Verruc_Sparto'[&!color=#ff6500,Protein_group="NF-T3SS"]:5.26796,'UPH50144.1__FliN__Listeria_innocua__Bacil_Bacill'[&!color=#00b83f,Protein_group="FliN"]:2.05932)[&label=47]:0.554332,'AWV88153.1__YscQ_HrcQ__Bradymonas_sediminis__DELTA'[&!color=#ff6500,Protein_group="NF-T3SS"]:3.60899)[&label=58]:0.931829)[&label=61]:0.374043)[&label=12]:0.0571067)[&label=4]:2.71640e-06)[&label=67]:0.404845,(((('AAC68267.1__Domain_YscQ__Chlamydia_trachomatis_D_UW-3_CX__Chlamy_Chlamy'[&!color=#ff6500,Protein_group="NF-T3SS"]:0.128367,'AVM87855.1__YscQ_HrcQ__Chlamydia_muridarum_str._Nigg__Chlamy_Chlamy'[&!color=#ff6500,Protein_group="NF-T3SS"]:0.0553338)[&label=100]:0.828603,'AAP98660.1__flag__Chlamydia_pneumoniae_TW-183__Chlamy_Chlamy'[&!color=#ff6500,Protein_group="NF-T3SS"]:0.449951)[&label=100]:4.61429,'CCB85519.1__secr__Parachlamydia_acanthamoebae_UV-7__Chlamy_Chlamy'[&!color=#ff6500,Protein_group="NF-T3SS"]:0.703543)[&label=91]:1.66231,'SCA63247.1__SCG7086_AN_00020__Chlamydiales_bacterium_SCGC_AG-110-P3__Chlamy_Chlamy'[&!color=#333333,Protein_group="Other"]:2.03553)[&label=100]:6.10667)[&label=89]:0.778923,((('AJJ55156.1__SpoA__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA'[&!color=#d6a000,Protein_group="SpoA"]:2.81772,'ATU65936.1__CPZ87_15930__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#333333,Protein_group="Other"]:2.50829)[&label=100]:2.17011,'BAC62883.1__flag__Vibrio_parahaemolyticus_RIMD_2210633__Ps_GAMMA'[&!color=#333333,Protein_group="Other"]:1.75479)[&label=100]:2.54151,'BAS27510.1__LIP_1664__Limnochorda_pilosa__Bacil_Limno'[&!color=#333333,Protein_group="Other"]:2.77528)[&label=96]:1.71196)[&label=84]:0.740624,(((('ACB73702.1__FliM__Opitutus_terrae_PB90-1__Verruc_Opit'[&!color=#0066ff,Protein_group="FliM"]:0.106175,'ATC63665.1__FliM__Nibricoccus_aquaticus__Verruc_Opit'[&!color=#0066ff,Protein_group="FliM"]:0.649297)[&label=100]:2.72929,(((((('ACL22151.1__FliM__Desulfitobacterium_hafniense_DCB-2__Bacil_Clost'[&!color=#0066ff,Protein_group="FliM"]:0.949901,('ADL43209.1__FliM__Caldicellulosiruptor_obsidiansis_OB47__Bacil'[&!color=#0066ff,Protein_group="FliM"]:0.686577,'QAT61617.1__FliM__Acidilutibacter_cellobiosedens__Bacil_Tissi'[&!color=#0066ff,Protein_group="FliM"]:0.866798)[&label=87]:0.233892)[&label=44]:0.0604307,'BAD41992.1__flag__Symbiobacterium_thermophilum_IAM_14863__Bacil_Clost'[&!color=#333333,Protein_group="Other"]:1.44055)[&label=40]:0.0799169,('AJH79608.1__FliM__Heyndrickxia_coagulans_DSM_1___ATCC_7050__Bacil_Bacill'[&!color=#0066ff,Protein_group="FliM"]:0.416568,'CAB13504.1__flag__Bacillus_subtilis_subsp._subtilis_str._168__Bacil_Bacill'[&!color=#333333,Protein_group="Other"]:0.491142)[&label=100]:0.609345)[&label=36]:0.0995028,('ALU37387.1__FliM__Clostridium_autoethanogenum_DSM_10061__Bacil_Clost'[&!color=#0066ff,Protein_group="FliM"]:1.25327,'APC07924.1__FliM__Neomoorella_thermoacetica__Bacil_Clost'[&!color=#0066ff,Protein_group="FliM"]:0.878900)[&label=86]:0.219853)[&label=85]:0.176977,(('AEM21092.1__FliM__Brachyspira_intermedia_PWS_A__Spiro_Spiro'[&!color=#0066ff,Protein_group="FliM"]:0.0123845,'CCG55944.1__FliM__Brachyspira_pilosicoli_WesB__Spiro_Spiro'[&!color=#0066ff,Protein_group="FliM"]:0.0166117)[&label=100]:0.374761,(('AWG41583.1__FliM__Treponema_pallidum_subsp._pertenue__Spiro_Spiro'[&!color=#0066ff,Protein_group="FliM"]:2.69300e-06,'UOY13872.1__FliM__Treponema_pallidum_subsp._pallidum__Spiro_Spiro'[&!color=#0066ff,Protein_group="FliM"]:0.00379489)[&label=100]:0.471532,'EKT87028.1__FliM__Leptospira_santarosai_serovar_Shermani_str._LT_821__Spiro_Lepto'[&!color=#0066ff,Protein_group="FliM"]:0.404335)[&label=50]:0.0617875)[&label=100]:0.477983)[&label=73]:0.131961,('ARU41582.1__FliM__Armatimonadetes_bacterium_Uphvl-Ar1__Armati'[&!color=#0066ff,Protein_group="FliM"]:0.846850,'CCW34442.1__FliM__Chthonomonas_calidirosea_T49__Armati'[&!color=#0066ff,Protein_group="FliM"]:0.570790)[&label=100]:0.718965)[&label=65]:0.0950485)[&label=72]:0.0753731,((((((('ACO33304.1__FliM__Acidobacterium_capsulatum_ATCC_51196__Acido'[&!color=#0066ff,Protein_group="FliM"]:0.959440,'AFL88136.1__flag__Terriglobus_roseus_DSM_18391__Acido'[&!color=#333333,Protein_group="Other"]:1.93398)[&label=100]:1.51578,'QOY88864.1__FliM_FliN__Paludibaculum_fermentans__Acido'[&!color=#333333,Protein_group="Other"]:4.85602)[&label=53]:0.246614,'QOY89031.1__FliM__Paludibaculum_fermentans__Acido'[&!color=#0066ff,Protein_group="FliM"]:1.31543)[&label=59]:0.204493,'QTD52424.1__FliM__Sulfidibacter_corallicola__Acido'[&!color=#0066ff,Protein_group="FliM"]:0.724537)[&label=78]:0.247615,((('ADD69600.1__FliM__Denitrovibrio_acetiphilus_DSM_12809__Deferri'[&!color=#0066ff,Protein_group="FliM"]:0.281116,'QAR34346.1__FliM__Geovibrio_thiophilus__Deferri'[&!color=#0066ff,Protein_group="FliM"]:0.164984)[&label=86]:0.113004,'USF24448.1__FliM__Mucispirillum_schaedleri_ASF457__Deferri'[&!color=#0066ff,Protein_group="FliM"]:0.355612)[&label=100]:0.403417,('ADG94530.1__FliM__Arcobacter_nitrofigilis_DSM_7299__Campylo_EPSILON'[&!color=#0066ff,Protein_group="FliM"]:1.43023,('ADN08766.1__FliM__Sulfurimonas_autotrophica_DSM_16294__Campylo_EPSILON'[&!color=#0066ff,Protein_group="FliM"]:0.310567,('ALF47231.1__flag__Campylobacter_concisus__Campylo_EPSILON'[&!color=#333333,Protein_group="Other"]:0.258195,'AOO64179.1__FliM__Sulfurospirillum_halorespirans_DSM_13726__Campylo_EPSILON'[&!color=#0066ff,Protein_group="FliM"]:0.0864343)[&label=100]:0.268389)[&label=94]:0.336019)[&label=100]:0.647837)[&label=91]:0.220156)[&label=84]:0.278808,((('ADB18431.1__FliM__Pirellula_staleyi_DSM_6068__Plancto'[&!color=#0066ff,Protein_group="FliM"]:0.189692,'QDU30999.1__FliM__Anatilimnocola_aggregata__Plancto'[&!color=#0066ff,Protein_group="FliM"]:0.221124)[&label=78]:0.0665394,('CAD75314.1__FliM__Rhodopirellula_baltica_SH_1__Plancto'[&!color=#0066ff,Protein_group="FliM"]:1.24255,'QDU99156.1__FliM__Lignipirellula_cremea__Plancto'[&!color=#0066ff,Protein_group="FliM"]:0.256718)[&label=36]:0.0391651)[&label=99]:0.378220,'ADY60121.1__FliM__Rubinisphaera_brasiliensis_DSM_5305__Plancto'[&!color=#0066ff,Protein_group="FliM"]:0.775653)[&label=100]:0.803096)[&label=43]:0.0369597,'SCA58684.1__FliM__Chlamydiales_bacterium_SCGC_AB-751-O23__Chlamy_Chlamy'[&!color=#0066ff,Protein_group="FliM"]:2.34771)[&label=50]:0.0691959)[&label=69]:0.225825,((('AMW03983.1__GEMMAAP_02320__Gemmatimonas_phototrophica__Gemmat'[&!color=#333333,Protein_group="Other"]:0.154975,'QJR36458.1__HKW67_13565__Gemmatimonas_groenlandica__Gemmat'[&!color=#333333,Protein_group="Other"]:0.110125)[&label=100]:0.129024,'BAH37363.1__FliM__Gemmatimonas_aurantiaca_T-27__Gemmat'[&!color=#0066ff,Protein_group="FliM"]:2.36930e-06)[&label=100]:2.60796,'BAS28789.1__FliM__Limnochorda_pilosa__Bacil_Limno'[&!color=#0066ff,Protein_group="FliM"]:1.90046)[&label=73]:0.443464)[&label=72]:0.189613)[&label=68]:0.248203,(('ATX78569.1__FliM__Mariprofundus_aestuarium__Ps_Mariprof'[&!color=#0066ff,Protein_group="FliM"]:0.183765,'ATX82904.1__FliM__Mariprofundus_ferrinatatus__Ps_Mariprof'[&!color=#0066ff,Protein_group="FliM"]:0.0361824)[&label=100]:3.30604,'QNQ09313.1__FliM__Sphingomonas_alpina__Ps_ALPHA'[&!color=#0066ff,Protein_group="FliM"]:3.84592)[&label=49]:0.367530)[&label=56]:0.241778,'ACL65925.1__FliM__Anaeromyxobacter_dehalogenans_2CP-1__Myxo'[&!color=#0066ff,Protein_group="FliM"]:2.99905)[&label=22]:0.153142,(((((((((('AAC75012.1__FliM__Escherichia_coli_str._K-12_substr._MG1655__Ps_Entero'[&!color=#0066ff,Protein_group="FliM"]:0.0442985,'AAO68579.1__FliM__Salmonella_enterica_subsp._enterica_serovar_Typhi_str._Ty2__Ps_Entero'[&!color=#0066ff,Protein_group="FliM"]:0.0315201)[&label=80]:0.0574162,(('AJJ33197.1__FliM__Yersinia_pestis__Ps_GAMMA'[&!color=#0066ff,Protein_group="FliM"]:0.00890456,'AJJ53289.1__FliM__Yersinia_pseudotuberculosis_IP_32953__Ps_GAMMA'[&!color=#0066ff,Protein_group="FliM"]:2.19370e-06)[&label=100]:0.176853,'QXB11712.1__FliM__Klebsiella_aerogenes__Ps_Entero'[&!color=#0066ff,Protein_group="FliM"]:0.0924871)[&label=98]:0.173091)[&label=91]:0.343779,('AAM67643.1__FliM__Buchnera_aphidicola_str._Sg__Ps_GAMMA'[&!color=#0066ff,Protein_group="FliM"]:1.68416,'BAB12800.1__FliM__Buchnera_aphidicola_str._APS__Ps_GAMMA'[&!color=#0066ff,Protein_group="FliM"]:1.50565)[&label=100]:3.32917)[&label=74]:0.785987,(('APW41631.1__FliM__Rhodoferax_saidenbachensis__Ps_BETA'[&!color=#0066ff,Protein_group="FliM"]:0.298856,'UBQ04389.1__FliM__Tepidimonas_taiwanensis__Ps_BETA'[&!color=#0066ff,Protein_group="FliM"]:0.188578)[&label=86]:0.103627,'ATU66737.1__FliM__Rhizobacter_gummiphilus__Ps_BETA'[&!color=#0066ff,Protein_group="FliM"]:0.230547)[&label=100]:0.503855)[&label=56]:0.112226,'QKS28384.1__FliM__Accumulibacter_similis__Ps_BETA'[&!color=#0066ff,Protein_group="FliM"]:0.446212)[&label=74]:0.752348,(('AAG04832.1__FliM__Pseudomonas_aeruginosa_PAO1__Ps_GAMMA'[&!color=#0066ff,Protein_group="FliM"]:0.245109,(('ABD81435.1__FliM__Saccharophagus_degradans_2-40__Ps_GAMMA'[&!color=#0066ff,Protein_group="FliM"]:1.03500e-06,'MBU2985835.1__FliM__Saccharophagus_degradans__UNK'[&!color=#0066ff,Protein_group="FliM"]:1.03500e-06)[&label=100]:0.162823,'QEI19395.1__FliM__Cellvibrio_japonicus__Ps_GAMMA'[&!color=#0066ff,Protein_group="FliM"]:0.154270)[&label=95]:0.157259)[&label=99]:0.308105,'QEO40735.1__FliM__Vibrio_cholerae__Ps_GAMMA'[&!color=#0066ff,Protein_group="FliM"]:0.920228)[&label=97]:0.381648)[&label=74]:0.602561,('ACI21123.1__FliM__Thermodesulfovibrio_yellowstonii_DSM_11347__Nitro'[&!color=#0066ff,Protein_group="FliM"]:0.414902,'BCB96463.1__FliM__Dissulfurispira_thermophila__Nitro'[&!color=#0066ff,Protein_group="FliM"]:0.320931)[&label=100]:0.742198)[&label=16]:0.0706839,('ALA58618.1__FliM__Nitrospira_moscoviensis__Nitro'[&!color=#0066ff,Protein_group="FliM"]:1.06332,('BAM06245.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro'[&!color=#333333,Protein_group="Other"]:0.213114,'BAM07744.1__flag__Leptospirillum_ferrooxidans_C2-3__Nitro'[&!color=#333333,Protein_group="Other"]:0.0460109)[&label=100]:0.816048)[&label=54]:0.148409)[&label=33]:0.186944,'ABC77211.1__flag__Syntrophus_aciditrophicus_SB__Thrmdslf'[&!color=#333333,Protein_group="Other"]:1.03642)[&label=41]:0.192961,'AHZ83698.1__FliM__Bdellovibrio_bacteriovorus__Bdello_Bdello'[&!color=#0066ff,Protein_group="FliM"]:1.06936)[&label=29]:0.177066)[&label=61]:0.180839,('AAR33753.1__FliM__Geobacter_sulfurreducens_PCA__Thrmdslf'[&!color=#0066ff,Protein_group="FliM"]:1.07391,'CAG37397.1__FliM__Desulfotalea_psychrophila_LSv54__Thrmdslf'[&!color=#0066ff,Protein_group="FliM"]:2.47566)[&label=93]:0.608004)[&label=55]:0.259071,((((('ABA04386.1__FliM__Nitrobacter_winogradskyi_Nb-255__Ps_ALPHA'[&!color=#0066ff,Protein_group="FliM"]:0.590657,('ACL95605.1__FliM__Caulobacter_vibrioides_NA1000__Ps_ALPHA'[&!color=#0066ff,Protein_group="FliM"]:0.232272,'ADL02153.1__FliM__Brevundimonas_subvibrioides_ATCC_15264__Ps_ALPHA'[&!color=#0066ff,Protein_group="FliM"]:0.190746)[&label=98]:0.144954)[&label=66]:0.182852,('AEO49375.1__FliM__Rhodospirillum_rubrum_F11__Ps_ALPHA'[&!color=#0066ff,Protein_group="FliM"]:0.262634,'CDL00928.1__FliM__Magnetospirillum_gryphiswaldense_MSR-1_v2__Ps_ALPHA'[&!color=#0066ff,Protein_group="FliM"]:0.260539)[&label=74]:0.133811)[&label=67]:0.512538,'AIK96921.1__FliM__Odyssella_acanthamoebae__Ps_ALPHA'[&!color=#0066ff,Protein_group="FliM"]:0.564143)[&label=67]:0.409996,'AIQ89864.1__FliM__Methylobacterium_oryzae_CBMB20__Ps_ALPHA'[&!color=#0066ff,Protein_group="FliM"]:2.79605)[&label=92]:0.805664,'AEI89033.1__FliM__Midichloria_mitochondrii_IricVA__Ps_ALPHA'[&!color=#0066ff,Protein_group="FliM"]:2.87309)[&label=99]:0.867813)[&label=99]:0.823551,('ADC89288.1__FliM__Thermocrinis_albus_DSM_14484__Aquif'[&!color=#0066ff,Protein_group="FliM"]:0.559165,'AHE96783.1__THERU_03390__Thermocrinis_ruber__Aquif'[&!color=#333333,Protein_group="Other"]:0.731366)[&label=99]:0.598305);
+end;
+
+begin figtree;
+	set appearance.backgroundColorAttribute="Default";
+	set appearance.backgroundColour=#ffffff;
+	set appearance.branchColorAttribute="User selection";
+	set appearance.branchColorGradient=false;
+	set appearance.branchLineWidth=1.5;
+	set appearance.branchMinLineWidth=0.0;
+	set appearance.branchWidthAttribute="Fixed";
+	set appearance.foregroundColour=#000000;
+	set appearance.hilightingGradient=false;
+	set appearance.selectionColour=#2d3680;
+	set branchLabels.colorAttribute="User selection";
+	set branchLabels.displayAttribute="Branch times";
+	set branchLabels.fontName="sansserif";
+	set branchLabels.fontSize=8;
+	set branchLabels.fontStyle=0;
+	set branchLabels.isShown=false;
+	set branchLabels.significantDigits=4;
+	set colour.order.protein_group="Protein_group:CheC,FliM,FliN,FliY,NF-T3SS,Other,SpoA";
+	set colour.scheme.protein_group="Protein_group:HSBDiscrete{hue,1,0.0,1.0,1.0,1.0,0.4,0.8}";
+	set layout.expansion=0;
+	set layout.layoutType="RECTILINEAR";
+	set layout.zoom=0;
+	set legend.attribute="label";
+	set legend.fontSize=10.0;
+	set legend.isShown=false;
+	set legend.significantDigits=4;
+	set nodeBars.barWidth=4.0;
+	set nodeBars.displayAttribute=null;
+	set nodeBars.isShown=false;
+	set nodeLabels.colorAttribute="User selection";
+	set nodeLabels.displayAttribute="Node ages";
+	set nodeLabels.fontName="sansserif";
+	set nodeLabels.fontSize=8;
+	set nodeLabels.fontStyle=0;
+	set nodeLabels.isShown=false;
+	set nodeLabels.significantDigits=4;
+	set nodeShapeExternal.colourAttribute="User selection";
+	set nodeShapeExternal.isShown=false;
+	set nodeShapeExternal.minSize=10.0;
+	set nodeShapeExternal.scaleType=Width;
+	set nodeShapeExternal.shapeType=Circle;
+	set nodeShapeExternal.size=4.0;
+	set nodeShapeExternal.sizeAttribute="Fixed";
+	set nodeShapeInternal.colourAttribute="User selection";
+	set nodeShapeInternal.isShown=false;
+	set nodeShapeInternal.minSize=10.0;
+	set nodeShapeInternal.scaleType=Width;
+	set nodeShapeInternal.shapeType=Circle;
+	set nodeShapeInternal.size=4.0;
+	set nodeShapeInternal.sizeAttribute="Fixed";
+	set polarLayout.alignTipLabels=false;
+	set polarLayout.angularRange=0;
+	set polarLayout.rootAngle=0;
+	set polarLayout.rootLength=100;
+	set polarLayout.showRoot=true;
+	set radialLayout.spread=0.0;
+	set rectilinearLayout.alignTipLabels=false;
+	set rectilinearLayout.curvature=0;
+	set rectilinearLayout.rootLength=100;
+	set scale.offsetAge=0.0;
+	set scale.rootAge=1.0;
+	set scale.scaleFactor=1.0;
+	set scale.scaleRoot=false;
+	set scaleAxis.automaticScale=true;
+	set scaleAxis.fontSize=8.0;
+	set scaleAxis.isShown=false;
+	set scaleAxis.lineWidth=1.0;
+	set scaleAxis.majorTicks=1.0;
+	set scaleAxis.minorTicks=0.5;
+	set scaleAxis.origin=0.0;
+	set scaleAxis.reverseAxis=false;
+	set scaleAxis.showGrid=true;
+	set scaleBar.automaticScale=true;
+	set scaleBar.fontSize=10.0;
+	set scaleBar.isShown=true;
+	set scaleBar.lineWidth=1.0;
+	set scaleBar.scaleRange=0.0;
+	set tipLabels.boxSize=4;
+	set tipLabels.colorAttribute="User selection";
+	set tipLabels.displayAttribute="Names";
+	set tipLabels.fontName="Arial";
+	set tipLabels.fontSize=8;
+	set tipLabels.fontStyle=0;
+	set tipLabels.isShown=true;
+	set tipLabels.significantDigits=4;
+	set tipLabels.tipPath=false;
+	set trees.order=false;
+	set trees.orderType="increasing";
+	set trees.rooting=true;
+	set trees.rootingType="Midpoint";
+	set trees.transform=false;
+	set trees.transformType="cladogram";
+end;
+
